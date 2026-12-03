@@ -83,6 +83,9 @@ button {
 .home {
   padding: 22px 18px 40px;
 }
+.unit-block {
+  margin-bottom: 36px;
+}
 .unit-header {
   background: var(--green);
   color: #fff;
@@ -325,6 +328,24 @@ button {
 }
 .order-controls button:disabled {
   opacity: 0.3;
+}
+
+/* ---- Tarjeta de repaso (info) ---- */
+.info-card {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-left: 6px solid var(--green);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+.info-card ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.info-card li {
+  margin: 8px 0;
+  line-height: 1.45;
+  font-size: 0.95rem;
 }
 
 /* ---- Footer / feedback ---- */

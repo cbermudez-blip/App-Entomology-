@@ -1,4 +1,4 @@
-# Informe del proyecto — EntomoVía
+# Informe del proyecto — Gregorio Samsa (Demo)
 
 ### Una herramienta interactiva para el estudio del Orden Diptera
 
@@ -20,7 +20,7 @@ entomología se pareciera más a usar Duolingo?** Es decir, lecciones cortas,
 ejercicios variados, retroalimentación inmediata y una pizca de juego (puntos,
 rachas, vidas) que motive a volver cada día.
 
-**EntomoVía** es la respuesta a esa pregunta. Es una aplicación web pensada como
+**Gregorio Samsa (Demo)** es la respuesta a esa pregunta. Es una aplicación web pensada como
 una herramienta de apoyo al estudio del Orden Diptera. En lugar de leer de forma
 pasiva, el estudiante practica: responde preguntas, empareja familias con sus
 caracteres, completa frases clave y ordena la clasificación taxonómica. Cada
@@ -30,8 +30,8 @@ aprendizaje.
 El contenido no es genérico. Se construyó a partir del material real del curso,
 respetando la estructura temática de la presentación **12Diptera.pptx** (de los
 profesores Javier Martínez y Francisco Serna) y complementándola con los
-caracteres diagnósticos del libro de referencia (Borror, capítulo *Order
-Diptera — Flies*).
+caracteres diagnósticos del libro de referencia (Borror, capítulo _Order
+Diptera — Flies_).
 
 Este informe documenta la **primera fase** del proyecto: qué se hizo, cómo se
 hizo, qué resultó y qué sigue.
@@ -48,18 +48,30 @@ avanzar con seguridad y validar la idea sin complicaciones innecesarias.
 Antes de programar nada, lo primero fue decidir **qué se iba a enseñar**. Se tomó
 como columna vertebral la presentación `12Diptera.pptx`, porque es la que define
 qué temas entran en el curso y en qué orden. A partir de ahí, el contenido se
-organizó en cuatro grandes bloques, que se convirtieron en las cuatro lecciones
-de la app:
+organizó en dos secciones.
 
-1. **Generalidades y hábitos tróficos** — qué define a Diptera (un solo par de
-   alas, halterios) y cómo se agrupan por su alimentación (fitófagos, zoófagos,
-   sapro-necrófagos).
-2. **Morfología diagnóstica** — los caracteres que permiten distinguir grupos
-   (antenas, caliptras, sutura ptilinal, etc.).
-3. **Suborden Nematocera** — las familias de antenas largas (Tipulidae,
-   Culicidae, Cecidomyiidae, Sciaridae…).
-4. **Ordenar la clasificación** — ejercicios para dominar la jerarquía
-   taxonómica (Orden → Suborden → Infraorden → Familia).
+**Sección 1 — Caracteres del Orden Diptera.** Abre con un módulo de contexto
+general y continúa con un módulo por cada bloque de caracteres:
+
+1. **Contexto general del orden** — qué es Diptera, un mapa de su clasificación
+   (Nematocera y Brachycera, hasta Calyptratae y Oestroidea) y un mapa de los
+   seis bloques de caracteres que se estudian a continuación.
+2. **Cabeza y órganos de los sentidos** — antenas, arista, ojos, vértex,
+   suturas frontales y aparato bucal.
+3. **Tórax y quetotaxia** — proporciones de los segmentos, noto, subescutelo,
+   pleura, setas notopleurales y meron.
+4. **Alas y órganos de vuelo** — halterios, calípteros, pigmentación y
+   venación diagnóstica.
+5. **Patas y pretarso** — proporciones, uñas, pulvilos, arolio y empodio.
+6. **Abdomen y órganos reproductores** — oviscapto, quetotaxia y pigmentación.
+7. **Estados inmaduros y daño** — pupa, larva y síntomas en la planta.
+
+**Sección 2 — Clasificación, hábitos y familias.** Reúne el contenido de la
+primera versión: generalidades y hábitos tróficos, morfología diagnóstica,
+suborden Nematocera y ejercicios para ordenar la jerarquía taxonómica.
+
+Cada módulo de la Sección 1 empieza con tarjetas de repaso que resumen los
+caracteres, y después propone ejercicios para practicarlos.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.
@@ -114,7 +126,7 @@ resultados concretos:
 
 ### 3.1. La aplicación funciona
 
-EntomoVía carga en el navegador (de computador o celular) y muestra:
+Gregorio Samsa (Demo) carga en el navegador (de computador o celular) y muestra:
 
 - Un **mapa de lecciones** al estilo Duolingo, donde las lecciones se van
   desbloqueando en orden a medida que se completan.
@@ -231,5 +243,5 @@ diseñó pensando en esa posibilidad.
 
 ---
 
-*Enlace de la aplicación:* **https://cbermudez-blip.github.io/App-Entomology-/**
-*Repositorio del proyecto:* **https://github.com/cbermudez-blip/App-Entomology-**
+_Enlace de la aplicación:_ **https://cbermudez-blip.github.io/App-Entomology-/**
+_Repositorio del proyecto:_ **https://github.com/cbermudez-blip/App-Entomology-**

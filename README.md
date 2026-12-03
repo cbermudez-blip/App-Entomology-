@@ -1,4 +1,4 @@
-# 🐛 EntomoVía — Aprende entomología al estilo Duolingo
+# 🐛 Gregorio Samsa (Demo) — Aprende entomología al estilo Duolingo
 
 Prototipo web (Fase 1) de una app de aprendizaje de entomología con mecánica
 tipo Duolingo. La primera unidad cubre el **Orden Diptera**, con contenido real
@@ -15,8 +15,14 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   - Ordenar la clasificación taxonómica
 - **Gamificación:** XP, racha diaria (🔥), corazones/vidas (❤️), barra de progreso.
 - **Progreso persistente** en `localStorage` (XP, racha y lecciones completadas).
-- **Contenido real de Diptera:** generalidades y hábitos tróficos, morfología
-  diagnóstica, suborden Nematocera y jerarquía taxonómica.
+- **Contenido real de Diptera**, en dos secciones:
+  - **Sección 1, Caracteres del Orden Diptera:** un módulo de contexto general
+    (taxonomía y mapa morfológico) y un módulo por bloque de caracteres (cabeza,
+    tórax, alas, patas, abdomen, estados inmaduros y daño).
+  - **Sección 2, Clasificación, hábitos y familias:** generalidades y hábitos
+    tróficos, morfología diagnóstica, suborden Nematocera y jerarquía
+    taxonómica.
+- **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 
 ## ▶️ Cómo ejecutarlo
 

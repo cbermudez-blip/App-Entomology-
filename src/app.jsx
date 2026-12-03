@@ -1,5 +1,5 @@
 // =============================================================================
-// APP PRINCIPAL — EntomoVía
+// APP PRINCIPAL — Gregorio Samsa (Demo)
 // Pantallas: Home (mapa de lecciones) · Lesson (ejercicios) · Result
 // Gamificación: XP, racha diaria, corazones. Persistencia en localStorage.
 // =============================================================================
@@ -7,7 +7,13 @@
 // Envuelto en IIFE para aislar el scope (ver nota en exercises.jsx).
 (function () {
   const { useState, useEffect, useRef, useCallback } = React;
-  const UNIT = window.COURSE.units[0];
+  const UNITS = window.COURSE.units;
+  // Lista plana de lecciones (en orden) para el desbloqueo secuencial entre secciones.
+  const ALL_LESSONS = UNITS.flatMap((u) => u.lessons);
+  // Índice global de la primera lección de cada sección.
+  const UNIT_START = UNITS.map((_, k) =>
+    UNITS.slice(0, k).reduce((n, u) => n + u.lessons.length, 0),
+  );
 
   // ----------------------------------------------------------------- persistencia
   const SAVE_KEY = "entomovia:progress:v1";
@@ -58,7 +64,7 @@
   function TopBar({ xp, streak, hearts }) {
     return (
       <div className="topbar">
-        <span className="brand">🐛 EntomoVía</span>
+        <span className="brand">🐛 Gregorio Samsa (Demo)</span>
         <span className="stat streak">🔥 {streak}</span>
         <span className="stat xp">⭐ {xp}</span>
         <span className="stat hearts">{"❤️".repeat(hearts) || "💔"}</span>
@@ -68,45 +74,59 @@
 
   // ----------------------------------------------------------------- Home
   function Home({ progress, onStart }) {
-    const lessons = UNIT.lessons;
     return (
       <div className="home">
-        <div className="unit-header">
-          <h1>{UNIT.title}</h1>
-          <p>{UNIT.subtitle}</p>
-        </div>
-        <div className="path">
-          {lessons.map((lesson, i) => {
-            const done = progress.completed[lesson.id];
-            const prevDone = i === 0 || progress.completed[lessons[i - 1].id];
-            const locked = !done && !prevDone;
-            let cls = "lesson-node";
-            if (done) cls += " done";
-            else if (locked) cls += " locked";
-            return (
-              <div className="node-row" key={lesson.id}>
-                <button
-                  className={cls}
-                  disabled={locked}
-                  title={locked ? "Completa la lección anterior" : lesson.title}
-                  onClick={() => !locked && onStart(i)}
-                >
-                  {locked ? "🔒" : done ? "✓" : lesson.icon}
-                </button>
-                <span className="lesson-label">{lesson.title}</span>
-                {i < lessons.length - 1 && <div className="connector" />}
-              </div>
-            );
-          })}
-        </div>
+        {UNITS.map((unit, k) => (
+          <div className="unit-block" key={unit.id}>
+            <div className="unit-header">
+              <h1>{unit.title}</h1>
+              {unit.subtitle && <p>{unit.subtitle}</p>}
+            </div>
+            <div className="path">
+              {unit.lessons.map((lesson, j) => {
+                const i = UNIT_START[k] + j; // índice global de la lección
+                const done = progress.completed[lesson.id];
+                const prevDone =
+                  i === 0 || progress.completed[ALL_LESSONS[i - 1].id];
+                const locked = !done && !prevDone;
+                let cls = "lesson-node";
+                if (done) cls += " done";
+                else if (locked) cls += " locked";
+                return (
+                  <div className="node-row" key={lesson.id}>
+                    <button
+                      className={cls}
+                      disabled={locked}
+                      title={
+                        locked ? "Completa la lección anterior" : lesson.title
+                      }
+                      onClick={() => !locked && onStart(i)}
+                    >
+                      {locked ? "🔒" : done ? "✓" : lesson.icon}
+                    </button>
+                    <span className="lesson-label">{lesson.title}</span>
+                    {j < unit.lessons.length - 1 && (
+                      <div className="connector" />
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        ))}
       </div>
     );
   }
 
   // ----------------------------------------------------------------- Lesson
   function Lesson({ lessonIndex, hearts, setHearts, onFinish, onQuit }) {
-    const lesson = UNIT.lessons[lessonIndex];
+    const lesson = ALL_LESSONS[lessonIndex];
+    // `total` cuenta todos los pasos (para la barra de progreso);
+    // `gradedTotal` solo los ejercicios calificables (excluye tarjetas de repaso).
     const total = lesson.exercises.length;
+    const gradedTotal = lesson.exercises.filter(
+      (e) => e.type !== "info",
+    ).length;
 
     const [step, setStep] = useState(0);
     const [locked, setLocked] = useState(false);
@@ -133,7 +153,7 @@
       if (isLast || hearts <= 0) {
         onFinish({
           correct: correctCount,
-          total,
+          total: gradedTotal,
           xp: correctCount * 10,
           passed: hearts > 0,
         });
@@ -151,7 +171,7 @@
         const t = setTimeout(() => {
           onFinish({
             correct: correctCount,
-            total,
+            total: gradedTotal,
             xp: correctCount * 10,
             passed: false,
           });
@@ -178,7 +198,7 @@
         </div>
 
         <div className="exercise-kind">{window.KIND_LABEL[exercise.type]}</div>
-        <div className="question">{exercise.prompt}</div>
+        <div className="question">{exercise.prompt || exercise.title}</div>
 
         {React.createElement(window.ExerciseRenderer, {
           key: lesson.id + "-" + step,
@@ -195,7 +215,11 @@
               <p>{exercise.explanation}</p>
             </div>
           )}
-          {!locked ? (
+          {exercise.type === "info" ? (
+            <button className="btn" onClick={next}>
+              {step + 1 >= total ? "Finalizar" : "Continuar"}
+            </button>
+          ) : !locked ? (
             <button className="btn check" disabled={!ready} onClick={check}>
               Verificar
             </button>
@@ -264,7 +288,7 @@
     function finishLesson(result) {
       setSummary(result);
       if (result.passed && result.correct / result.total >= 0.6) {
-        completeLesson(UNIT.lessons[lessonIndex].id, result.xp);
+        completeLesson(ALL_LESSONS[lessonIndex].id, result.xp);
       }
       setScreen("result");
     }

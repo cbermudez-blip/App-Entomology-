@@ -226,7 +226,27 @@
     );
   }
 
+  // ---------------------------------------------------------------- Tarjeta de repaso
+  // No se califica: solo muestra contenido. Siempre está "lista" para continuar.
+  function Info({ exercise, onReady, registerGrader }) {
+    useEffect(() => {
+      registerGrader(() => true);
+      onReady(true);
+    }, []);
+
+    return (
+      <div className="info-card">
+        <ul>
+          {exercise.bullets.map((b, i) => (
+            <li key={i}>{b}</li>
+          ))}
+        </ul>
+      </div>
+    );
+  }
+
   const KIND_LABEL = {
+    info: "Repaso",
     "multiple-choice": "Opción múltiple",
     "fill-blank": "Completa el espacio",
     match: "Empareja",
@@ -236,6 +256,8 @@
   // Dispatcher: elige el componente según el tipo
   function ExerciseRenderer(props) {
     switch (props.exercise.type) {
+      case "info":
+        return <Info {...props} />;
       case "multiple-choice":
         return <MultipleChoice {...props} />;
       case "fill-blank":

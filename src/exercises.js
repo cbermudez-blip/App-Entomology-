@@ -165,7 +165,19 @@
       }, "↓")));
     }));
   }
+  function Info({ exercise, onReady, registerGrader }) {
+    useEffect(() => {
+      registerGrader(() => true);
+      onReady(true);
+    }, []);
+    return /* @__PURE__ */ React.createElement("div", {
+      className: "info-card"
+    }, /* @__PURE__ */ React.createElement("ul", null, exercise.bullets.map((b, i) => /* @__PURE__ */ React.createElement("li", {
+      key: i
+    }, b))));
+  }
   const KIND_LABEL = {
+    info: "Repaso",
     "multiple-choice": "Opción múltiple",
     "fill-blank": "Completa el espacio",
     match: "Empareja",
@@ -173,6 +185,10 @@
   };
   function ExerciseRenderer(props) {
     switch (props.exercise.type) {
+      case "info":
+        return /* @__PURE__ */ React.createElement(Info, {
+          ...props
+        });
       case "multiple-choice":
         return /* @__PURE__ */ React.createElement(MultipleChoice, {
           ...props

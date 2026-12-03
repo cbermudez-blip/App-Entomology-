@@ -1,6 +1,8 @@
 (function() {
   const { useState, useEffect, useRef, useCallback } = React;
-  const UNIT = window.COURSE.units[0];
+  const UNITS = window.COURSE.units;
+  const ALL_LESSONS = UNITS.flatMap((u) => u.lessons);
+  const UNIT_START = UNITS.map((_, k) => UNITS.slice(0, k).reduce((n, u) => n + u.lessons.length, 0));
   const SAVE_KEY = "entomovia:progress:v1";
   function loadProgress() {
     try {
@@ -42,7 +44,7 @@
       className: "topbar"
     }, /* @__PURE__ */ React.createElement("span", {
       className: "brand"
-    }, "\uD83D\uDC1B EntomoVía"), /* @__PURE__ */ React.createElement("span", {
+    }, "\uD83D\uDC1B Gregorio Samsa (Demo)"), /* @__PURE__ */ React.createElement("span", {
       className: "stat streak"
     }, "\uD83D\uDD25 ", streak), /* @__PURE__ */ React.createElement("span", {
       className: "stat xp"
@@ -51,16 +53,19 @@
     }, "❤️".repeat(hearts) || "\uD83D\uDC94"));
   }
   function Home({ progress, onStart }) {
-    const lessons = UNIT.lessons;
     return /* @__PURE__ */ React.createElement("div", {
       className: "home"
+    }, UNITS.map((unit, k) => /* @__PURE__ */ React.createElement("div", {
+      className: "unit-block",
+      key: unit.id
     }, /* @__PURE__ */ React.createElement("div", {
       className: "unit-header"
-    }, /* @__PURE__ */ React.createElement("h1", null, UNIT.title), /* @__PURE__ */ React.createElement("p", null, UNIT.subtitle)), /* @__PURE__ */ React.createElement("div", {
+    }, /* @__PURE__ */ React.createElement("h1", null, unit.title), unit.subtitle && /* @__PURE__ */ React.createElement("p", null, unit.subtitle)), /* @__PURE__ */ React.createElement("div", {
       className: "path"
-    }, lessons.map((lesson, i) => {
+    }, unit.lessons.map((lesson, j) => {
+      const i = UNIT_START[k] + j;
       const done = progress.completed[lesson.id];
-      const prevDone = i === 0 || progress.completed[lessons[i - 1].id];
+      const prevDone = i === 0 || progress.completed[ALL_LESSONS[i - 1].id];
       const locked = !done && !prevDone;
       let cls = "lesson-node";
       if (done)
@@ -77,14 +82,15 @@
         onClick: () => !locked && onStart(i)
       }, locked ? "\uD83D\uDD12" : done ? "✓" : lesson.icon), /* @__PURE__ */ React.createElement("span", {
         className: "lesson-label"
-      }, lesson.title), i < lessons.length - 1 && /* @__PURE__ */ React.createElement("div", {
+      }, lesson.title), j < unit.lessons.length - 1 && /* @__PURE__ */ React.createElement("div", {
         className: "connector"
       }));
-    })));
+    })))));
   }
   function Lesson({ lessonIndex, hearts, setHearts, onFinish, onQuit }) {
-    const lesson = UNIT.lessons[lessonIndex];
+    const lesson = ALL_LESSONS[lessonIndex];
     const total = lesson.exercises.length;
+    const gradedTotal = lesson.exercises.filter((e) => e.type !== "info").length;
     const [step, setStep] = useState(0);
     const [locked, setLocked] = useState(false);
     const [ready, setReady] = useState(false);
@@ -108,7 +114,7 @@
       if (isLast || hearts <= 0) {
         onFinish({
           correct: correctCount,
-          total,
+          total: gradedTotal,
           xp: correctCount * 10,
           passed: hearts > 0
         });
@@ -124,7 +130,7 @@
         const t = setTimeout(() => {
           onFinish({
             correct: correctCount,
-            total,
+            total: gradedTotal,
             xp: correctCount * 10,
             passed: false
           });
@@ -152,7 +158,7 @@
       className: "exercise-kind"
     }, window.KIND_LABEL[exercise.type]), /* @__PURE__ */ React.createElement("div", {
       className: "question"
-    }, exercise.prompt), React.createElement(window.ExerciseRenderer, {
+    }, exercise.prompt || exercise.title), React.createElement(window.ExerciseRenderer, {
       key: lesson.id + "-" + step,
       exercise,
       locked,
@@ -162,7 +168,10 @@
       className: "footer"
     }, locked && /* @__PURE__ */ React.createElement("div", {
       className: "feedback " + (lastCorrect ? "ok" : "no")
-    }, /* @__PURE__ */ React.createElement("h4", null, lastCorrect ? "¡Correcto! \uD83C\uDF89" : "No del todo…"), /* @__PURE__ */ React.createElement("p", null, exercise.explanation)), !locked ? /* @__PURE__ */ React.createElement("button", {
+    }, /* @__PURE__ */ React.createElement("h4", null, lastCorrect ? "¡Correcto! \uD83C\uDF89" : "No del todo…"), /* @__PURE__ */ React.createElement("p", null, exercise.explanation)), exercise.type === "info" ? /* @__PURE__ */ React.createElement("button", {
+      className: "btn",
+      onClick: next
+    }, step + 1 >= total ? "Finalizar" : "Continuar") : !locked ? /* @__PURE__ */ React.createElement("button", {
       className: "btn check",
       disabled: !ready,
       onClick: check
@@ -220,7 +229,7 @@
     function finishLesson(result) {
       setSummary(result);
       if (result.passed && result.correct / result.total >= 0.6) {
-        completeLesson(UNIT.lessons[lessonIndex].id, result.xp);
+        completeLesson(ALL_LESSONS[lessonIndex].id, result.xp);
       }
       setScreen("result");
     }
