@@ -32,8 +32,8 @@ const COURSE = {
               type: "info",
               title: "¿Qué es el orden Diptera?",
               bullets: [
-                "Diptera significa 'dos alas': solo el par de alas mesotorácicas es funcional.",
-                "Las alas metatorácicas se reducen a halterios o balancines (perillas estriadas para el equilibrio en vuelo).",
+                "Diptera significa 'dos alas': solo el par de alas anteriores es funcional.",
+                "Las alas posteriores se reducen a halterios o balancines (perillas estriadas para el equilibrio en vuelo).",
                 "Se estiman entre 125.000 y 150.000 especies descritas, en cerca de 150 familias.",
               ],
             },
@@ -62,8 +62,7 @@ const COURSE = {
             },
             {
               type: "multiple-choice",
-              prompt:
-                "¿Qué sucede con el segundo par de alas (metatorácicas) en Diptera?",
+              prompt: "¿Qué sucede con el par de alas posteriores en Diptera?",
               options: [
                 "Se reducen a halterios o balancines",
                 "Se transforman en élitros",
@@ -72,7 +71,7 @@ const COURSE = {
               ],
               answer: 0,
               explanation:
-                "Las alas metatorácicas se reducen a halterios, perillas estriadas que aportan equilibrio inercial durante el vuelo.",
+                "Las alas posteriores se reducen a halterios, perillas estriadas que aportan equilibrio inercial durante el vuelo.",
             },
             {
               type: "multiple-choice",
@@ -483,7 +482,7 @@ const COURSE = {
               type: "info",
               title: "Alas, halterios y calípteros",
               bullets: [
-                "Solo hay un par de alas mesotorácicas membranosas; las metatorácicas son halterios.",
+                "Solo hay un par de alas membranosas funcionales, las anteriores; las alas posteriores son halterios.",
                 "Calípteros desarrollados y opacos, que ocultan los halterios: Calyptratae y Tabanidae. Calípteros reducidos, con halterios a la vista: Acalyptratae y Nematocera.",
                 "Alas hialinas (transparentes): Lonchaeidae. Alas enfuscadas, con bandas, motas o manchas: Tephritidae y Tabanidae.",
               ],
@@ -501,24 +500,24 @@ const COURSE = {
             {
               type: "fill-blank",
               prompt:
-                "Un díptero tiene un solo par de alas membranosas, las ___.",
-              answer: "mesotorácicas",
-              accepted: ["mesotoracicas", "mesotorácicas", "mesotoracicas"],
+                "Un díptero vuela con un solo par de alas membranosas. Ese par corresponde a las alas ___.",
+              answer: "anteriores",
+              accepted: ["anteriores", "anterior"],
               explanation:
-                "Las alas funcionales son las mesotorácicas. Las metatorácicas se reducen a halterios.",
+                "Las alas funcionales son las anteriores. Las alas posteriores se reducen a halterios.",
             },
             {
               type: "multiple-choice",
               prompt: "Los halterios o balancines son:",
               options: [
-                "Alas metatorácicas reducidas a perillas estriadas para el equilibrio inercial",
+                "Alas posteriores reducidas a perillas estriadas para el equilibrio inercial",
                 "Lóbulos que protegen la base del ala",
                 "Cerdas del escutelo",
                 "Almohadillas del pretarso",
               ],
               answer: 0,
               explanation:
-                "Son las alas metatorácicas reducidas a perillas estriadas, que dan equilibrio inercial en vuelo.",
+                "Son las alas posteriores reducidas a perillas estriadas, que dan equilibrio inercial en vuelo.",
             },
             {
               type: "match",
@@ -931,7 +930,7 @@ const COURSE = {
               ],
               answer: 2,
               explanation:
-                "Los halterios (o balancines) son estructuras giroscópicas derivadas del segundo par de alas.",
+                "Los halterios (o balancines) son estructuras giroscópicas derivadas del par de alas posteriores.",
             },
             {
               type: "fill-blank",

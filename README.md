@@ -23,6 +23,13 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
     tróficos, morfología diagnóstica, suborden Nematocera y jerarquía
     taxonómica.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
+- **Tema oscuro**, pensado para estudiar de noche.
+- **Botón "← Atrás"** en las lecciones. Al volver a un ejercicio ya respondido se
+  muestra la solución (modo repaso) y no se vuelve a puntuar.
+- **Imágenes opcionales** en cualquier paso: basta con agregar al ejercicio
+  `image: { src, alt, caption, reveal, credit, link }`. `caption` siempre se
+  ve; `reveal` solo después de responder (útil para no dar la pista en
+  ejercicios de identificación); `credit` y `link` muestran la atribución.
 
 ## ▶️ Cómo ejecutarlo
 

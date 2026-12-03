@@ -6,7 +6,14 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
     />
-    <meta name="theme-color" content="#2e7d32" />
+    <meta name="theme-color" content="#0b0d0e" />
+    <meta name="color-scheme" content="dark" />
+    <style>
+      html,
+      body {
+        background: #0b0d0e;
+      }
+    </style>
     <title>Gregorio Samsa (Demo) — Aprende entomología</title>
     <link rel="stylesheet" href="./src/styles.css" />
     <!-- Captura cualquier error de JS y lo muestra en pantalla, para no
@@ -15,7 +22,7 @@
       window.addEventListener("error", function (e) {
         var el = document.getElementById("boot-msg");
         if (el) {
-          el.style.color = "#b71c1c";
+          el.style.color = "#ff8a80";
           el.textContent =
             "Error: " +
             (e.message || e.error) +
@@ -25,7 +32,7 @@
       window.addEventListener("unhandledrejection", function (e) {
         var el = document.getElementById("boot-msg");
         if (el) {
-          el.style.color = "#b71c1c";
+          el.style.color = "#ff8a80";
           el.textContent = "Error de carga: " + (e.reason && e.reason.message);
         }
       });
@@ -35,7 +42,7 @@
     <div id="root">
       <p
         id="boot-msg"
-        style="padding: 40px; font-family: system-ui; color: #627080"
+        style="padding: 40px; font-family: system-ui; color: #9aa6b2"
       >
         Cargando Gregorio Samsa (Demo)…
       </p>
@@ -61,7 +68,7 @@
           ],
         ];
         // ?v= fuerza al navegador a descargar la versión nueva (evita caché vieja).
-        var V = "5";
+        var V = "6";
         var APP_SCRIPTS = [
           "./src/data/diptera.js?v=" + V,
           "./src/exercises.js?v=" + V,
@@ -85,7 +92,7 @@
           var el = document.getElementById("boot-msg");
           if (el) {
             el.textContent = msg;
-            el.style.color = "#b71c1c";
+            el.style.color = "#ff8a80";
           }
         }
 

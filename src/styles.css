@@ -1,16 +1,24 @@
+/* Tema oscuro (pensado para estudiar de noche). */
 :root {
-  --green: #2e7d32;
-  --green-dark: #1b5e20;
-  --green-light: #e8f5e9;
-  --amber: #f9a825;
-  --red: #e53935;
-  --ink: #1f2933;
-  --muted: #627080;
-  --line: #e0e5eb;
-  --bg: #f4f7f5;
-  --card: #ffffff;
+  color-scheme: dark;
+  --green: #2e7d32; /* relleno de botones y nodos */
+  --green-dark: #1b5e20; /* sombra de botones */
+  --green-text: #81c784; /* verde legible sobre fondo oscuro */
+  --green-light: rgba(129, 199, 132, 0.14);
+  --amber: #ffb300;
+  --amber-dark: #b27c00;
+  --amber-light: rgba(255, 179, 0, 0.12);
+  --red: #ef5350;
+  --red-text: #ff8a80;
+  --red-light: rgba(239, 83, 80, 0.14);
+  --ink: #e9edf0;
+  --muted: #9aa6b2;
+  --line: #2b3237;
+  --bg: #0b0d0e;
+  --card: #15191b;
+  --card-2: #1e2326;
   --radius: 16px;
-  --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
   font-family:
     system-ui,
     -apple-system,
@@ -32,6 +40,7 @@ body {
 
 button {
   font-family: inherit;
+  color: inherit;
   cursor: pointer;
 }
 
@@ -59,7 +68,7 @@ button {
 .topbar .brand {
   font-weight: 800;
   font-size: 1.1rem;
-  color: var(--green);
+  color: var(--green-text);
   margin-right: auto;
 }
 .stat {
@@ -76,7 +85,7 @@ button {
   color: var(--amber);
 }
 .xp {
-  color: var(--green);
+  color: var(--green-text);
 }
 
 /* ---- Home ---- */
@@ -134,13 +143,16 @@ button {
   box-shadow: 0 2px 0 var(--green-dark);
 }
 .lesson-node.locked {
-  background: #c7cdd4;
-  box-shadow: 0 5px 0 #a8afb8;
+  background: var(--card-2);
+  box-shadow: 0 5px 0 #0f1214;
   cursor: not-allowed;
+  filter: grayscale(1);
+  opacity: 0.8;
 }
 .lesson-node.done {
   background: var(--amber);
-  box-shadow: 0 5px 0 #c17d00;
+  color: #1a1300;
+  box-shadow: 0 5px 0 var(--amber-dark);
 }
 .lesson-label {
   margin-top: 8px;
@@ -180,7 +192,7 @@ button {
 }
 .progress-fill {
   height: 100%;
-  background: var(--green);
+  background: var(--green-text);
   border-radius: 7px;
   transition: width 0.3s ease;
 }
@@ -207,6 +219,37 @@ button {
   margin-bottom: 4px;
 }
 
+/* ---- Imágenes de las lecciones ---- */
+/* Fondo claro: los diagramas (trazo negro sobre transparente) se leen mal
+   sobre fondo oscuro. */
+.lesson-figure {
+  margin: 0 0 20px;
+}
+.lesson-figure img {
+  display: block;
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  background: #f2f2f2;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.lesson-figure figcaption {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.lesson-figure figcaption .cap {
+  display: block;
+  color: var(--ink);
+  font-size: 0.85rem;
+  margin-bottom: 2px;
+}
+.lesson-figure figcaption a {
+  color: var(--green-text);
+}
+
 /* ---- Options (multiple choice) ---- */
 .options {
   display: flex;
@@ -224,19 +267,19 @@ button {
   transition: all 0.08s;
 }
 .option:hover:not(:disabled) {
-  background: #fafdfb;
+  background: var(--card-2);
 }
 .option.selected {
-  border-color: var(--green);
+  border-color: var(--green-text);
   background: var(--green-light);
 }
 .option.correct {
-  border-color: var(--green);
+  border-color: var(--green-text);
   background: var(--green-light);
 }
 .option.wrong {
   border-color: var(--red);
-  background: #fdecea;
+  background: var(--red-light);
 }
 .option:disabled {
   cursor: default;
@@ -249,12 +292,21 @@ button {
   border: 2px solid var(--line);
   border-bottom-width: 4px;
   border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
   font-size: 1.05rem;
   font-family: inherit;
 }
+.blank-input::placeholder {
+  color: var(--muted);
+}
 .blank-input:focus {
   outline: none;
-  border-color: var(--green);
+  border-color: var(--green-text);
+}
+.blank-input:disabled {
+  opacity: 1;
+  -webkit-text-fill-color: var(--ink);
 }
 
 /* ---- Match ---- */
@@ -279,16 +331,35 @@ button {
   min-height: 56px;
 }
 .match-item.selected {
-  border-color: var(--green);
+  border-color: var(--green-text);
   background: var(--green-light);
 }
 .match-item.matched {
   border-color: var(--amber);
-  background: #fff8e1;
-  opacity: 0.7;
+  background: var(--amber-light);
+  opacity: 0.8;
 }
 .match-item:disabled {
   cursor: default;
+}
+/* Repaso de un "emparejar" ya resuelto: lista de pares correctos. */
+.pair-review {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pair-row {
+  background: var(--card);
+  border: 2px solid var(--green-text);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+.pair-row strong {
+  display: block;
+  color: var(--green-text);
+  margin-bottom: 2px;
 }
 
 /* ---- Order ---- */
@@ -320,7 +391,8 @@ button {
 }
 .order-controls button {
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--card-2);
+  color: var(--ink);
   border-radius: 8px;
   width: 34px;
   height: 34px;
@@ -334,7 +406,7 @@ button {
 .info-card {
   background: var(--card);
   border: 2px solid var(--line);
-  border-left: 6px solid var(--green);
+  border-left: 6px solid var(--green-text);
   border-radius: 14px;
   padding: 14px 18px;
 }
@@ -360,11 +432,11 @@ button {
 }
 .feedback.ok {
   background: var(--green-light);
-  color: var(--green-dark);
+  color: #a5d6a7;
 }
 .feedback.no {
-  background: #fdecea;
-  color: #b71c1c;
+  background: var(--red-light);
+  color: var(--red-text);
 }
 .feedback h4 {
   margin: 0 0 6px;
@@ -374,6 +446,11 @@ button {
   margin: 0;
   font-size: 0.9rem;
   line-height: 1.4;
+  color: var(--ink);
+}
+.actions {
+  display: flex;
+  gap: 10px;
 }
 .btn {
   width: 100%;
@@ -391,13 +468,31 @@ button {
   box-shadow: 0 2px 0 var(--green-dark);
 }
 .btn:disabled {
-  background: #c7cdd4;
-  box-shadow: 0 4px 0 #a8afb8;
+  background: var(--card-2);
+  color: var(--muted);
+  box-shadow: 0 4px 0 #0f1214;
   cursor: not-allowed;
 }
 .btn.check {
   background: var(--amber);
-  box-shadow: 0 4px 0 #c17d00;
+  color: #1a1300;
+  box-shadow: 0 4px 0 var(--amber-dark);
+}
+.btn.check:disabled {
+  background: var(--card-2);
+  color: var(--muted);
+  box-shadow: 0 4px 0 #0f1214;
+}
+.actions .btn.secondary {
+  flex: 0 0 auto;
+  width: auto;
+  padding: 16px 18px;
+  background: var(--card-2);
+  color: var(--ink);
+  box-shadow: 0 4px 0 #0f1214;
+}
+.actions .btn:not(.secondary) {
+  flex: 1;
 }
 
 /* ---- Result screen ---- */
@@ -410,7 +505,7 @@ button {
 }
 .result h2 {
   margin: 12px 0 8px;
-  color: var(--green);
+  color: var(--green-text);
 }
 .result .score-cards {
   display: flex;
@@ -427,11 +522,21 @@ button {
 .score-card .big {
   font-size: 1.6rem;
   font-weight: 800;
-  color: var(--green);
+  color: var(--green-text);
 }
 .score-card .lbl {
   font-size: 0.78rem;
   color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+.img-fail {
+  background: var(--card-2);
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 28px 16px;
+  text-align: center;
+  font-size: 0.9rem;
 }

@@ -118,6 +118,55 @@
     );
   }
 
+  // ----------------------------------------------------------------- Imagen
+  // Figura de una lección. `image` = { src, alt, caption, reveal, credit, link }.
+  //  - caption: texto siempre visible.
+  //  - reveal:  texto que solo aparece una vez respondido (para no dar la pista
+  //             en ejercicios de identificación).
+  function LessonImage({ image, revealed }) {
+    const [failed, setFailed] = useState(false);
+    if (!image) return null;
+    return (
+      <figure className="lesson-figure">
+        {failed ? (
+          <div className="img-fail">
+            No se pudo cargar la imagen. Revisa tu conexión.
+          </div>
+        ) : (
+          <img
+            src={image.src}
+            alt={image.alt || ""}
+            loading="lazy"
+            onError={() => setFailed(true)}
+          />
+        )}
+        <figcaption>
+          {image.caption && <span className="cap">{image.caption}</span>}
+          {revealed && image.reveal && (
+            <span className="cap">{image.reveal}</span>
+          )}
+          {image.credit && (
+            <span>
+              {image.credit}
+              {image.link && (
+                <>
+                  {" · "}
+                  <a
+                    href={image.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    fuente
+                  </a>
+                </>
+              )}
+            </span>
+          )}
+        </figcaption>
+      </figure>
+    );
+  }
+
   // ----------------------------------------------------------------- Lesson
   function Lesson({ lessonIndex, hearts, setHearts, onFinish, onQuit }) {
     const lesson = ALL_LESSONS[lessonIndex];
@@ -128,7 +177,12 @@
       (e) => e.type !== "info",
     ).length;
 
+    // `step` es el paso que se ve; `furthest` es el más avanzado alcanzado.
+    // Al volver atrás (step < furthest) los ejercicios ya respondidos se
+    // muestran en modo repaso: con la solución y sin volver a puntuar.
     const [step, setStep] = useState(0);
+    const [furthest, setFurthest] = useState(0);
+    const [results, setResults] = useState({}); // paso -> true/false
     const [locked, setLocked] = useState(false);
     const [ready, setReady] = useState(false);
     const [lastCorrect, setLastCorrect] = useState(null);
@@ -139,16 +193,30 @@
     const onReady = useCallback((v) => setReady(v), []);
 
     const exercise = lesson.exercises[step];
+    const isInfo = exercise.type === "info";
+    const atFrontier = step === furthest;
+    // Ejercicio ya respondido: pasos anteriores, o el actual si ya se verificó.
+    const answered = !isInfo && (!atFrontier || locked);
 
     function check() {
       const ok = graderRef.current();
       setLocked(true);
       setLastCorrect(ok);
+      setResults((r) => ({ ...r, [step]: ok }));
       if (ok) setCorrectCount((c) => c + 1);
       else setHearts((h) => Math.max(0, h - 1));
     }
 
+    function back() {
+      if (step > 0) setStep((s) => s - 1);
+    }
+
     function next() {
+      // Navegando por pasos ya vistos: solo avanzar la vista.
+      if (!atFrontier) {
+        setStep((s) => s + 1);
+        return;
+      }
       const isLast = step + 1 >= total;
       if (isLast || hearts <= 0) {
         onFinish({
@@ -160,6 +228,7 @@
         return;
       }
       setStep((s) => s + 1);
+      setFurthest((f) => f + 1);
       setLocked(false);
       setReady(false);
       setLastCorrect(null);
@@ -181,6 +250,7 @@
     }, [hearts, locked]);
 
     const progressPct = (step / total) * 100;
+    const fbOk = atFrontier ? lastCorrect : results[step];
 
     return (
       <div className="lesson">
@@ -200,34 +270,52 @@
         <div className="exercise-kind">{window.KIND_LABEL[exercise.type]}</div>
         <div className="question">{exercise.prompt || exercise.title}</div>
 
+        <LessonImage
+          key={lesson.id + "-img-" + step}
+          image={exercise.image}
+          revealed={answered}
+        />
+
         {React.createElement(window.ExerciseRenderer, {
           key: lesson.id + "-" + step,
           exercise: exercise,
-          locked: locked,
+          locked: locked || !atFrontier,
+          review: answered,
           onReady: onReady,
           registerGrader: registerGrader,
         })}
 
         <div className="footer">
-          {locked && (
-            <div className={"feedback " + (lastCorrect ? "ok" : "no")}>
-              <h4>{lastCorrect ? "¡Correcto! 🎉" : "No del todo…"}</h4>
+          {answered && (
+            <div className={"feedback " + (fbOk ? "ok" : "no")}>
+              <h4>
+                {atFrontier
+                  ? fbOk
+                    ? "¡Correcto! 🎉"
+                    : "No del todo…"
+                  : fbOk
+                    ? "Lo respondiste bien ✅"
+                    : "Aquí fallaste. Se muestra la respuesta correcta."}
+              </h4>
               <p>{exercise.explanation}</p>
             </div>
           )}
-          {exercise.type === "info" ? (
-            <button className="btn" onClick={next}>
-              {step + 1 >= total ? "Finalizar" : "Continuar"}
-            </button>
-          ) : !locked ? (
-            <button className="btn check" disabled={!ready} onClick={check}>
-              Verificar
-            </button>
-          ) : (
-            <button className="btn" onClick={next}>
-              {step + 1 >= total ? "Finalizar" : "Continuar"}
-            </button>
-          )}
+          <div className="actions">
+            {step > 0 && (
+              <button className="btn secondary" onClick={back}>
+                ← Atrás
+              </button>
+            )}
+            {!isInfo && atFrontier && !locked ? (
+              <button className="btn check" disabled={!ready} onClick={check}>
+                Verificar
+              </button>
+            ) : (
+              <button className="btn" onClick={next}>
+                {atFrontier && step + 1 >= total ? "Finalizar" : "Continuar"}
+              </button>
+            )}
+          </div>
         </div>
       </div>
     );

@@ -8,8 +8,14 @@
     }
     return a;
   }
-  function MultipleChoice({ exercise, locked, onReady, registerGrader }) {
-    const [selected, setSelected] = useState(null);
+  function MultipleChoice({
+    exercise,
+    locked,
+    review,
+    onReady,
+    registerGrader
+  }) {
+    const [selected, setSelected] = useState(review ? exercise.answer : null);
     useEffect(() => {
       registerGrader(() => selected === exercise.answer);
       onReady(selected !== null);
@@ -34,8 +40,8 @@
       }, opt);
     }));
   }
-  function FillBlank({ exercise, locked, onReady, registerGrader }) {
-    const [value, setValue] = useState("");
+  function FillBlank({ exercise, locked, review, onReady, registerGrader }) {
+    const [value, setValue] = useState(review ? exercise.answer : "");
     const normalize = (s) => s.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     useEffect(() => {
       const accepted = (exercise.accepted || [exercise.answer]).map(normalize);
@@ -47,11 +53,12 @@
       placeholder: "Escribe tu respuesta…",
       value,
       disabled: locked,
-      autoFocus: true,
+      autoFocus: !review,
       onChange: (e) => setValue(e.target.value)
     });
   }
-  function Match({ exercise, locked, onReady, registerGrader }) {
+  function Match({ exercise, locked, review, onReady, registerGrader }) {
+    const [isReview] = useState(!!review);
     const lefts = useRef(exercise.pairs.map((p) => p.left)).current;
     const rights = useRef(shuffle(exercise.pairs.map((p) => p.right))).current;
     const [activeLeft, setActiveLeft] = useState(null);
@@ -85,6 +92,14 @@
       });
       setActiveLeft(null);
     }
+    if (isReview) {
+      return /* @__PURE__ */ React.createElement("div", {
+        className: "pair-review"
+      }, exercise.pairs.map((p) => /* @__PURE__ */ React.createElement("div", {
+        className: "pair-row",
+        key: p.left
+      }, /* @__PURE__ */ React.createElement("strong", null, p.left), p.right)));
+    }
     return /* @__PURE__ */ React.createElement("div", {
       className: "match-grid"
     }, /* @__PURE__ */ React.createElement("div", {
@@ -117,8 +132,16 @@
       }, r);
     })));
   }
-  function OrderExercise({ exercise, locked, onReady, registerGrader }) {
+  function OrderExercise({
+    exercise,
+    locked,
+    review,
+    onReady,
+    registerGrader
+  }) {
     const [items, setItems] = useState(() => {
+      if (review)
+        return [...exercise.items];
       let s = shuffle(exercise.items);
       if (JSON.stringify(s) === JSON.stringify(exercise.items))
         s = shuffle(exercise.items);
@@ -146,7 +169,7 @@
       let style = {};
       if (locked) {
         const ok = exercise.items[i] === it;
-        style = { borderColor: ok ? "var(--green)" : "var(--red)" };
+        style = { borderColor: ok ? "var(--green-text)" : "var(--red)" };
       }
       return /* @__PURE__ */ React.createElement("div", {
         key: it,

@@ -87,11 +87,36 @@
       }));
     })))));
   }
+  function LessonImage({ image, revealed }) {
+    const [failed, setFailed] = useState(false);
+    if (!image)
+      return null;
+    return /* @__PURE__ */ React.createElement("figure", {
+      className: "lesson-figure"
+    }, failed ? /* @__PURE__ */ React.createElement("div", {
+      className: "img-fail"
+    }, "No se pudo cargar la imagen. Revisa tu conexión.") : /* @__PURE__ */ React.createElement("img", {
+      src: image.src,
+      alt: image.alt || "",
+      loading: "lazy",
+      onError: () => setFailed(true)
+    }), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
+      className: "cap"
+    }, image.caption), revealed && image.reveal && /* @__PURE__ */ React.createElement("span", {
+      className: "cap"
+    }, image.reveal), image.credit && /* @__PURE__ */ React.createElement("span", null, image.credit, image.link && /* @__PURE__ */ React.createElement(React.Fragment, null, " · ", /* @__PURE__ */ React.createElement("a", {
+      href: image.link,
+      target: "_blank",
+      rel: "noopener noreferrer"
+    }, "fuente")))));
+  }
   function Lesson({ lessonIndex, hearts, setHearts, onFinish, onQuit }) {
     const lesson = ALL_LESSONS[lessonIndex];
     const total = lesson.exercises.length;
     const gradedTotal = lesson.exercises.filter((e) => e.type !== "info").length;
     const [step, setStep] = useState(0);
+    const [furthest, setFurthest] = useState(0);
+    const [results, setResults] = useState({});
     const [locked, setLocked] = useState(false);
     const [ready, setReady] = useState(false);
     const [lastCorrect, setLastCorrect] = useState(null);
@@ -100,16 +125,28 @@
     const registerGrader = useCallback((fn) => graderRef.current = fn, []);
     const onReady = useCallback((v) => setReady(v), []);
     const exercise = lesson.exercises[step];
+    const isInfo = exercise.type === "info";
+    const atFrontier = step === furthest;
+    const answered = !isInfo && (!atFrontier || locked);
     function check() {
       const ok = graderRef.current();
       setLocked(true);
       setLastCorrect(ok);
+      setResults((r) => ({ ...r, [step]: ok }));
       if (ok)
         setCorrectCount((c) => c + 1);
       else
         setHearts((h) => Math.max(0, h - 1));
     }
+    function back() {
+      if (step > 0)
+        setStep((s) => s - 1);
+    }
     function next() {
+      if (!atFrontier) {
+        setStep((s) => s + 1);
+        return;
+      }
       const isLast = step + 1 >= total;
       if (isLast || hearts <= 0) {
         onFinish({
@@ -121,6 +158,7 @@
         return;
       }
       setStep((s) => s + 1);
+      setFurthest((f) => f + 1);
       setLocked(false);
       setReady(false);
       setLastCorrect(null);
@@ -139,6 +177,7 @@
       }
     }, [hearts, locked]);
     const progressPct = step / total * 100;
+    const fbOk = atFrontier ? lastCorrect : results[step];
     return /* @__PURE__ */ React.createElement("div", {
       className: "lesson"
     }, /* @__PURE__ */ React.createElement("div", {
@@ -158,27 +197,34 @@
       className: "exercise-kind"
     }, window.KIND_LABEL[exercise.type]), /* @__PURE__ */ React.createElement("div", {
       className: "question"
-    }, exercise.prompt || exercise.title), React.createElement(window.ExerciseRenderer, {
+    }, exercise.prompt || exercise.title), /* @__PURE__ */ React.createElement(LessonImage, {
+      key: lesson.id + "-img-" + step,
+      image: exercise.image,
+      revealed: answered
+    }), React.createElement(window.ExerciseRenderer, {
       key: lesson.id + "-" + step,
       exercise,
-      locked,
+      locked: locked || !atFrontier,
+      review: answered,
       onReady,
       registerGrader
     }), /* @__PURE__ */ React.createElement("div", {
       className: "footer"
-    }, locked && /* @__PURE__ */ React.createElement("div", {
-      className: "feedback " + (lastCorrect ? "ok" : "no")
-    }, /* @__PURE__ */ React.createElement("h4", null, lastCorrect ? "¡Correcto! \uD83C\uDF89" : "No del todo…"), /* @__PURE__ */ React.createElement("p", null, exercise.explanation)), exercise.type === "info" ? /* @__PURE__ */ React.createElement("button", {
-      className: "btn",
-      onClick: next
-    }, step + 1 >= total ? "Finalizar" : "Continuar") : !locked ? /* @__PURE__ */ React.createElement("button", {
+    }, answered && /* @__PURE__ */ React.createElement("div", {
+      className: "feedback " + (fbOk ? "ok" : "no")
+    }, /* @__PURE__ */ React.createElement("h4", null, atFrontier ? fbOk ? "¡Correcto! \uD83C\uDF89" : "No del todo…" : fbOk ? "Lo respondiste bien ✅" : "Aquí fallaste. Se muestra la respuesta correcta."), /* @__PURE__ */ React.createElement("p", null, exercise.explanation)), /* @__PURE__ */ React.createElement("div", {
+      className: "actions"
+    }, step > 0 && /* @__PURE__ */ React.createElement("button", {
+      className: "btn secondary",
+      onClick: back
+    }, "← Atrás"), !isInfo && atFrontier && !locked ? /* @__PURE__ */ React.createElement("button", {
       className: "btn check",
       disabled: !ready,
       onClick: check
     }, "Verificar") : /* @__PURE__ */ React.createElement("button", {
       className: "btn",
       onClick: next
-    }, step + 1 >= total ? "Finalizar" : "Continuar")));
+    }, atFrontier && step + 1 >= total ? "Finalizar" : "Continuar"))));
   }
   function Result({ summary, onHome }) {
     const pct = Math.round(summary.correct / summary.total * 100);

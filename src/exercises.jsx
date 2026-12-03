@@ -5,6 +5,8 @@
 //   - locked:   true cuando ya se verificó la respuesta (deshabilita la edición)
 //   - onReady(isComplete): informa al padre si hay una respuesta lista para verificar
 //   - registerGrader(fn): registra una función que devuelve true/false al verificar
+//   - review:   true si se vuelve a un ejercicio ya respondido: se muestra la solución
+//               (se lee solo al montar el componente; no cambia después)
 //
 // Todo va dentro de una IIFE para no contaminar el scope global: estos archivos
 // se cargan como <script> normales (mismo scope), así que sin la IIFE las
@@ -24,8 +26,14 @@
   }
 
   // ---------------------------------------------------------------- Opción múltiple
-  function MultipleChoice({ exercise, locked, onReady, registerGrader }) {
-    const [selected, setSelected] = useState(null);
+  function MultipleChoice({
+    exercise,
+    locked,
+    review,
+    onReady,
+    registerGrader,
+  }) {
+    const [selected, setSelected] = useState(review ? exercise.answer : null);
 
     useEffect(() => {
       registerGrader(() => selected === exercise.answer);
@@ -58,8 +66,8 @@
   }
 
   // ---------------------------------------------------------------- Completar espacio
-  function FillBlank({ exercise, locked, onReady, registerGrader }) {
-    const [value, setValue] = useState("");
+  function FillBlank({ exercise, locked, review, onReady, registerGrader }) {
+    const [value, setValue] = useState(review ? exercise.answer : "");
 
     const normalize = (s) =>
       s
@@ -80,14 +88,15 @@
         placeholder="Escribe tu respuesta…"
         value={value}
         disabled={locked}
-        autoFocus
+        autoFocus={!review}
         onChange={(e) => setValue(e.target.value)}
       />
     );
   }
 
   // ---------------------------------------------------------------- Emparejar
-  function Match({ exercise, locked, onReady, registerGrader }) {
+  function Match({ exercise, locked, review, onReady, registerGrader }) {
+    const [isReview] = useState(!!review);
     const lefts = useRef(exercise.pairs.map((p) => p.left)).current;
     const rights = useRef(shuffle(exercise.pairs.map((p) => p.right))).current;
 
@@ -124,6 +133,20 @@
         return next;
       });
       setActiveLeft(null);
+    }
+
+    // Repaso: se muestran los pares correctos en lugar del juego.
+    if (isReview) {
+      return (
+        <div className="pair-review">
+          {exercise.pairs.map((p) => (
+            <div className="pair-row" key={p.left}>
+              <strong>{p.left}</strong>
+              {p.right}
+            </div>
+          ))}
+        </div>
+      );
     }
 
     return (
@@ -166,8 +189,15 @@
     );
   }
   // ---------------------------------------------------------------- Ordenar
-  function OrderExercise({ exercise, locked, onReady, registerGrader }) {
+  function OrderExercise({
+    exercise,
+    locked,
+    review,
+    onReady,
+    registerGrader,
+  }) {
     const [items, setItems] = useState(() => {
+      if (review) return [...exercise.items]; // repaso: orden correcto
       let s = shuffle(exercise.items);
       // garantiza que no empiece ya ordenado
       if (JSON.stringify(s) === JSON.stringify(exercise.items))
@@ -199,7 +229,7 @@
           let style = {};
           if (locked) {
             const ok = exercise.items[i] === it;
-            style = { borderColor: ok ? "var(--green)" : "var(--red)" };
+            style = { borderColor: ok ? "var(--green-text)" : "var(--red)" };
           }
           return (
             <div key={it} className="order-item" style={style}>
