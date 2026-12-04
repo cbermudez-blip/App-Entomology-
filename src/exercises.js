@@ -12,6 +12,7 @@
     exercise,
     locked,
     review,
+    optionOrder,
     onReady,
     registerGrader
   }) {
@@ -20,9 +21,11 @@
       registerGrader(() => selected === exercise.answer);
       onReady(selected !== null);
     }, [selected]);
+    const order = optionOrder || exercise.options.map((_, i) => i);
     return /* @__PURE__ */ React.createElement("div", {
       className: "options"
-    }, exercise.options.map((opt, i) => {
+    }, order.map((i) => {
+      const opt = exercise.options[i];
       let cls = "option";
       if (locked) {
         if (i === exercise.answer)

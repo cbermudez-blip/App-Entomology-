@@ -86,23 +86,16 @@
               {unit.lessons.map((lesson, j) => {
                 const i = UNIT_START[k] + j; // índice global de la lección
                 const done = progress.completed[lesson.id];
-                const prevDone =
-                  i === 0 || progress.completed[ALL_LESSONS[i - 1].id];
-                const locked = !done && !prevDone;
-                let cls = "lesson-node";
-                if (done) cls += " done";
-                else if (locked) cls += " locked";
+                // Todas las lecciones están desbloqueadas: se puede estudiar en cualquier orden.
+                const cls = "lesson-node" + (done ? " done" : "");
                 return (
                   <div className="node-row" key={lesson.id}>
                     <button
                       className={cls}
-                      disabled={locked}
-                      title={
-                        locked ? "Completa la lección anterior" : lesson.title
-                      }
-                      onClick={() => !locked && onStart(i)}
+                      title={lesson.title}
+                      onClick={() => onStart(i)}
                     >
-                      {locked ? "🔒" : done ? "✓" : lesson.icon}
+                      {done ? "✓" : lesson.icon}
                     </button>
                     <span className="lesson-label">{lesson.title}</span>
                     {j < unit.lessons.length - 1 && (
@@ -116,6 +109,16 @@
         ))}
       </div>
     );
+  }
+
+  // Devuelve una permutación aleatoria de los índices 0..n-1 (Fisher-Yates).
+  function randomOrder(n) {
+    const a = Array.from({ length: n }, (_, i) => i);
+    for (let i = n - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
   }
 
   // ----------------------------------------------------------------- Imagen
@@ -187,6 +190,14 @@
     const [ready, setReady] = useState(false);
     const [lastCorrect, setLastCorrect] = useState(null);
     const [correctCount, setCorrectCount] = useState(0);
+    // Orden aleatorio de las opciones de cada pregunta de opción múltiple.
+    // Se sortea al empezar cada intento (Lesson se monta de nuevo en cada intento)
+    // y se mantiene fijo mientras dura, para que "Atrás" muestre el mismo orden.
+    const [optionOrders] = useState(() =>
+      lesson.exercises.map((e) =>
+        e.type === "multiple-choice" ? randomOrder(e.options.length) : null,
+      ),
+    );
 
     const graderRef = useRef(() => false);
     const registerGrader = useCallback((fn) => (graderRef.current = fn), []);
@@ -281,6 +292,7 @@
           exercise: exercise,
           locked: locked || !atFrontier,
           review: answered,
+          optionOrder: optionOrders[step],
           onReady: onReady,
           registerGrader: registerGrader,
         })}

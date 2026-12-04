@@ -7,7 +7,7 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
 
 ## ✨ Qué incluye
 
-- **Mapa de lecciones** estilo Duolingo (nodos que se desbloquean en orden).
+- **Mapa de lecciones** estilo Duolingo (todas las lecciones están desbloqueadas).
 - **4 tipos de ejercicio:**
   - Opción múltiple
   - Completar el espacio (acepta variantes y tolera acentos)
@@ -24,6 +24,8 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
     taxonómica.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Tema oscuro**, pensado para estudiar de noche.
+- **Opciones en orden aleatorio** en cada intento de una lección (opción múltiple,
+  emparejar y ordenar). El orden se mantiene fijo mientras dura el intento.
 - **Botón "← Atrás"** en las lecciones. Al volver a un ejercicio ya respondido se
   muestra la solución (modo repaso) y no se vuelve a puntuar.
 - **Imágenes opcionales** en cualquier paso: basta con agregar al ejercicio

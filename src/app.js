@@ -65,27 +65,28 @@
     }, unit.lessons.map((lesson, j) => {
       const i = UNIT_START[k] + j;
       const done = progress.completed[lesson.id];
-      const prevDone = i === 0 || progress.completed[ALL_LESSONS[i - 1].id];
-      const locked = !done && !prevDone;
-      let cls = "lesson-node";
-      if (done)
-        cls += " done";
-      else if (locked)
-        cls += " locked";
+      const cls = "lesson-node" + (done ? " done" : "");
       return /* @__PURE__ */ React.createElement("div", {
         className: "node-row",
         key: lesson.id
       }, /* @__PURE__ */ React.createElement("button", {
         className: cls,
-        disabled: locked,
-        title: locked ? "Completa la lección anterior" : lesson.title,
-        onClick: () => !locked && onStart(i)
-      }, locked ? "\uD83D\uDD12" : done ? "✓" : lesson.icon), /* @__PURE__ */ React.createElement("span", {
+        title: lesson.title,
+        onClick: () => onStart(i)
+      }, done ? "✓" : lesson.icon), /* @__PURE__ */ React.createElement("span", {
         className: "lesson-label"
       }, lesson.title), j < unit.lessons.length - 1 && /* @__PURE__ */ React.createElement("div", {
         className: "connector"
       }));
     })))));
+  }
+  function randomOrder(n) {
+    const a = Array.from({ length: n }, (_, i) => i);
+    for (let i = n - 1;i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
   }
   function LessonImage({ image, revealed }) {
     const [failed, setFailed] = useState(false);
@@ -121,6 +122,7 @@
     const [ready, setReady] = useState(false);
     const [lastCorrect, setLastCorrect] = useState(null);
     const [correctCount, setCorrectCount] = useState(0);
+    const [optionOrders] = useState(() => lesson.exercises.map((e) => e.type === "multiple-choice" ? randomOrder(e.options.length) : null));
     const graderRef = useRef(() => false);
     const registerGrader = useCallback((fn) => graderRef.current = fn, []);
     const onReady = useCallback((v) => setReady(v), []);
@@ -206,6 +208,7 @@
       exercise,
       locked: locked || !atFrontier,
       review: answered,
+      optionOrder: optionOrders[step],
       onReady,
       registerGrader
     }), /* @__PURE__ */ React.createElement("div", {

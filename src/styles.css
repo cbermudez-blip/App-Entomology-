@@ -17,6 +17,10 @@
   --bg: #0b0d0e;
   --card: #15191b;
   --card-2: #1e2326;
+  /* Cajones interactivos (opciones, pares, orden): más claros que el fondo y con borde visible */
+  --surface: #2a343b;
+  --surface-hover: #34414a;
+  --border: #6b7b86;
   --radius: 16px;
   --shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
   font-family:
@@ -259,15 +263,15 @@ button {
 .option {
   text-align: left;
   padding: 16px 18px;
-  border: 2px solid var(--line);
+  border: 2px solid var(--border);
   border-bottom-width: 4px;
   border-radius: 14px;
-  background: var(--card);
+  background: var(--surface);
   font-size: 1rem;
   transition: all 0.08s;
 }
 .option:hover:not(:disabled) {
-  background: var(--card-2);
+  background: var(--surface-hover);
 }
 .option.selected {
   border-color: var(--green-text);
@@ -289,10 +293,10 @@ button {
 .blank-input {
   width: 100%;
   padding: 16px 18px;
-  border: 2px solid var(--line);
+  border: 2px solid var(--border);
   border-bottom-width: 4px;
   border-radius: 14px;
-  background: var(--card);
+  background: var(--surface);
   color: var(--ink);
   font-size: 1.05rem;
   font-family: inherit;
@@ -322,10 +326,10 @@ button {
 }
 .match-item {
   padding: 13px 14px;
-  border: 2px solid var(--line);
+  border: 2px solid var(--border);
   border-bottom-width: 4px;
   border-radius: 12px;
-  background: var(--card);
+  background: var(--surface);
   font-size: 0.92rem;
   text-align: left;
   min-height: 56px;
@@ -349,7 +353,7 @@ button {
   gap: 10px;
 }
 .pair-row {
-  background: var(--card);
+  background: var(--surface);
   border: 2px solid var(--green-text);
   border-radius: 12px;
   padding: 12px 14px;
@@ -373,10 +377,10 @@ button {
   align-items: center;
   gap: 10px;
   padding: 14px 16px;
-  border: 2px solid var(--line);
+  border: 2px solid var(--border);
   border-bottom-width: 4px;
   border-radius: 12px;
-  background: var(--card);
+  background: var(--surface);
   font-size: 0.95rem;
 }
 .order-item .rank {
@@ -390,8 +394,8 @@ button {
   gap: 6px;
 }
 .order-controls button {
-  border: 1px solid var(--line);
-  background: var(--card-2);
+  border: 1px solid var(--border);
+  background: var(--surface-hover);
   color: var(--ink);
   border-radius: 8px;
   width: 34px;
@@ -404,8 +408,8 @@ button {
 
 /* ---- Tarjeta de repaso (info) ---- */
 .info-card {
-  background: var(--card);
-  border: 2px solid var(--line);
+  background: var(--surface);
+  border: 2px solid var(--border);
   border-left: 6px solid var(--green-text);
   border-radius: 14px;
   padding: 14px 18px;

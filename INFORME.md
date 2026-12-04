@@ -128,8 +128,8 @@ resultados concretos:
 
 Gregorio Samsa (Demo) carga en el navegador (de computador o celular) y muestra:
 
-- Un **mapa de lecciones** al estilo Duolingo, donde las lecciones se van
-  desbloqueando en orden a medida que se completan.
+- Un **mapa de lecciones** al estilo Duolingo, con todas las lecciones
+  disponibles desde el inicio para estudiarlas en el orden que se prefiera.
 - Los **cuatro tipos de ejercicio** operativos, con **retroalimentación
   inmediata**: al responder, la app indica si es correcto y muestra una
   explicación del tema.

@@ -30,6 +30,7 @@
     exercise,
     locked,
     review,
+    optionOrder,
     onReady,
     registerGrader,
   }) {
@@ -40,9 +41,14 @@
       onReady(selected !== null);
     }, [selected]);
 
+    // `selected` y `exercise.answer` usan siempre el índice ORIGINAL de la opción;
+    // `optionOrder` solo cambia el orden en que se muestran.
+    const order = optionOrder || exercise.options.map((_, i) => i);
+
     return (
       <div className="options">
-        {exercise.options.map((opt, i) => {
+        {order.map((i) => {
+          const opt = exercise.options[i];
           let cls = "option";
           if (locked) {
             if (i === exercise.answer) cls += " correct";
