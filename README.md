@@ -15,13 +15,9 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   - Ordenar la clasificación taxonómica
 - **Gamificación:** XP, racha diaria (🔥), corazones/vidas (❤️), barra de progreso.
 - **Progreso persistente** en `localStorage` (XP, racha y lecciones completadas).
-- **Contenido real de Diptera**, en dos secciones:
-  - **Sección 1, Caracteres del Orden Diptera:** un módulo de contexto general
-    (taxonomía y mapa morfológico) y un módulo por bloque de caracteres (cabeza,
-    tórax, alas, patas, abdomen, estados inmaduros y daño).
-  - **Sección 2, Clasificación, hábitos y familias:** generalidades y hábitos
-    tróficos, morfología diagnóstica, suborden Nematocera y jerarquía
-    taxonómica.
+- **Contenido real de Diptera**, en la sección _Caracteres del Orden Diptera_: un
+  módulo de contexto general (taxonomía y mapa morfológico) y un módulo por bloque
+  de caracteres (cabeza, tórax, alas, patas, abdomen, estados inmaduros y daño).
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin

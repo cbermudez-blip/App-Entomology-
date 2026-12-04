@@ -48,10 +48,8 @@ avanzar con seguridad y validar la idea sin complicaciones innecesarias.
 Antes de programar nada, lo primero fue decidir **qué se iba a enseñar**. Se tomó
 como columna vertebral la presentación `12Diptera.pptx`, porque es la que define
 qué temas entran en el curso y en qué orden. A partir de ahí, el contenido se
-organizó en dos secciones.
-
-**Sección 1 — Caracteres del Orden Diptera.** Abre con un módulo de contexto
-general y continúa con un módulo por cada bloque de caracteres:
+organizó en una sección, **Caracteres del Orden Diptera**, que abre con un módulo
+de contexto general y continúa con un módulo por cada bloque de caracteres:
 
 1. **Contexto general del orden** — qué es Diptera, un mapa de su clasificación
    (Nematocera y Brachycera, hasta Calyptratae y Oestroidea) y un mapa de los
@@ -66,12 +64,8 @@ general y continúa con un módulo por cada bloque de caracteres:
 6. **Abdomen y órganos reproductores** — oviscapto, quetotaxia y pigmentación.
 7. **Estados inmaduros y daño** — pupa, larva y síntomas en la planta.
 
-**Sección 2 — Clasificación, hábitos y familias.** Reúne el contenido de la
-primera versión: generalidades y hábitos tróficos, morfología diagnóstica,
-suborden Nematocera y ejercicios para ordenar la jerarquía taxonómica.
-
-Cada módulo de la Sección 1 empieza con tarjetas de repaso que resumen los
-caracteres, y después propone ejercicios para practicarlos.
+Cada módulo empieza con tarjetas de repaso que resumen los caracteres, y después
+propone ejercicios para practicarlos.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.
@@ -139,10 +133,10 @@ Gregorio Samsa (Demo) carga en el navegador (de computador o celular) y muestra:
 
 ### 3.2. Contenido real de Diptera
 
-Las cuatro lecciones contienen preguntas basadas en el material del curso, no en
-relleno genérico. Se cubren generalidades, hábitos tróficos, morfología
-diagnóstica, el suborden Nematocera y la jerarquía taxonómica, con familias
-concretas como Tipulidae, Culicidae, Cecidomyiidae, Syrphidae, Tephritidae,
+Los siete módulos contienen preguntas basadas en el material del curso, no en
+relleno genérico. Se cubren el contexto general del orden y los seis bloques de
+caracteres (cabeza, tórax, alas, patas, abdomen y estados inmaduros), con
+familias concretas como Tipulidae, Culicidae, Syrphidae, Tephritidae,
 Calliphoridae y Tachinidae, entre otras.
 
 ### 3.3. Objetivo específico cumplido: la app está publicada en GitHub y es visible para todos
@@ -206,10 +200,10 @@ accesible.
 La prioridad es **enriquecer y afinar el contenido**, que es el corazón de la
 herramienta:
 
-- **Completar la clasificación.** Esta fase cubrió las generalidades, la
-  morfología, el suborden Nematocera y la jerarquía general. Falta desarrollar a
-  fondo el suborden **Brachycera** (incluyendo Orthorrhapha, Aschiza,
-  Acalyptratae y Calyptratae) con sus superfamilias y familias.
+- **Completar la clasificación.** Esta fase cubrió el contexto general del orden y
+  los seis bloques de caracteres. Falta desarrollar los hábitos tróficos y, por
+  familias, los subórdenes **Nematocera** y **Brachycera** (incluyendo
+  Orthorrhapha, Aschiza, Acalyptratae y Calyptratae) con sus superfamilias.
 - **Integrar las grabaciones de audio** de clase como complemento: fragmentos
   cortos que amplíen una explicación o aclaren un concepto difícil.
 - **Añadir imágenes reales** de los insectos y de sus caracteres diagnósticos.
