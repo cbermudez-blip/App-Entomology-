@@ -67,6 +67,12 @@ de contexto general y continúa con un módulo por cada bloque de caracteres:
 Cada módulo empieza con tarjetas de repaso que resumen los caracteres, y después
 propone ejercicios para practicarlos.
 
+Una segunda sección, **General**, reúne una lección con conocimientos que valen para
+los insectos en general: los **hábitos alimentarios** (fitofagia, zoofagia,
+saprofagia, micetofagia y su ubicación en el ambiente), el **fenotipo extendido**
+(la huella que el insecto deja en el cultivo) y los **doce tipos de daño mecánico**
+que producen en las plantas.
+
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.
 
@@ -137,7 +143,8 @@ Los siete módulos contienen preguntas basadas en el material del curso, no en
 relleno genérico. Se cubren el contexto general del orden y los seis bloques de
 caracteres (cabeza, tórax, alas, patas, abdomen y estados inmaduros), con
 familias concretas como Tipulidae, Culicidae, Syrphidae, Tephritidae,
-Calliphoridae y Tachinidae, entre otras.
+Calliphoridae y Tachinidae, entre otras. La sección General añade una lección de
+hábitos alimentarios, fenotipo extendido y tipos de daño en las plantas.
 
 ### 3.3. Objetivo específico cumplido: la app está publicada en GitHub y es visible para todos
 
@@ -201,9 +208,10 @@ La prioridad es **enriquecer y afinar el contenido**, que es el corazón de la
 herramienta:
 
 - **Completar la clasificación.** Esta fase cubrió el contexto general del orden y
-  los seis bloques de caracteres. Falta desarrollar los hábitos tróficos y, por
-  familias, los subórdenes **Nematocera** y **Brachycera** (incluyendo
-  Orthorrhapha, Aschiza, Acalyptratae y Calyptratae) con sus superfamilias.
+  los seis bloques de caracteres, además de los hábitos alimentarios en la sección
+  General. Falta desarrollar, por familias, los subórdenes **Nematocera** y
+  **Brachycera** (incluyendo Orthorrhapha, Aschiza, Acalyptratae y Calyptratae)
+  con sus superfamilias.
 - **Integrar las grabaciones de audio** de clase como complemento: fragmentos
   cortos que amplíen una explicación o aclaren un concepto difícil.
 - **Añadir imágenes reales** de los insectos y de sus caracteres diagnósticos.

@@ -888,6 +888,425 @@ const COURSE = {
         },
       ],
     },
+    // =========================================================================
+    // GENERAL — Hábitos alimentarios y fenotipo extendido
+    // Una sola lección, válida para insectos en general (no solo Diptera).
+    // =========================================================================
+    {
+      id: "general",
+      title: "General",
+      lessons: [
+        {
+          id: "gen-habitos",
+          title: "Hábitos alimentarios y fenotipo extendido",
+          icon: "🍃",
+          exercises: [
+            // ------------------------------------------------ 1. Fitofagia
+            {
+              type: "info",
+              title: "Fitofagia: consumo de tejidos vegetales (1 de 2)",
+              bullets: [
+                "Fitofagia viene del griego fitos = planta y fagia = comer. Equivale a la herbivoría, término de origen latino.",
+                "Filófagos: consumen la lámina de las hojas (filo = hoja).",
+                "Mesofilófagos: sus larvas se alimentan solo del mesófilo, el tejido celular interno entre las dos epidermis de la hoja. Dan lugar al hábito minador.",
+                "Espermófagos: consumen semillas. Son relevantes como plagas de granos y de semillas almacenadas.",
+                "Carpófagos: consumen frutos. Antófagos: consumen estructuras florales.",
+                "Palinófagos o polinívoros: se alimentan de polen. Melífagos o melívoros: de miel o sustancias azucaradas.",
+                "Nectarívoros, sucrófagos o glucófagos: se alimentan de néctar floral o de soluciones de glucosa y sacarosa, en la etapa adulta.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué significa fitofagia?",
+              options: [
+                "Alimentarse de plantas (fitos = planta, fagia = comer)",
+                "Alimentarse de animales",
+                "Alimentarse de hongos",
+                "Alimentarse de materia en descomposición",
+              ],
+              answer: 0,
+              explanation:
+                "Fitofagia es el consumo de tejidos vegetales; equivale a la herbivoría, que viene del latín.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Las larvas de los mesofilófagos se alimentan exclusivamente de:",
+              options: [
+                "El mesófilo, el tejido interno entre las dos epidermis de la hoja",
+                "La epidermis externa de la hoja",
+                "La savia del floema",
+                "Las raíces",
+              ],
+              answer: 0,
+              explanation:
+                "Al consumir solo el mesófilo, estas larvas dan lugar al hábito minador.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada hábito fitófago con lo que consume.",
+              pairs: [
+                { left: "Filófagos", right: "La lámina de las hojas" },
+                { left: "Espermófagos", right: "Semillas" },
+                { left: "Carpófagos", right: "Frutos" },
+                { left: "Antófagos", right: "Estructuras florales" },
+                { left: "Palinófagos", right: "Polen" },
+              ],
+              explanation:
+                "El prefijo indica el órgano que se consume: filo = hoja, esperma = semilla, carpo = fruto, anto = flor, palino = polen.",
+            },
+            // ---------------------------------------- Fitofagia (2 de 2)
+            {
+              type: "info",
+              title: "Fitofagia: consumo de tejidos vegetales (2 de 2)",
+              bullets: [
+                "Cecidófagos: se alimentan de agallas (cecido = agalla).",
+                "Sucívoros o fleófagos: succionan savia o floema. Los filofleófagos lo hacen en el follaje y los rizofleófagos o rizocívoros, en el sistema radicular.",
+                "Xilófagos o caulívoros: barrenadores y consumidores de madera y troncos leñosos.",
+                "Rizófagos: consumen raíces, ya sea succionando, haciendo galerías internas o masticando la raíz por fuera.",
+                "Relaciones fitófilas especializadas: la mirmecocoria (transporte y dispersión de semillas por hormigas atraídas por aceites) y la habitación de estructuras vegetales como fitotelmatas, domacios y nectarios extraflorales.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada hábito con el recurso del que se alimenta.",
+              pairs: [
+                { left: "Xilófagos", right: "Madera y troncos leñosos" },
+                { left: "Rizófagos", right: "Raíces" },
+                { left: "Cecidófagos", right: "Agallas" },
+                { left: "Sucívoros (fleófagos)", right: "Savia o floema" },
+                { left: "Melífagos", right: "Miel o sustancias azucaradas" },
+              ],
+              explanation:
+                "Xilo = madera, rizo = raíz, cecido = agalla, sucívoro y fleófago = que succiona savia o floema, meli = miel.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "Los organismos que se alimentan de agallas se llaman ___.",
+              answer: "cecidófagos",
+              accepted: [
+                "cecidófagos",
+                "cecidofagos",
+                "cecidófago",
+                "cecidofago",
+              ],
+              explanation:
+                "Cecido significa agalla; los cecidófagos se alimentan de ellas.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Cómo se llama el transporte y la dispersión de semillas por hormigas atraídas por aceites?",
+              options: [
+                "Mirmecocoria",
+                "Cecidogénesis",
+                "Fitotelmata",
+                "Domacio",
+              ],
+              answer: 0,
+              explanation:
+                "La mirmecocoria es una relación fitófila especializada: las hormigas dispersan las semillas.",
+            },
+            // ------------------------------------------------ 2. Zoofagia
+            {
+              type: "info",
+              title: "Zoofagia: afinidad por los animales",
+              bullets: [
+                "Depredadores: de vida libre; capturan, matan y consumen a otros insectos (por ejemplo, mariquitas sobre áfidos y larvas de Neuroptera).",
+                "Parásitos: viven a expensas de un hospedero sin causarle la muerte al terminar su ciclo. Ectoparásitos: se alimentan desde fuera con estiletes perforantes (mosquitos hematófagos). Endoparásitos: viven dentro de los tejidos del animal (larvas de moscas que causan «nuches» en el ganado).",
+                "Parasitoides: su larva se alimenta del hospedero y, obligatoriamente, termina con su vida al completar el ciclo. Ectoparasitoides: se alimentan por fuera del cuerpo de la larva o ninfa. Endoparasitoides: se desarrollan dentro del hospedero.",
+                "Hematófagos: consumen sangre de mamíferos y otros vertebrados.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada hábito zoófago con su descripción.",
+              pairs: [
+                {
+                  left: "Depredadores",
+                  right: "Capturan, matan y consumen a otros insectos",
+                },
+                {
+                  left: "Parásitos",
+                  right:
+                    "Viven a expensas del hospedero sin matarlo al terminar su ciclo",
+                },
+                {
+                  left: "Parasitoides",
+                  right:
+                    "Su larva mata obligatoriamente al hospedero al completar su ciclo",
+                },
+                {
+                  left: "Hematófagos",
+                  right: "Consumen sangre de mamíferos y otros vertebrados",
+                },
+              ],
+              explanation:
+                "La diferencia clave entre parásito y parasitoide es el destino del hospedero: el parasitoide siempre lo mata.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Una avispita pone su huevo en un áfido. La larva lo devora por dentro, lo momifica y emerge por un orificio circular. ¿Qué es?",
+              options: [
+                "Un endoparasitoide",
+                "Un ectoparásito",
+                "Un depredador",
+                "Un ectoparasitoide",
+              ],
+              answer: 0,
+              explanation:
+                "Se desarrolla dentro del hospedero y lo mata: es un endoparasitoide.",
+            },
+            // -------------------------- 3 y 4. Saprofagia y micetofagia; 5. ambiente
+            {
+              type: "info",
+              title: "Saprofagia, micetofagia y ambiente",
+              bullets: [
+                "Saprófagos o detritívoros: consumen materia orgánica vegetal o animal en descomposición. Coprófagos: heces y excrementos (escarabajos peloteros). Necrófagos: cadáveres o carne animal en descomposición.",
+                "Micetófagos, fungívoros o micófagos: consumen hongos y estructuras micelares (por ejemplo, hormigas arrieras que cortan hojas para cultivar y comer el micelio del hongo en sus nidos subterráneos).",
+                "Según su ubicación: los hipógeos se desarrollan o alimentan bajo el nivel del suelo; los epígeos, en el estrato aéreo (hojas, tallos, ramas y flores).",
+                "Los acuáticos se desarrollan en aguas lóticas (corrientes, como los ríos) o lénticas (estancadas, como lagos y lagunas).",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada hábito con lo que consume.",
+              pairs: [
+                {
+                  left: "Saprófagos (detritívoros)",
+                  right: "Materia orgánica vegetal o animal en descomposición",
+                },
+                { left: "Coprófagos", right: "Heces y excrementos animales" },
+                {
+                  left: "Necrófagos",
+                  right: "Cadáveres o carne animal en descomposición",
+                },
+                {
+                  left: "Micetófagos",
+                  right: "Hongos y estructuras micelares",
+                },
+              ],
+              explanation:
+                "Sapro = en descomposición, copro = heces, necro = cadáver, mico o miceto = hongo.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Las hormigas arrieras cortan hojas y las llevan a sus nidos subterráneos. ¿De qué se alimentan finalmente?",
+              options: [
+                "Del micelio del hongo que cultivan",
+                "De las hojas frescas que cortan",
+                "De la savia del floema",
+                "De la madera",
+              ],
+              answer: 0,
+              explanation:
+                "Cultivan un hongo sobre las hojas y se alimentan de su micelio: son micetófagos.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada término con su significado.",
+              pairs: [
+                {
+                  left: "Hipógeos",
+                  right: "Se desarrollan o alimentan bajo el nivel del suelo",
+                },
+                {
+                  left: "Epígeos",
+                  right:
+                    "Se alimentan en el estrato aéreo: hojas, tallos, ramas y flores",
+                },
+                {
+                  left: "Aguas lóticas",
+                  right: "Con corriente, como los ríos",
+                },
+                {
+                  left: "Aguas lénticas",
+                  right: "Estancadas, como lagos y lagunas",
+                },
+              ],
+              explanation:
+                "Hipo = debajo y epi = sobre el suelo. Lótico viene de corriente; léntico, de agua quieta.",
+            },
+            // -------------------------------------------- Fenotipo extendido
+            {
+              type: "info",
+              title: "El fenotipo extendido",
+              bullets: [
+                "Es la huella, estructura o residuo biológico que el insecto deja en el agrosistema y que evidencia su presencia.",
+                "Incluye: exuvias (cutículas viejas de muda), excrementos característicos (en bolitas o en caminos), nidos estructurados (hormigas y termitas), ornamentaciones de cera y caminos.",
+                "Fumagina: costra negra de micelio fúngico sobre las hojas. Coloniza la mielecilla azucarada que excretan los insectos succionadores e impide la fotosíntesis.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué es el fenotipo extendido?",
+              options: [
+                "La huella, estructura o residuo biológico que el insecto deja en el agrosistema",
+                "La forma del cuerpo del insecto adulto",
+                "La coloración de las alas",
+                "El número de generaciones por año",
+              ],
+              answer: 0,
+              explanation:
+                "Es lo que el insecto deja tras de sí y delata su presencia: exuvias, excrementos, nidos, cera, caminos y fumagina.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Cuál es un ejemplo de fenotipo extendido?",
+              options: [
+                "Las exuvias, cutículas viejas que quedan tras la muda",
+                "Las antenas del insecto",
+                "Los ojos compuestos",
+                "Los halterios",
+              ],
+              answer: 0,
+              explanation:
+                "Las exuvias son un residuo que el insecto deja. Antenas, ojos y halterios son partes de su cuerpo.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué es la fumagina?",
+              options: [
+                "Una costra negra de micelio fúngico que coloniza la mielecilla excretada por insectos succionadores",
+                "Una agalla inducida por hiperplasia celular",
+                "Un camino de excrementos dentro de una mina",
+                "Una cutícula vieja de muda",
+              ],
+              answer: 0,
+              explanation:
+                "Al cubrir la hoja, la fumagina impide la fotosíntesis.",
+            },
+            // ------------------------------------------- Daño mecánico (1)
+            {
+              type: "info",
+              title: "Daño mecánico en plantas (1 de 2)",
+              bullets: [
+                "Minaduras en serpentina: galerías sinuosas en el mesófilo, con epidermis translúcida y un camino central negro de excrementos (frass). Mesofilófagos: larvas de dípteros o microlepidópteros.",
+                "Minaduras en mancha o ampolla: consumo localizado del mesófilo; la lámina forma una ampolla que luego se tuesta y se quema con el sol. Mesofilófagos.",
+                "Mordedura típica: masticación en el margen de la hoja. Es irregular en escarabajos, redondeada en hormigas arrieras y en círculos casi perfectos en abejas cortadoras. Filófagos masticadores.",
+                "Perdigoneado: perforaciones circulares u ovaladas en el centro de la lámina, como disparos de perdigón, visibles a contraluz. Ciertos coleópteros filófagos masticadores.",
+                "Punteado: manchas diminutas blanquecinas por la extracción localizada de clorofila y fluidos celulares. Sucívoros o fleófagos (picadores-succionadores).",
+                "Barrenado: túneles y galerías internas en frutos, tallos o semillas (por ejemplo, brocas). Carpófagos, caulívoros y espermófagos endófitos.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada tipo de daño con su descripción.",
+              pairs: [
+                {
+                  left: "Minadura en serpentina",
+                  right:
+                    "Galerías sinuosas en el mesófilo con un camino central negro de frass",
+                },
+                {
+                  left: "Perdigoneado",
+                  right:
+                    "Perforaciones circulares como disparos de perdigón, visibles a contraluz",
+                },
+                {
+                  left: "Punteado",
+                  right:
+                    "Manchas blanquecinas por extracción de clorofila y fluidos",
+                },
+                {
+                  left: "Barrenado",
+                  right: "Túneles internos en frutos, tallos o semillas",
+                },
+                {
+                  left: "Esqueletización",
+                  right: "Consumo del parénquima que respeta las nervaduras",
+                },
+              ],
+              explanation:
+                "Cada daño deja un patrón distinto en la planta, que permite deducir el hábito trófico del insecto.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "El margen de una hoja muestra cortes en círculos casi perfectos. ¿Qué lo causó?",
+              options: [
+                "Abejas cortadoras",
+                "Escarabajos",
+                "Hormigas arrieras",
+                "Trips",
+              ],
+              answer: 0,
+              explanation:
+                "En la mordedura típica, el corte es irregular en escarabajos, redondeado en hormigas arrieras y en círculos casi perfectos en abejas cortadoras.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "En una minadura en mancha o ampolla, ¿qué ocurre con la ampolla que forma la lámina?",
+              options: [
+                "Se tuesta y se quema con la radiación solar",
+                "Se cubre de fumagina",
+                "Se transforma en una agalla",
+                "Se cierra con hilos de seda",
+              ],
+              answer: 0,
+              explanation:
+                "La ampolla reactiva, formada tras el consumo del mesófilo, se tuesta con el sol.",
+            },
+            // ------------------------------------------- Daño mecánico (2)
+            {
+              type: "info",
+              title: "Daño mecánico en plantas (2 de 2)",
+              bullets: [
+                "Agallas (cecidogénesis): crecimientos anormales en la lámina foliar, inducidos por hiperplasia e hipertrofia celular como respuesta de defensa. Cecidófagos: insectos y ácaros inductores.",
+                "Daño en cogollo: destrucción de la yema terminal en gramíneas (poáceas), como el maíz atacado por Spodoptera, lo que frena el crecimiento. Filófagos cogolleros.",
+                "Plateado: lesiones plateadas o blanquecinas por el raspado de la epidermis y la succión de la savia que rezuma. Raspadores-succionadores del orden Thysanoptera (trips).",
+                "Galerías subcorticales: túneles ramificados en la madera o bajo la corteza. Xilófagos (escarabajos y gorgojos).",
+                "Esqueletización: consumo total del parénquima foliar, respetando las nervaduras, que dejan la lámina como un esqueleto transparente. Filófagos masticadores especializados.",
+                "Pegado y enrollado foliar: hojas unidas con hilos de seda, que forman refugios donde la larva vive y se alimenta. Larvas de Lepidoptera.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada daño con el organismo o hábito típico que lo causa.",
+              pairs: [
+                {
+                  left: "Plateado",
+                  right: "Trips (Thysanoptera), raspadores-succionadores",
+                },
+                {
+                  left: "Daño en cogollo",
+                  right: "Spodoptera en maíz, filófagos cogolleros",
+                },
+                {
+                  left: "Galerías subcorticales",
+                  right: "Xilófagos: escarabajos y gorgojos",
+                },
+                {
+                  left: "Pegado y enrollado foliar",
+                  right: "Larvas de Lepidoptera que tejen seda",
+                },
+                {
+                  left: "Agallas",
+                  right: "Cecidófagos: insectos y ácaros inductores",
+                },
+              ],
+              explanation:
+                "Reconocer el daño ayuda a identificar el grupo de insectos responsable, aunque el insecto ya no esté presente.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "El plateado lo producen los trips, insectos del orden ___.",
+              answer: "Thysanoptera",
+              accepted: ["thysanoptera"],
+              explanation:
+                "Los trips (Thysanoptera) raspan la epidermis y succionan la savia que rezuma, y dejan lesiones plateadas.",
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
 

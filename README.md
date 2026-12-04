@@ -18,6 +18,9 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
 - **Contenido real de Diptera**, en la sección _Orden Diptera_: un
   módulo de contexto general (taxonomía y mapa morfológico) y un módulo por bloque
   de caracteres (cabeza, tórax, alas, patas, abdomen, estados inmaduros y daño).
+  Una segunda sección, _General_, tiene una lección sobre hábitos alimentarios
+  (fitofagia, zoofagia, saprofagia, micetofagia y ambiente), fenotipo extendido y
+  tipos de daño mecánico en plantas.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin
