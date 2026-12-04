@@ -13,14 +13,14 @@ const COURSE = {
   title: "Entomología",
   units: [
     // =========================================================================
-    // SECCIÓN 1 — CARACTERES DIAGNÓSTICOS DEL ORDEN DIPTERA
+    // ORDEN DIPTERA — CARACTERES DIAGNÓSTICOS
     // Módulo inicial de contexto (taxonomía + mapa morfológico) y un módulo por
     // cada bloque de caracteres. Tipo "info" = tarjeta de repaso (no puntúa).
     // =========================================================================
     {
       id: "caracteres",
       order: "Diptera",
-      title: "Sección 1 · Caracteres del Orden Diptera",
+      title: "Orden Diptera",
       lessons: [
         // ---------------------------------------------------------------------
         {

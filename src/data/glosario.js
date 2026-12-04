@@ -19,7 +19,6 @@
     ABD: "Abdomen",
     INM: "Estados inmaduros",
     DAN: "Daño en la planta",
-    TRO: "Hábitos tróficos",
     GEN: "Términos generales",
   };
 
@@ -92,11 +91,6 @@
       "Superfamilia de Acalyptratae que incluye Tephritidae y Lonchaeidae. Las hembras tienen un oviscapto telescópico para depositar los huevos dentro de tejidos vegetales.",
     ],
     [
-      "Lepidoptera",
-      C.TAX,
-      "Orden de insectos (mariposas y polillas). En el curso aparece como hospedero de los Tachinidae parasitoides.",
-    ],
-    [
       "Rangos taxonómicos",
       C.TAX,
       "Niveles de la jerarquía de clasificación, del más general al más particular: orden, suborden, infraorden, sección, superfamilia y familia.",
@@ -124,18 +118,6 @@
       C.FAM,
       "Mosquitos o zancudos (Nematocera). Tienen escamas sobre las venas alares. Las hembras pican con una probóscide alargada. Son vectores biológicos de malaria, dengue, fiebre amarilla, chikungunya y encefalitis.",
       ["mosquitos", "zancudos"],
-    ],
-    [
-      "Ceratopogonidae",
-      C.FAM,
-      "Jejenes diminutos (Nematocera) con mandíbulas cortantes y vena M usualmente con dos ramas. Incluye Culicoides, hematófagos, y Forcipomyia, polinizador del cacao.",
-      ["jejenes", "no-see-ums"],
-    ],
-    [
-      "Simuliidae",
-      C.FAM,
-      "Moscas negras (Nematocera). Las hembras de muchas especies son hematófagas y sus larvas son acuáticas.",
-      ["moscas negras"],
     ],
     [
       "Bibionidae",
@@ -212,11 +194,6 @@
       ["moscas del vinagre"],
     ],
     [
-      "Chloropidae",
-      C.FAM,
-      "Familia de Acalyptratae mencionada en el curso entre las otras familias tratadas.",
-    ],
-    [
       "Muscidae",
       C.FAM,
       "Moscas domésticas y afines (Muscoidea). Tienen subescutelo plano, meron desnudo, sin microquetas subescutelares, y aparato bucal chupador-lameador.",
@@ -253,17 +230,6 @@
       ["polinizador del cacao"],
     ],
     [
-      "Culicoides",
-      C.FAM,
-      "Género de Ceratopogonidae de especies hematófagas, en contraste con Forcipomyia.",
-    ],
-    [
-      "Mayetiola destructor",
-      C.FAM,
-      "Mosca de Hesse. Es un cecidómido (Cecidomyiidae) que causa daño económico en el trigo.",
-      ["mosca de Hesse"],
-    ],
-    [
       "Anastrepha, Ceratitis y Rhagoletis",
       C.FAM,
       "Géneros de verdaderas moscas de la fruta (Tephritidae). Anastrepha curvicauda tiene un oviscapto curvado en forma de hoz.",
@@ -276,12 +242,6 @@
       "Mosca doméstica (Muscidae). Es un ejemplo de díptero sapro-necrófago.",
       ["mosca doméstica"],
     ],
-    [
-      "Theobroma cacao",
-      C.FAM,
-      "El cacao, cultivo cuya polinización depende de Forcipomyia.",
-      ["cacao"],
-    ],
 
     // ------------------------------------------------------ CABEZA Y SENTIDOS
     [
@@ -290,7 +250,6 @@
       "Apéndice sensorial de la cabeza. Su longitud y su número de segmentos separan Nematocera (largas, con más de 5 a 7 segmentos flagelares libres) de Brachycera (cortas, con 3 segmentos o menos).",
       ["antenas", "antenal"],
     ],
-    ["Escapo", C.CAB, "Primer segmento de la antena, el más basal."],
     [
       "Pedicelo",
       C.CAB,
@@ -653,13 +612,6 @@
       ["fenestras"],
       ["fenestra"],
     ],
-    [
-      "Escamas",
-      C.ALA,
-      "Pelos aplanados que cubren una superficie. En Culicidae forman escamas densas a lo largo de las venas alares.",
-      ["escamas alares"],
-      ["escamas"],
-    ],
 
     // ----------------------------------------------------------------- PATAS
     [
@@ -768,13 +720,6 @@
       ["eucéfal"],
     ],
     [
-      "Larva hemicéfala",
-      C.INM,
-      "Larva con la cápsula cefálica parcialmente reducida. En el curso se menciona junto con la eucéfala en Nematocera.",
-      ["hemicéfala", "hemicéfalas"],
-      ["hemicéfal"],
-    ],
-    [
       "Larva acéfala y ápoda",
       C.INM,
       "Larva con la cabeza invaginada y reducida, sin patas, con un par de ganchos bucales esclerotizados que se mueven en plano vertical. Según el material del curso, es propia de Brachycera.",
@@ -831,12 +776,6 @@
       ["minadura", "minador", "serpentina"],
     ],
     [
-      "Mesófilo",
-      C.DAN,
-      "Tejido interno de la hoja, entre las dos epidermis. Las larvas minadoras excavan sus galerías en él.",
-      ["mesófilo foliar"],
-    ],
-    [
       "Frass",
       C.DAN,
       "Heces de la larva, visibles como una línea oscura dentro de la mina.",
@@ -854,91 +793,6 @@
       "Destrucción y consumo del embrión de la semilla en el suelo, antes de germinar. Ejemplo: Anthomyiidae.",
       ["espermófagas", "espermófago"],
       ["espermofag", "espermófag"],
-    ],
-
-    // ------------------------------------------------------ HÁBITOS TRÓFICOS
-    [
-      "Hábito trófico",
-      C.TRO,
-      "Forma de alimentación de una especie. En Diptera se agrupan en fitófagos, zoófagos y sapro-necrófagos.",
-      ["matriz trófica", "gremio", "hábitos tróficos", "trófico", "tróficos"],
-      ["trófic", "gremio"],
-    ],
-    [
-      "Fitófago",
-      C.TRO,
-      "Que se alimenta de plantas. Ejemplos: minadores de hojas (Agromyzidae) y verdaderas moscas de la fruta (Tephritidae).",
-      ["fitófagos"],
-      ["fitófag"],
-    ],
-    [
-      "Filófago",
-      C.TRO,
-      "Fitófago que se alimenta de las hojas. Ejemplo: minadores de hojas como Agromyzidae.",
-      ["filófagos"],
-      ["filófag"],
-    ],
-    [
-      "Zoófago",
-      C.TRO,
-      "Que se alimenta de animales. Incluye hematófagos, depredadores y parasitoides.",
-      ["zoófagos"],
-      ["zoófag"],
-    ],
-    [
-      "Hematófago",
-      C.TRO,
-      "Que se alimenta de sangre. Ejemplos: Culicidae, Tabanidae y las hembras de algunos Ceratopogonidae.",
-      ["hematófagos"],
-      ["hematófag"],
-    ],
-    [
-      "Depredador",
-      C.TRO,
-      "Que caza otros animales para alimentarse. Ejemplos: Asilidae, Dolichopodidae y larvas de Syrphidae.",
-      ["depredadores", "depredadoras", "afidófagas"],
-      ["depredador", "afidófag"],
-    ],
-    [
-      "Parasitoide",
-      C.TRO,
-      "Organismo cuya larva se desarrolla dentro o sobre un hospedero y lo mata. Ejemplo: Tachinidae.",
-      ["parasitoides"],
-      ["parasitoide"],
-    ],
-    [
-      "Sapro-necrófago",
-      C.TRO,
-      "Que se alimenta de materia en descomposición o de cadáveres. Ejemplos: Muscidae, Sarcophagidae y Calliphoridae.",
-      ["necrófago", "necrófagos", "saprófago"],
-      ["necrófag", "saprófag"],
-    ],
-    [
-      "Malaria, dengue y otras enfermedades",
-      C.TRO,
-      "Enfermedades que los mosquitos (Culicidae) transmiten como vectores: la malaria, causada por un parásito, y enfermedades virales como el dengue, la fiebre amarilla, el chikungunya y algunas encefalitis.",
-      ["malaria", "dengue", "fiebre amarilla", "chikungunya", "encefalitis"],
-      ["malaria", "dengue", "fiebre amarilla", "chikungunya", "encefalitis"],
-    ],
-    [
-      "Miasis",
-      C.TRO,
-      "Infestación de tejidos de un animal vivo por larvas de moscas. Ejemplo: Calliphoridae en ganado.",
-      ["miasis primaria"],
-    ],
-    [
-      "Vector biológico",
-      C.TRO,
-      "Organismo que transmite un patógeno y en el que este se desarrolla o se multiplica. Ejemplo: Culicidae, vector de malaria, dengue y fiebre amarilla.",
-      ["vector", "vectores"],
-      ["vector"],
-    ],
-    [
-      "Polinizador obligado",
-      C.TRO,
-      "Insecto del que depende la polinización de una planta. Ejemplo: Forcipomyia en el cacao.",
-      ["polinizador", "polinizadores"],
-      ["polinizador"],
     ],
 
     // ----------------------------------------------------- TÉRMINOS GENERALES

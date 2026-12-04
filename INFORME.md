@@ -48,7 +48,7 @@ avanzar con seguridad y validar la idea sin complicaciones innecesarias.
 Antes de programar nada, lo primero fue decidir **qué se iba a enseñar**. Se tomó
 como columna vertebral la presentación `12Diptera.pptx`, porque es la que define
 qué temas entran en el curso y en qué orden. A partir de ahí, el contenido se
-organizó en una sección, **Caracteres del Orden Diptera**, que abre con un módulo
+organizó en una sección, **Orden Diptera**, que abre con un módulo
 de contexto general y continúa con un módulo por cada bloque de caracteres:
 
 1. **Contexto general del orden** — qué es Diptera, un mapa de su clasificación
