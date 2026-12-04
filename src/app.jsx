@@ -8,12 +8,51 @@
 (function () {
   const { useState, useEffect, useRef, useCallback } = React;
   const UNITS = window.COURSE.units;
-  // Lista plana de lecciones (en orden) para el desbloqueo secuencial entre secciones.
+  // Lista plana de lecciones, en el orden del mapa.
   const ALL_LESSONS = UNITS.flatMap((u) => u.lessons);
   // Índice global de la primera lección de cada sección.
   const UNIT_START = UNITS.map((_, k) =>
     UNITS.slice(0, k).reduce((n, u) => n + u.lessons.length, 0),
   );
+
+  // ----------------------------------------------------------------- glosario (datos)
+  const GLOSSARY = window.GLOSSARY || [];
+  const GLOSSARY_CATEGORIES = window.GLOSSARY_CATEGORIES || [];
+  // Minúsculas y sin tildes, para que "vertex" encuentre "Vértex".
+  const norm = (s) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+  // Todos los textos de una lección (preguntas, opciones, tarjetas, explicaciones).
+  function collectStrings(o, out) {
+    if (typeof o === "string") out.push(o);
+    else if (Array.isArray(o)) o.forEach((x) => collectStrings(x, out));
+    else if (o && typeof o === "object")
+      Object.keys(o).forEach((k) => {
+        if (k !== "type" && k !== "image") collectStrings(o[k], out);
+      });
+    return out;
+  }
+  const LESSON_TEXT = ALL_LESSONS.map((l) =>
+    norm(collectStrings(l.exercises, []).join(" \n ")),
+  );
+  // Cada entrada con textos normalizados para buscar y las lecciones donde aparece.
+  const GL = GLOSSARY.map((e) => {
+    const base = e.term.replace(/\s*\(.*?\)/g, "");
+    const needles = (e.find || [base].concat(e.aliases))
+      .map(norm)
+      .filter((n) => n.length >= (e.find ? 3 : 4));
+    return Object.assign({}, e, {
+      _t: norm(e.term),
+      _a: e.aliases.map(norm),
+      _d: norm(e.definition),
+      _c: norm(e.category),
+      lessons: ALL_LESSONS.map((_, i) => i).filter((i) =>
+        needles.some((n) => LESSON_TEXT[i].includes(n)),
+      ),
+    });
+  });
 
   // ----------------------------------------------------------------- persistencia
   const SAVE_KEY = "entomovia:progress:v1";
@@ -73,9 +112,17 @@
   }
 
   // ----------------------------------------------------------------- Home
-  function Home({ progress, onStart }) {
+  function Home({ progress, onStart, onGlossary }) {
     return (
       <div className="home">
+        <button className="glossary-card" onClick={onGlossary}>
+          <span className="gc-icon">📖</span>
+          <span className="gc-text">
+            <strong>Glosario</strong>
+            <small>Busca cualquier concepto de la app</small>
+          </span>
+          <span className="gc-arrow">›</span>
+        </button>
         {UNITS.map((unit, k) => (
           <div className="unit-block" key={unit.id}>
             <div className="unit-header">
@@ -171,7 +218,14 @@
   }
 
   // ----------------------------------------------------------------- Lesson
-  function Lesson({ lessonIndex, hearts, setHearts, onFinish, onQuit }) {
+  function Lesson({
+    lessonIndex,
+    hearts,
+    setHearts,
+    onFinish,
+    onQuit,
+    onGlossary,
+  }) {
     const lesson = ALL_LESSONS[lessonIndex];
     // `total` cuenta todos los pasos (para la barra de progreso);
     // `gradedTotal` solo los ejercicios calificables (excluye tarjetas de repaso).
@@ -268,6 +322,14 @@
         <div className="progress-wrap">
           <button className="close-btn" onClick={onQuit} title="Salir">
             ✕
+          </button>
+          <button
+            className="close-btn"
+            onClick={onGlossary}
+            title="Abrir el glosario"
+            aria-label="Abrir el glosario"
+          >
+            📖
           </button>
           <div className="progress-bar">
             <div
@@ -369,6 +431,162 @@
     );
   }
 
+  // ----------------------------------------------------------------- Glosario
+  function Glossary({ onClose, backLabel, onOpenLesson }) {
+    const [query, setQuery] = useState("");
+    const [cat, setCat] = useState("Todos");
+
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, []);
+
+    const q = norm(query.trim());
+    const tokens = q.split(/\s+/).filter(Boolean);
+
+    // Coincidencias: cada palabra buscada debe aparecer en el término, sus alias,
+    // la definición o la categoría. Se ordenan por relevancia del término.
+    const scored = [];
+    GL.forEach((e) => {
+      if (cat !== "Todos" && e.category !== cat) return;
+      if (tokens.length === 0) {
+        scored.push([0, e]);
+        return;
+      }
+      const hay = e._t + " " + e._a.join(" ") + " " + e._d + " " + e._c;
+      if (!tokens.every((t) => hay.includes(t))) return;
+      let score = 0;
+      if (e._t === q) score += 100;
+      else if (e._t.startsWith(q)) score += 60;
+      else if (e._t.includes(q)) score += 40;
+      if (e._a.some((a) => a === q)) score += 50;
+      else if (e._a.some((a) => a.includes(q))) score += 25;
+      tokens.forEach((t) => {
+        if (e._t.includes(t)) score += 5;
+      });
+      scored.push([score, e]);
+    });
+    scored.sort(
+      (a, b) => b[0] - a[0] || a[1].term.localeCompare(b[1].term, "es"),
+    );
+    const results = scored.map((x) => x[1]);
+
+    // Lecciones donde aparece lo buscado (sirve para cualquier palabra de la app,
+    // aunque no tenga entrada propia en el glosario).
+    const mentions =
+      q.length >= 3
+        ? ALL_LESSONS.map((_, i) => i).filter((i) =>
+            tokens.every((t) => LESSON_TEXT[i].includes(t)),
+          )
+        : [];
+
+    function lessonChips(indices) {
+      return indices.map((i) =>
+        onOpenLesson ? (
+          <button
+            key={i}
+            className="chip small"
+            onClick={() => onOpenLesson(i)}
+          >
+            {ALL_LESSONS[i].title}
+          </button>
+        ) : (
+          <span key={i} className="chip small static">
+            {ALL_LESSONS[i].title}
+          </span>
+        ),
+      );
+    }
+
+    return (
+      <div className="glossary">
+        <div className="gl-head">
+          <button className="gl-back" onClick={onClose}>
+            {backLabel}
+          </button>
+          <h2>📖 Glosario</h2>
+        </div>
+
+        <div className="gl-search">
+          <input
+            type="search"
+            className="gl-input"
+            placeholder="Buscar un concepto…"
+            aria-label="Buscar un concepto"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+          {query && (
+            <button
+              className="gl-clear"
+              onClick={() => setQuery("")}
+              aria-label="Borrar búsqueda"
+            >
+              ✕
+            </button>
+          )}
+        </div>
+
+        <div className="gl-chips">
+          {["Todos"].concat(GLOSSARY_CATEGORIES).map((c) => (
+            <button
+              key={c}
+              className={"chip" + (cat === c ? " active" : "")}
+              onClick={() => setCat(c)}
+            >
+              {c}
+            </button>
+          ))}
+        </div>
+
+        <p className="gl-count">
+          {results.length} {results.length === 1 ? "término" : "términos"}
+          {tokens.length > 0 ? " para «" + query.trim() + "»" : ""}
+        </p>
+
+        {results.length === 0 && (
+          <div className="gl-empty">
+            No hay un término con «{query.trim()}».
+            {mentions.length > 0
+              ? " Pero aparece en las lecciones de abajo."
+              : " Prueba con otra palabra o quita el filtro de categoría."}
+          </div>
+        )}
+
+        {results.map((e) => (
+          <article className="gl-entry" key={e.term}>
+            <div className="gl-top">
+              <h3>{e.term}</h3>
+              <span className="gl-cat">{e.category}</span>
+            </div>
+            <p className="gl-def">{e.definition}</p>
+            {e.aliases.length > 0 && (
+              <p className="gl-alias">También: {e.aliases.join(", ")}</p>
+            )}
+            {e.lessons.length > 0 && (
+              <div className="gl-lessons">
+                <span className="gl-lbl">Aparece en:</span>
+                {lessonChips(e.lessons.slice(0, 4))}
+                {e.lessons.length > 4 && (
+                  <span className="gl-more">+{e.lessons.length - 4} más</span>
+                )}
+              </div>
+            )}
+          </article>
+        ))}
+
+        {mentions.length > 0 && (
+          <div className="gl-mentions">
+            <div className="gl-lbl">
+              «{query.trim()}» aparece en {mentions.length}{" "}
+              {mentions.length === 1 ? "lección" : "lecciones"}:
+            </div>
+            <div className="gl-lessons">{lessonChips(mentions)}</div>
+          </div>
+        )}
+      </div>
+    );
+  }
+
   // ----------------------------------------------------------------- Root
   const MAX_HEARTS = 5;
 
@@ -378,6 +596,7 @@
     const [lessonIndex, setLessonIndex] = useState(0);
     const [hearts, setHearts] = useState(MAX_HEARTS);
     const [summary, setSummary] = useState(null);
+    const [glossaryOpen, setGlossaryOpen] = useState(false);
 
     function startLesson(i) {
       setLessonIndex(i);
@@ -396,18 +615,45 @@
     return (
       <div className="app">
         <TopBar xp={state.xp} streak={state.streak} hearts={hearts} />
-        {screen === "home" && <Home progress={state} onStart={startLesson} />}
-        {screen === "lesson" && (
-          <Lesson
-            lessonIndex={lessonIndex}
-            hearts={hearts}
-            setHearts={setHearts}
-            onFinish={finishLesson}
-            onQuit={() => setScreen("home")}
+        {/* La pantalla actual se oculta (no se desmonta) mientras el glosario
+            está abierto, para no perder el avance de una lección en curso. */}
+        <div style={{ display: glossaryOpen ? "none" : "block" }}>
+          {screen === "home" && (
+            <Home
+              progress={state}
+              onStart={startLesson}
+              onGlossary={() => setGlossaryOpen(true)}
+            />
+          )}
+          {screen === "lesson" && (
+            <Lesson
+              lessonIndex={lessonIndex}
+              hearts={hearts}
+              setHearts={setHearts}
+              onFinish={finishLesson}
+              onQuit={() => setScreen("home")}
+              onGlossary={() => setGlossaryOpen(true)}
+            />
+          )}
+          {screen === "result" && (
+            <Result summary={summary} onHome={() => setScreen("home")} />
+          )}
+        </div>
+        {glossaryOpen && (
+          <Glossary
+            onClose={() => setGlossaryOpen(false)}
+            backLabel={
+              screen === "lesson" ? "← Volver a la lección" : "← Volver"
+            }
+            onOpenLesson={
+              screen === "lesson"
+                ? null
+                : (i) => {
+                    setGlossaryOpen(false);
+                    startLesson(i);
+                  }
+            }
           />
-        )}
-        {screen === "result" && (
-          <Result summary={summary} onHome={() => setScreen("home")} />
         )}
       </div>
     );

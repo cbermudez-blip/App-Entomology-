@@ -23,6 +23,11 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
     tróficos, morfología diagnóstica, suborden Nematocera y jerarquía
     taxonómica.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
+- **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
+  sin perder el avance). Busca por término, alias o palabras de la definición, sin
+  distinguir tildes ni mayúsculas, con filtro por categoría. Cada término indica en
+  qué lecciones aparece, y cualquier palabra buscada muestra las lecciones donde se
+  usa, aunque no tenga entrada propia. Los términos están en `src/data/glosario.js`.
 - **Tema oscuro**, pensado para estudiar de noche.
 - **Opciones en orden aleatorio** en cada intento de una lección (opción múltiple,
   emparejar y ordenar). El orden se mantiene fijo mientras dura el intento.

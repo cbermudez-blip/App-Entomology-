@@ -3,6 +3,34 @@
   const UNITS = window.COURSE.units;
   const ALL_LESSONS = UNITS.flatMap((u) => u.lessons);
   const UNIT_START = UNITS.map((_, k) => UNITS.slice(0, k).reduce((n, u) => n + u.lessons.length, 0));
+  const GLOSSARY = window.GLOSSARY || [];
+  const GLOSSARY_CATEGORIES = window.GLOSSARY_CATEGORIES || [];
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  function collectStrings(o, out) {
+    if (typeof o === "string")
+      out.push(o);
+    else if (Array.isArray(o))
+      o.forEach((x) => collectStrings(x, out));
+    else if (o && typeof o === "object")
+      Object.keys(o).forEach((k) => {
+        if (k !== "type" && k !== "image")
+          collectStrings(o[k], out);
+      });
+    return out;
+  }
+  const LESSON_TEXT = ALL_LESSONS.map((l) => norm(collectStrings(l.exercises, []).join(` 
+ `)));
+  const GL = GLOSSARY.map((e) => {
+    const base = e.term.replace(/\s*\(.*?\)/g, "");
+    const needles = (e.find || [base].concat(e.aliases)).map(norm).filter((n) => n.length >= (e.find ? 3 : 4));
+    return Object.assign({}, e, {
+      _t: norm(e.term),
+      _a: e.aliases.map(norm),
+      _d: norm(e.definition),
+      _c: norm(e.category),
+      lessons: ALL_LESSONS.map((_, i) => i).filter((i) => needles.some((n) => LESSON_TEXT[i].includes(n)))
+    });
+  });
   const SAVE_KEY = "entomovia:progress:v1";
   function loadProgress() {
     try {
@@ -52,10 +80,19 @@
       className: "stat hearts"
     }, "❤️".repeat(hearts) || "\uD83D\uDC94"));
   }
-  function Home({ progress, onStart }) {
+  function Home({ progress, onStart, onGlossary }) {
     return /* @__PURE__ */ React.createElement("div", {
       className: "home"
-    }, UNITS.map((unit, k) => /* @__PURE__ */ React.createElement("div", {
+    }, /* @__PURE__ */ React.createElement("button", {
+      className: "glossary-card",
+      onClick: onGlossary
+    }, /* @__PURE__ */ React.createElement("span", {
+      className: "gc-icon"
+    }, "\uD83D\uDCD6"), /* @__PURE__ */ React.createElement("span", {
+      className: "gc-text"
+    }, /* @__PURE__ */ React.createElement("strong", null, "Glosario"), /* @__PURE__ */ React.createElement("small", null, "Busca cualquier concepto de la app")), /* @__PURE__ */ React.createElement("span", {
+      className: "gc-arrow"
+    }, "›")), UNITS.map((unit, k) => /* @__PURE__ */ React.createElement("div", {
       className: "unit-block",
       key: unit.id
     }, /* @__PURE__ */ React.createElement("div", {
@@ -111,7 +148,14 @@
       rel: "noopener noreferrer"
     }, "fuente")))));
   }
-  function Lesson({ lessonIndex, hearts, setHearts, onFinish, onQuit }) {
+  function Lesson({
+    lessonIndex,
+    hearts,
+    setHearts,
+    onFinish,
+    onQuit,
+    onGlossary
+  }) {
     const lesson = ALL_LESSONS[lessonIndex];
     const total = lesson.exercises.length;
     const gradedTotal = lesson.exercises.filter((e) => e.type !== "info").length;
@@ -188,7 +232,12 @@
       className: "close-btn",
       onClick: onQuit,
       title: "Salir"
-    }, "✕"), /* @__PURE__ */ React.createElement("div", {
+    }, "✕"), /* @__PURE__ */ React.createElement("button", {
+      className: "close-btn",
+      onClick: onGlossary,
+      title: "Abrir el glosario",
+      "aria-label": "Abrir el glosario"
+    }, "\uD83D\uDCD6"), /* @__PURE__ */ React.createElement("div", {
       className: "progress-bar"
     }, /* @__PURE__ */ React.createElement("div", {
       className: "progress-fill",
@@ -263,6 +312,110 @@
       onClick: onHome
     }, "Volver al mapa"));
   }
+  function Glossary({ onClose, backLabel, onOpenLesson }) {
+    const [query, setQuery] = useState("");
+    const [cat, setCat] = useState("Todos");
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, []);
+    const q = norm(query.trim());
+    const tokens = q.split(/\s+/).filter(Boolean);
+    const scored = [];
+    GL.forEach((e) => {
+      if (cat !== "Todos" && e.category !== cat)
+        return;
+      if (tokens.length === 0) {
+        scored.push([0, e]);
+        return;
+      }
+      const hay = e._t + " " + e._a.join(" ") + " " + e._d + " " + e._c;
+      if (!tokens.every((t) => hay.includes(t)))
+        return;
+      let score = 0;
+      if (e._t === q)
+        score += 100;
+      else if (e._t.startsWith(q))
+        score += 60;
+      else if (e._t.includes(q))
+        score += 40;
+      if (e._a.some((a) => a === q))
+        score += 50;
+      else if (e._a.some((a) => a.includes(q)))
+        score += 25;
+      tokens.forEach((t) => {
+        if (e._t.includes(t))
+          score += 5;
+      });
+      scored.push([score, e]);
+    });
+    scored.sort((a, b) => b[0] - a[0] || a[1].term.localeCompare(b[1].term, "es"));
+    const results = scored.map((x) => x[1]);
+    const mentions = q.length >= 3 ? ALL_LESSONS.map((_, i) => i).filter((i) => tokens.every((t) => LESSON_TEXT[i].includes(t))) : [];
+    function lessonChips(indices) {
+      return indices.map((i) => onOpenLesson ? /* @__PURE__ */ React.createElement("button", {
+        key: i,
+        className: "chip small",
+        onClick: () => onOpenLesson(i)
+      }, ALL_LESSONS[i].title) : /* @__PURE__ */ React.createElement("span", {
+        key: i,
+        className: "chip small static"
+      }, ALL_LESSONS[i].title));
+    }
+    return /* @__PURE__ */ React.createElement("div", {
+      className: "glossary"
+    }, /* @__PURE__ */ React.createElement("div", {
+      className: "gl-head"
+    }, /* @__PURE__ */ React.createElement("button", {
+      className: "gl-back",
+      onClick: onClose
+    }, backLabel), /* @__PURE__ */ React.createElement("h2", null, "\uD83D\uDCD6 Glosario")), /* @__PURE__ */ React.createElement("div", {
+      className: "gl-search"
+    }, /* @__PURE__ */ React.createElement("input", {
+      type: "search",
+      className: "gl-input",
+      placeholder: "Buscar un concepto…",
+      "aria-label": "Buscar un concepto",
+      value: query,
+      onChange: (e) => setQuery(e.target.value)
+    }), query && /* @__PURE__ */ React.createElement("button", {
+      className: "gl-clear",
+      onClick: () => setQuery(""),
+      "aria-label": "Borrar búsqueda"
+    }, "✕")), /* @__PURE__ */ React.createElement("div", {
+      className: "gl-chips"
+    }, ["Todos"].concat(GLOSSARY_CATEGORIES).map((c) => /* @__PURE__ */ React.createElement("button", {
+      key: c,
+      className: "chip" + (cat === c ? " active" : ""),
+      onClick: () => setCat(c)
+    }, c))), /* @__PURE__ */ React.createElement("p", {
+      className: "gl-count"
+    }, results.length, " ", results.length === 1 ? "término" : "términos", tokens.length > 0 ? " para «" + query.trim() + "»" : ""), results.length === 0 && /* @__PURE__ */ React.createElement("div", {
+      className: "gl-empty"
+    }, "No hay un término con «", query.trim(), "».", mentions.length > 0 ? " Pero aparece en las lecciones de abajo." : " Prueba con otra palabra o quita el filtro de categoría."), results.map((e) => /* @__PURE__ */ React.createElement("article", {
+      className: "gl-entry",
+      key: e.term
+    }, /* @__PURE__ */ React.createElement("div", {
+      className: "gl-top"
+    }, /* @__PURE__ */ React.createElement("h3", null, e.term), /* @__PURE__ */ React.createElement("span", {
+      className: "gl-cat"
+    }, e.category)), /* @__PURE__ */ React.createElement("p", {
+      className: "gl-def"
+    }, e.definition), e.aliases.length > 0 && /* @__PURE__ */ React.createElement("p", {
+      className: "gl-alias"
+    }, "También: ", e.aliases.join(", ")), e.lessons.length > 0 && /* @__PURE__ */ React.createElement("div", {
+      className: "gl-lessons"
+    }, /* @__PURE__ */ React.createElement("span", {
+      className: "gl-lbl"
+    }, "Aparece en:"), lessonChips(e.lessons.slice(0, 4)), e.lessons.length > 4 && /* @__PURE__ */ React.createElement("span", {
+      className: "gl-more"
+    }, "+", e.lessons.length - 4, " más")))), mentions.length > 0 && /* @__PURE__ */ React.createElement("div", {
+      className: "gl-mentions"
+    }, /* @__PURE__ */ React.createElement("div", {
+      className: "gl-lbl"
+    }, "«", query.trim(), "» aparece en ", mentions.length, " ", mentions.length === 1 ? "lección" : "lecciones", ":"), /* @__PURE__ */ React.createElement("div", {
+      className: "gl-lessons"
+    }, lessonChips(mentions))));
+  }
   const MAX_HEARTS = 5;
   function App() {
     const { state, completeLesson } = useProgress();
@@ -270,6 +423,7 @@
     const [lessonIndex, setLessonIndex] = useState(0);
     const [hearts, setHearts] = useState(MAX_HEARTS);
     const [summary, setSummary] = useState(null);
+    const [glossaryOpen, setGlossaryOpen] = useState(false);
     function startLesson(i) {
       setLessonIndex(i);
       setHearts(MAX_HEARTS);
@@ -288,18 +442,29 @@
       xp: state.xp,
       streak: state.streak,
       hearts
-    }), screen === "home" && /* @__PURE__ */ React.createElement(Home, {
+    }), /* @__PURE__ */ React.createElement("div", {
+      style: { display: glossaryOpen ? "none" : "block" }
+    }, screen === "home" && /* @__PURE__ */ React.createElement(Home, {
       progress: state,
-      onStart: startLesson
+      onStart: startLesson,
+      onGlossary: () => setGlossaryOpen(true)
     }), screen === "lesson" && /* @__PURE__ */ React.createElement(Lesson, {
       lessonIndex,
       hearts,
       setHearts,
       onFinish: finishLesson,
-      onQuit: () => setScreen("home")
+      onQuit: () => setScreen("home"),
+      onGlossary: () => setGlossaryOpen(true)
     }), screen === "result" && /* @__PURE__ */ React.createElement(Result, {
       summary,
       onHome: () => setScreen("home")
+    })), glossaryOpen && /* @__PURE__ */ React.createElement(Glossary, {
+      onClose: () => setGlossaryOpen(false),
+      backLabel: screen === "lesson" ? "← Volver a la lección" : "← Volver",
+      onOpenLesson: screen === "lesson" ? null : (i) => {
+        setGlossaryOpen(false);
+        startLesson(i);
+      }
     }));
   }
   function mount() {

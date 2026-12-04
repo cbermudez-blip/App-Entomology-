@@ -544,3 +544,205 @@ button {
   text-align: center;
   font-size: 0.9rem;
 }
+
+/* ---- Botón de acceso al glosario (mapa) ---- */
+.glossary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin-bottom: 26px;
+  padding: 14px 16px;
+  text-align: left;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  border-radius: var(--radius);
+}
+.glossary-card:active {
+  transform: translateY(2px);
+}
+.gc-icon {
+  font-size: 1.8rem;
+}
+.gc-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.gc-text strong {
+  font-size: 1.05rem;
+}
+.gc-text small {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.gc-arrow {
+  font-size: 1.6rem;
+  color: var(--green-text);
+}
+
+/* ---- Glosario ---- */
+.glossary {
+  padding: 16px 18px 40px;
+}
+.gl-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.gl-head h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.gl-back {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.gl-search {
+  position: relative;
+  margin-bottom: 12px;
+}
+.gl-input {
+  width: 100%;
+  padding: 14px 44px 14px 16px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  font-size: 1.05rem;
+  font-family: inherit;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.gl-input::placeholder {
+  color: var(--muted);
+}
+.gl-input:focus {
+  outline: none;
+  border-color: var(--green-text);
+}
+.gl-input::-webkit-search-cancel-button {
+  display: none;
+}
+.gl-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+.gl-chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+.chip {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 7px 13px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+.chip.active {
+  background: var(--green);
+  border-color: var(--green-text);
+  color: #fff;
+  font-weight: 700;
+}
+.chip.small {
+  padding: 4px 10px;
+  font-size: 0.76rem;
+  white-space: normal;
+  text-align: left;
+}
+.chip.static {
+  cursor: default;
+  color: var(--muted);
+}
+.gl-count {
+  margin: 8px 0 12px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.gl-empty {
+  background: var(--card);
+  border: 2px dashed var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.gl-entry {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-left: 6px solid var(--green-text);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.gl-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.gl-top h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--green-text);
+}
+.gl-cat {
+  flex: 0 0 auto;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.gl-def {
+  margin: 8px 0 0;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+.gl-alias {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.gl-lessons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+.gl-lbl {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.gl-more {
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.gl-mentions {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+}
