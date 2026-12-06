@@ -36,13 +36,13 @@
       "Nematocera",
       C.TAX,
       "Suborden de dípteros de antenas largas, con más de 5 segmentos (usualmente 6 o más flagelómeros libres). Sus larvas son eucéfalas o hemicéfalas, con mandíbulas que se oponen en plano horizontal, y su pupa es obtecta. Incluye Tipulidae, Culicidae, Cecidomyiidae y Sciaridae, entre otras.",
-      ["longecornios"],
+      [],
     ],
     [
       "Brachycera",
       C.TAX,
       "Suborden de dípteros de antenas cortas (3 segmentos o menos, hasta 3 a 5 según el grupo). Según el material del curso, sus larvas son acéfalas, con ganchos bucales, y su pupa es un pupario. Incluye los Orthorrhapha basales y los Muscomorpha (Cyclorrhapha).",
-      ["brevicornios"],
+      [],
     ],
     [
       "Orthorrhapha",

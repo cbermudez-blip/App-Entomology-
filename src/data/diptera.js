@@ -41,8 +41,8 @@ const COURSE = {
               type: "info",
               title: "Mapa taxonómico",
               bullets: [
-                "Suborden Nematocera (longecornios): antenas largas, con más de 5 segmentos. Larva eucéfala y pupa obtecta.",
-                "Suborden Brachycera (brevicornios): antenas cortas, de 3 a 5 segmentos o menos.",
+                "Suborden Nematocera: antenas largas, con más de 5 segmentos. Larva eucéfala y pupa obtecta.",
+                "Suborden Brachycera: antenas cortas, de 3 a 5 segmentos o menos.",
                 "Dentro de Brachycera: Orthorrhapha basales (Tabanidae, Asilidae, Stratiomyidae, Dolichopodidae) y Muscomorpha o Cyclorrhapha.",
                 "Cyclorrhapha se divide en Aschiza (sin sutura ptilinal: Syrphidae, Phoridae) y Schizophora (con sutura ptilinal).",
                 "Schizophora incluye Acalyptratae (calípteros reducidos) y Calyptratae (calípteros grandes: Muscoidea y Oestroidea).",
