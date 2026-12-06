@@ -1329,7 +1329,7 @@ const COURSE = {
               title: "La pregunta: ¿cómo agrupar las familias?",
               bullets: [
                 "Premisa: ¿cómo se pueden agrupar las familias de Diptera vistas en el curso usando caracteres diagnósticos?",
-                "Según la grabación de la clase, y basándose en caracteres anatómicos, suturas y quetotaxia, las familias se organizan en cuatro grandes bloques diagnósticos.",
+                "Basándose en caracteres anatómicos, suturas y quetotaxia, las familias se organizan en cuatro grandes bloques diagnósticos.",
                 "Primer filtro, la antena: larga, con más de 6 a 7 segmentos, en Nematocera; corta, con 3 segmentos o menos y con arista o estilo, en Brachycera.",
               ],
             },
