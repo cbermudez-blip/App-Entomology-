@@ -73,6 +73,15 @@ saprofagia, micetofagia y su ubicación en el ambiente), el **fenotipo extendido
 (la huella que el insecto deja en el cultivo) y los **doce tipos de daño mecánico**
 que producen en las plantas.
 
+Una tercera sección, **Familias - Diptera**, parte de una pregunta: _¿cómo se pueden
+agrupar las familias de Diptera vistas en el curso usando caracteres diagnósticos?_
+La respuesta, tomada de la grabación de la clase, son **cuatro bloques**:
+Nematocera (antenas largas), Brachycera basal (antenas cortas, con caracteres
+especiales o vértex hundido), Acalyptratae (halterios libres) y Calyptratae
+(calípteros opacos, que se separan por el meron y el subescutelo). Una lección
+presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
+lección con las familias, sus caracteres diagnósticos y sus hábitos.
+
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.
 
@@ -144,7 +153,8 @@ relleno genérico. Se cubren el contexto general del orden y los seis bloques de
 caracteres (cabeza, tórax, alas, patas, abdomen y estados inmaduros), con
 familias concretas como Tipulidae, Culicidae, Syrphidae, Tephritidae,
 Calliphoridae y Tachinidae, entre otras. La sección General añade una lección de
-hábitos alimentarios, fenotipo extendido y tipos de daño en las plantas.
+hábitos alimentarios, fenotipo extendido y tipos de daño en las plantas, y la sección
+Familias - Diptera agrupa las familias por caracteres diagnósticos.
 
 ### 3.3. Objetivo específico cumplido: la app está publicada en GitHub y es visible para todos
 
@@ -208,10 +218,10 @@ La prioridad es **enriquecer y afinar el contenido**, que es el corazón de la
 herramienta:
 
 - **Completar la clasificación.** Esta fase cubrió el contexto general del orden y
-  los seis bloques de caracteres, además de los hábitos alimentarios en la sección
-  General. Falta desarrollar, por familias, los subórdenes **Nematocera** y
-  **Brachycera** (incluyendo Orthorrhapha, Aschiza, Acalyptratae y Calyptratae)
-  con sus superfamilias.
+  los seis bloques de caracteres, los hábitos alimentarios y la agrupación de las
+  familias en cuatro bloques diagnósticos. Falta ampliar el número de familias por
+  bloque, por ejemplo las de Nematocera como Chironomidae y Simuliidae, y las de
+  Acalyptratae como Ephydridae y Chloropidae.
 - **Integrar las grabaciones de audio** de clase como complemento: fragmentos
   cortos que amplíen una explicación o aclaren un concepto difícil.
 - **Añadir imágenes reales** de los insectos y de sus caracteres diagnósticos.

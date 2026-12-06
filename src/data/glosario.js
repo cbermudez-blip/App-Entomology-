@@ -121,21 +121,10 @@
       ["mosquitos", "zancudos"],
     ],
     [
-      "Bibionidae",
-      C.FAM,
-      "Moscas de marzo (Nematocera). Tienen antenas cortas y robustas insertadas bajo los ojos, machos holópticos y hembras dicópticas, y con frecuencia tórax rojo o amarillo. Sus larvas son rizófagas y fitosaprófagas.",
-      ["moscas de marzo"],
-    ],
-    [
       "Cecidomyiidae",
       C.FAM,
       "Mosquitas diminutas y delicadas (1 a 5 mm) con venación muy reducida, de menos de 7 venas longitudinales. Sus larvas son cecidógenas: inducen agallas. Incluye plagas como Mayetiola destructor y depredadores benéficos de áfidos.",
       ["cecidómidos", "cecidómido"],
-    ],
-    [
-      "Sciaridae",
-      C.FAM,
-      "Mosquitas negras con ojos reniformes que forman un puente ocular sobre las bases antenales, y vena r-m alineada con Rs. Sus larvas son rizófagas en viveros; Pnyxia scabiei es vector de patógenos en papa.",
     ],
     [
       "Tabanidae",
@@ -150,37 +139,15 @@
       ["moscas ladronas"],
     ],
     [
-      "Stratiomyidae",
-      C.FAM,
-      "Familia de antena estilada, con celda discal poligonal y fenestras alares.",
-    ],
-    [
       "Dolichopodidae",
       C.FAM,
       "Moscas de patas largas, con fémures y tibias espinosos, vértex hundido, un nódulo en la vena r-m y color metálico verde o bronceado. Larvas y adultos son depredadores.",
-    ],
-    [
-      "Syrphidae",
-      C.FAM,
-      "Moscas de las flores (Aschiza). Su carácter diagnóstico absoluto es la vena spuria. Tienen fascia prominente y sus larvas son depredadoras de áfidos.",
-      ["moscas de las flores", "sírfidos"],
-    ],
-    [
-      "Phoridae",
-      C.FAM,
-      "Familia de Aschiza con pedicelo globoso que simula un segundo ojo, noto jorobado y fémur metatorácico ensanchado.",
-      ["moscas jorobadas"],
     ],
     [
       "Tephritidae",
       C.FAM,
       "Verdaderas moscas de la fruta (Tephritoidea). Tienen la vena Sc acodada en ángulo recto, alas enfuscadas y oviscapto telescópico. Sus larvas son carpófagas: hacen galerías dentro del fruto.",
       ["moscas de la fruta", "verdaderas moscas de la fruta"],
-    ],
-    [
-      "Lonchaeidae",
-      C.FAM,
-      "Familia de Acalyptratae con alas hialinas y un par de setas laterales en el primer segmento abdominal (urómero I). Sus larvas atacan pasifloras.",
     ],
     [
       "Agromyzidae",
@@ -199,11 +166,6 @@
       C.FAM,
       "Moscas domésticas y afines (Muscoidea). Tienen subescutelo plano, meron desnudo, sin microquetas subescutelares, y aparato bucal chupador-lameador.",
       ["moscas domésticas"],
-    ],
-    [
-      "Anthomyiidae",
-      C.FAM,
-      "Familia de Muscoidea con microquetas subescutelares y meron desnudo. Sus larvas son espermófagas: destruyen el embrión de las semillas en el suelo.",
     ],
     ["Fanniidae", C.FAM, "Familia de Muscoidea con meron desnudo."],
     [
@@ -236,12 +198,6 @@
       "Géneros de verdaderas moscas de la fruta (Tephritidae). Anastrepha curvicauda tiene un oviscapto curvado en forma de hoz.",
       ["Anastrepha", "Ceratitis", "Rhagoletis", "Anastrepha curvicauda"],
       ["anastrepha", "ceratitis", "rhagoletis"],
-    ],
-    [
-      "Musca domestica",
-      C.FAM,
-      "Mosca doméstica (Muscidae). Es un ejemplo de díptero sapro-necrófago.",
-      ["mosca doméstica"],
     ],
 
     // ------------------------------------------------------ CABEZA Y SENTIDOS
@@ -744,20 +700,6 @@
 
     // ------------------------------------------------------ DAÑO EN LA PLANTA
     [
-      "Agallas (cecidógeno)",
-      C.DAN,
-      "Deformaciones de los tejidos de la planta inducidas por la larva, por hiperplasia e hipertrofia celular. Ejemplo: Cecidomyiidae en espigas de trigo, flores y tomate.",
-      [
-        "agalla",
-        "agallas",
-        "cecidógeno",
-        "cecidógenas",
-        "inducción de agallas",
-        "cecidogénesis",
-      ],
-      ["agalla", "cecidógen"],
-    ],
-    [
       "Hiperplasia e hipertrofia",
       C.DAN,
       "Hiperplasia es el aumento del número de células; hipertrofia es el aumento de su tamaño. Ambas intervienen en la formación de agallas.",
@@ -1082,13 +1024,6 @@
       ["coprófag"],
     ],
     [
-      "Necrófagos",
-      C.ALI,
-      "Consumidores de cadáveres o de carne animal en descomposición.",
-      ["necrófago"],
-      ["necrófag"],
-    ],
-    [
       "Micetófagos (fungívoros, micófagos)",
       C.ALI,
       "Consumidores de hongos y de estructuras micelares. Ejemplo: hormigas arrieras que cortan hojas para cultivar y comer el micelio del hongo en sus nidos subterráneos.",
@@ -1296,6 +1231,175 @@
       "Familia de plantas de hojas largas y estrechas, como el maíz, el trigo y los pastos.",
       ["gramínea", "poáceas", "poáceas"],
       ["gramínea", "poácea"],
+    ],
+    // ------------------------------------ SECCIÓN «FAMILIAS - DIPTERA»
+    [
+      "Syrphidae",
+      C.FAM,
+      "Moscas de las flores. Su carácter diagnóstico absoluto es la vena spuria. Tienen la fascia prolongada hacia adelante y hacen mimetismo batesiano con abejas y avispas; los adultos polinizan y sus larvas depredan áfidos. En el esquema taxonómico de la presentación pertenecen a Aschiza; en la agrupación práctica de la clase se estudian entre los Brachycera basales con caracteres especiales.",
+      ["moscas de las flores", "sírfidos"],
+    ],
+    [
+      "Phoridae",
+      C.FAM,
+      "Moscas jorobadas, con pedicelo globoso que simula un segundo ojo, noto jorobado y fémur posterior ensanchado. Son fitófagas y saprófagas. En el esquema taxonómico de la presentación pertenecen a Aschiza; en la agrupación práctica de la clase se estudian entre las moscas pequeñas de Acalyptratae.",
+      ["moscas jorobadas"],
+    ],
+    [
+      "Stratiomyidae",
+      C.FAM,
+      "Familia de Brachycera basal con antenas estiladas, celda discal poligonal redondeada y fenestras transparentes. Sus larvas son saprófagas y procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
+      ["mosca soldado"],
+    ],
+    [
+      "Bibionidae",
+      C.FAM,
+      "Moscas de marzo o moscas negras (Nematocera), con cuerpo y alas negros. Tienen antenas cortas pero muy segmentadas, ojos redondeados que abarcan casi toda la cabeza (holópticos en machos, dicópticos en hembras) y a veces el tórax rojo o amarillo. Larvas saprófagas y rizófagas en el suelo; adultos polinizadores de orquídeas (Vanilla).",
+      ["moscas de marzo", "moscas negras"],
+    ],
+    [
+      "Sciaridae",
+      C.FAM,
+      "Moscas negras (Nematocera) de antenas largas y delgadas, con ojos reniformes que casi se tocan por arriba y forman un puente ocular (eye bridge) detrás de las antenas, y vena r-m alineada con Rs. Micófagas, saprófagas y coprófagas; plaga importante en cultivos comerciales de hongos. Pnyxia scabiei es vector de patógenos en papa.",
+      ["moscas negras", "puentecito ocular"],
+    ],
+    [
+      "Lonchaeidae",
+      C.FAM,
+      "Familia de Tephritoidea con alas completamente hialinas y transparentes, cuerpo oscuro metalizado y un par de setas laterales en el primer segmento abdominal (urómero I). Carpófagas en botones florales y frutos de pasifloras, en flores y en piña.",
+      [],
+    ],
+    [
+      "Anthomyiidae",
+      C.FAM,
+      "Familia de Muscoidea con meron desnudo y microquetas erectas en el borde ventral del subescutelo. Sus larvas son espermófagas subterráneas: destruyen el embrión de las semillas en el suelo (género Delia).",
+      [],
+    ],
+    [
+      "Necrófagos",
+      C.ALI,
+      "Consumidores de cadáveres o de carne animal en descomposición.",
+      ["necrófago", "descomponedores"],
+      ["necrófag"],
+    ],
+    [
+      "Musca domestica",
+      C.FAM,
+      "Mosca doméstica (Muscidae). Es un ejemplo de díptero sapro-necrófago.",
+      ["mosca doméstica", "Musca", "moscas caseras"],
+    ],
+    [
+      "Agallas (cecidógeno)",
+      C.DAN,
+      "Deformaciones de los tejidos de la planta inducidas por la larva, por hiperplasia e hipertrofia celular. Ejemplo: Cecidomyiidae en espigas de trigo, flores y tomate.",
+      [
+        "agalla",
+        "agallas",
+        "cecidógeno",
+        "cecidógenas",
+        "inducción de agallas",
+        "cecidogénesis",
+        "cecidógenos",
+        "agallícolas",
+      ],
+      ["agalla", "cecidógen"],
+    ],
+    [
+      "Brachycera basal",
+      C.TAX,
+      "Grupo de Brachycera (Orthorrhapha) con antenas de 3 segmentos o menos, terminadas en espina o estilo, larvas acéfalas o de cabeza reducida con ganchos bucales verticales, y emergencia por pupario. Se divide en el subgrupo con caracteres especiales (Stratiomyidae, Tabanidae, Syrphidae) y el de vértex hundido (Asilidae, Dolichopodidae).",
+      ["brachycera basales"],
+      ["brachycera basal"],
+    ],
+    [
+      "Psychodidae",
+      C.FAM,
+      "Mosquitas vellosas muy pequeñas (Nematocera), asociadas a la alta humedad y conocidas como «moscas del baño». Son saprófagas en ambientes húmedos.",
+      ["moscas del baño", "mosquitas vellosas"],
+    ],
+    [
+      "Richardiidae",
+      C.FAM,
+      "Familia de Tephritoidea (Acalyptratae). Son moscas carpófagas asociadas a flores y frutos de piña.",
+      [],
+    ],
+    [
+      "Ceratopogonidae",
+      C.FAM,
+      "Jejenes diminutos (Nematocera), con piezas bucales adaptadas a estructuras tubulares de flores pequeñas. Incluye Forcipomyia, polinizador exclusivo del cacao. Sus larvas son saprófagas en la hojarasca del suelo.",
+      ["jejenes", "no-see-ums"],
+    ],
+    [
+      "Theobroma cacao",
+      C.FAM,
+      "El cacao. Su polinización depende de Forcipomyia (Ceratopogonidae).",
+      ["cacao"],
+    ],
+    [
+      "Delia",
+      C.FAM,
+      "Género de Anthomyiidae cuyas larvas son espermófagas subterráneas: devoran las semillas en el suelo.",
+      [],
+    ],
+    [
+      "Diatraea saccharalis",
+      C.FAM,
+      "Barrenador de la caña de azúcar. Sus larvas son reguladas por parasitoides de la familia Tachinidae.",
+      ["barrenador de la caña"],
+    ],
+    [
+      "Liriomyza y Melanagromyza",
+      C.FAM,
+      "Géneros clave de Agromyzidae. Sus larvas hacen minaduras en serpentina en las hojas.",
+      ["Liriomyza", "Melanagromyza"],
+      ["liriomyza", "melanagromyza"],
+    ],
+    [
+      "Vanilla",
+      C.FAM,
+      "Género de orquídeas (la vainilla). Sus flores son polinizadas por adultos de Bibionidae.",
+      ["vainilla"],
+    ],
+    [
+      "Mimetismo batesiano",
+      C.GEN,
+      "Imitación del aspecto de un insecto peligroso o desagradable (como abejas y avispas) por parte de otro inofensivo. Ejemplo: Syrphidae.",
+      ["mimetismo"],
+      ["mimetismo"],
+    ],
+    [
+      "Dimorfismo sexual",
+      C.GEN,
+      "Diferencias entre machos y hembras de una misma especie. En Tabanidae, los machos tienen ojos holópticos y las hembras, dicópticos.",
+      [],
+      ["dimorfismo"],
+    ],
+    [
+      "Hojarasca",
+      C.GEN,
+      "Capa de hojas y restos vegetales muertos sobre el suelo, donde viven larvas saprófagas como las de Ceratopogonidae.",
+      [],
+    ],
+    [
+      "Pasifloras",
+      C.GEN,
+      "Plantas del género Passiflora, como el maracuyá, la granadilla y la curuba. Las atacan las larvas de Lonchaeidae.",
+      ["pasiflora", "Passiflora"],
+      ["pasiflora"],
+    ],
+    [
+      "Fitosaprófagos",
+      C.ALI,
+      "Organismos que se alimentan de materia vegetal en descomposición.",
+      ["fitosaprófago", "fitosaprófagas"],
+      ["fitosaprófag"],
+    ],
+    [
+      "Sarcófagos",
+      C.ALI,
+      "Organismos que se alimentan de carne o de tejido animal (sarco = carne).",
+      ["sarcófago", "sarcófagas"],
+      ["sarcófag"],
     ],
   ];
 

@@ -21,6 +21,9 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   Una segunda sección, _General_, tiene una lección sobre hábitos alimentarios
   (fitofagia, zoofagia, saprofagia, micetofagia y ambiente), fenotipo extendido y
   tipos de daño mecánico en plantas.
+  Una tercera sección, _Familias - Diptera_, responde a la pregunta de cómo agrupar
+  las familias con caracteres diagnósticos: una lección con los cuatro bloques
+  (Nematocera, Brachycera basal, Acalyptratae y Calyptratae) y una lección por bloque.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin

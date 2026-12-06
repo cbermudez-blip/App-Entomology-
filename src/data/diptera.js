@@ -1307,6 +1307,833 @@ const COURSE = {
         },
       ],
     },
+    // =========================================================================
+    // FAMILIAS - DIPTERA
+    // Premisa: ¿cómo agrupar las familias vistas en Diptera usando caracteres
+    // diagnósticos? Fuente: grabación de la clase (cuatro bloques diagnósticos).
+    // =========================================================================
+    {
+      id: "familias",
+      title: "Familias - Diptera",
+      lessons: [
+        // ----------------------------------------------------------------
+        // 1. Los cuatro bloques diagnósticos
+        // ----------------------------------------------------------------
+        {
+          id: "fam-bloques",
+          title: "Cuatro bloques diagnósticos",
+          icon: "🧭",
+          exercises: [
+            {
+              type: "info",
+              title: "La pregunta: ¿cómo agrupar las familias?",
+              bullets: [
+                "Premisa: ¿cómo se pueden agrupar las familias de Diptera vistas en el curso usando caracteres diagnósticos?",
+                "Según la grabación de la clase, y basándose en caracteres anatómicos, suturas y quetotaxia, las familias se organizan en cuatro grandes bloques diagnósticos.",
+                "Primer filtro, la antena: larga, con más de 6 a 7 segmentos, en Nematocera; corta, con 3 segmentos o menos y con arista o estilo, en Brachycera.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Los cuatro bloques y sus familias",
+              bullets: [
+                "1. Nematocera: antenas largas, larvas con cápsula cefálica y pupa obtecta. Familias: Cecidomyiidae, Ceratopogonidae, Bibionidae, Sciaridae, Tipulidae, Culicidae y Psychodidae.",
+                "2. Brachycera basal: antenas cortas, larvas con ganchos bucales y emergencia por pupario. Con caracteres especiales (Stratiomyidae, Tabanidae, Syrphidae) o con vértex hundido (Asilidae, Dolichopodidae).",
+                "3. Acalyptratae (Cyclorrhapha): pupario y arista; halterios libres, vena Sc acodada y caracteres ocelares. Tephritoidea (Tephritidae, Lonchaeidae, Richardiidae) y moscas pequeñas (Phoridae, Agromyzidae, Drosophilidae).",
+                "4. Calyptratae (Cyclorrhapha): pupario y arista; calípteros opacos. Se decide con el meron y el subescutelo. Meron desnudo: Muscidae y Anthomyiidae. Meron con setas: Tachinidae, Sarcophagidae y Calliphoridae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Una nota sobre esta agrupación",
+              bullets: [
+                "Es una agrupación práctica para identificar familias con caracteres, tal como se presentó en la clase.",
+                "En el esquema taxonómico de la presentación 12Diptera, Syrphidae y Phoridae se ubican en Aschiza (sin sutura ptilinal). Aquí se estudian dentro de los grupos prácticos de identificación: Syrphidae entre los Brachycera basales y Phoridae entre las moscas pequeñas.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Cuál es el primer filtro para agrupar las familias?",
+              options: [
+                "La antena: larga con más de 6 a 7 segmentos, o corta con 3 o menos",
+                "El color del cuerpo",
+                "El tamaño de las alas",
+                "El número de patas",
+              ],
+              answer: 0,
+              explanation:
+                "La longitud y el número de segmentos de la antena separan Nematocera de Brachycera.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Dentro de Cyclorrhapha, ¿qué carácter separa a Acalyptratae de Calyptratae?",
+              options: [
+                "Halterios libres y visibles, frente a calípteros opacos que los cubren",
+                "Antenas largas, frente a antenas cortas",
+                "Pupa obtecta, frente a pupario",
+                "Vértex hundido, frente a vértex plano",
+              ],
+              answer: 0,
+              explanation:
+                "En Acalyptratae los halterios quedan expuestos; en Calyptratae los cubren los calípteros opacos.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia con su bloque diagnóstico (1 de 3).",
+              pairs: [
+                { left: "Cecidomyiidae", right: "Nematocera" },
+                { left: "Asilidae", right: "Brachycera basal" },
+                { left: "Tephritidae", right: "Acalyptratae" },
+                { left: "Tachinidae", right: "Calyptratae" },
+              ],
+              explanation:
+                "Cecidomyiidae tiene antenas largas; Asilidae, vértex hundido; Tephritidae, halterios libres; Tachinidae, calípteros opacos.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia con su bloque diagnóstico (2 de 3).",
+              pairs: [
+                { left: "Tipulidae", right: "Nematocera" },
+                { left: "Tabanidae", right: "Brachycera basal" },
+                { left: "Drosophilidae", right: "Acalyptratae" },
+                { left: "Muscidae", right: "Calyptratae" },
+              ],
+              explanation:
+                "Tipulidae es de antenas largas; Tabanidae, un Brachycera basal con caracteres especiales; Drosophilidae, una mosca pequeña de halterios libres; Muscidae, un Calyptratae de meron desnudo.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia con su bloque diagnóstico (3 de 3).",
+              pairs: [
+                { left: "Psychodidae", right: "Nematocera" },
+                { left: "Dolichopodidae", right: "Brachycera basal" },
+                { left: "Lonchaeidae", right: "Acalyptratae" },
+                { left: "Calliphoridae", right: "Calyptratae" },
+              ],
+              explanation:
+                "Psychodidae es un Nematocera; Dolichopodidae tiene el vértex hundido; Lonchaeidae es de Tephritoidea; Calliphoridae tiene meron con setas y calípteros.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Un díptero tiene antenas cortas y el vértex profundamente hundido entre los ojos compuestos. ¿A qué bloque pertenece?",
+              options: [
+                "Brachycera basal",
+                "Nematocera",
+                "Acalyptratae",
+                "Calyptratae",
+              ],
+              answer: 0,
+              explanation:
+                "El vértex hundido (Asilidae y Dolichopodidae) caracteriza a un subgrupo de los Brachycera basales.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Cuál de estas familias NO pertenece a Nematocera?",
+              options: ["Tabanidae", "Tipulidae", "Culicidae", "Psychodidae"],
+              answer: 0,
+              explanation:
+                "Tabanidae es un Brachycera basal con caracteres especiales. Las otras tres tienen antenas largas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupario y arista: Cyclorrhapha",
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron con hilera de setas rígidas",
+                "Subescutelo plano y 4 setas notopleurales: Sarcophagidae",
+              ],
+              explanation:
+                "Se avanza de lo más general a lo más específico: antena, pupario y arista, calípteros, meron y, al final, subescutelo y quetotaxia notopleural.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 2. Grupo 1: Nematocera
+        // ----------------------------------------------------------------
+        {
+          id: "fam-nematocera",
+          title: "Grupo 1 · Nematocera",
+          icon: "🦟",
+          exercises: [
+            {
+              type: "info",
+              title: "Caracteres filtro del grupo",
+              bullets: [
+                "Antenas largas, con más de 6 a 7 artejos o segmentos flagelares articulados, provistos de pelos.",
+                "Pupa de tipo obtecta, con los apéndices soldados a la cutícula.",
+                "Larvas eucéfalas (con cápsula cefálica desarrollada) y ápodas.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Familias de Nematocera (1 de 2)",
+              bullets: [
+                "Cecidomyiidae: tamaño diminuto; inducen agallas foliares y florales. Cecidógenos o agallícolas: causan agallas por hiperplasia e hipertrofia celular como respuesta defensiva de la planta; atacan flores y granos de trigo, flores ornamentales y tomate.",
+                "Ceratopogonidae: jejenes diminutos, con piezas bucales adaptadas a estructuras tubulares de flores pequeñas. Polinizadores obligados: Forcipomyia sp. es el polinizador exclusivo del cacao (Theobroma cacao). Larvas saprófagas en la hojarasca del suelo.",
+                "Bibionidae (moscas negras I): cuerpo y alas totalmente negros; antenas cortas pero muy segmentadas; ojos compuestos redondeados que abarcan casi toda la cabeza; tórax a veces rojo o amarillo. Larvas saprófagas en el suelo; adultos polinizadores de orquídeas (Vanilla).",
+                "Sciaridae (moscas negras II): antenas largas y delgadas; ojos reniformes que se proyectan y casi se tocan por arriba, formando un puente ocular (eye bridge) detrás de las antenas. Micófagos y saprófagos: plaga importante en cultivos comerciales de hongos; también coprófagos.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Familias de Nematocera (2 de 2)",
+              bullets: [
+                "Tipulidae: zancudos gigantescos de patas extremadamente largas y quebradizas; sutura transversal en forma de 'V' en el mesonoto. Larvas saprófagas o fitosaprófagas, asociadas a materia orgánica en descomposición y raíces húmedas.",
+                "Culicidae: zancudos con probóscide alargada, adaptada a la punción y la succión. Hematófagos: vectores de enfermedades médicas y veterinarias.",
+                "Psychodidae: mosquitas vellosas de tamaño muy pequeño, asociadas a la alta humedad (las «moscas del baño»). Saprófagas en ambientes húmedos.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué tipo de pupa tienen los Nematocera?",
+              options: [
+                "Obtecta, con los apéndices soldados a la cutícula",
+                "Pupario, formado por la cutícula larval",
+                "Libre, con los apéndices separados del cuerpo",
+                "No forman pupa",
+              ],
+              answer: 0,
+              explanation:
+                "La pupa obtecta, junto con las antenas largas y las larvas eucéfalas, define al grupo.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "Las larvas de los Nematocera son:",
+              options: [
+                "Eucéfalas, con cápsula cefálica desarrollada, y ápodas",
+                "Acéfalas, con ganchos bucales verticales",
+                "Con tres pares de patas torácicas largas",
+                "Con la cabeza invaginada",
+              ],
+              answer: 0,
+              explanation:
+                "Eucéfala significa con cápsula cefálica desarrollada. Las larvas acéfalas son de Brachycera.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su carácter diagnóstico.",
+              pairs: [
+                {
+                  left: "Tipulidae",
+                  right:
+                    "Sutura en 'V' en el mesonoto y patas muy largas y quebradizas",
+                },
+                {
+                  left: "Sciaridae",
+                  right: "Puente ocular (eye bridge) detrás de las antenas",
+                },
+                {
+                  left: "Bibionidae",
+                  right: "Ojos redondeados que abarcan casi toda la cabeza",
+                },
+                {
+                  left: "Culicidae",
+                  right: "Probóscide alargada para punción y succión",
+                },
+                {
+                  left: "Psychodidae",
+                  right: "Mosquitas vellosas muy pequeñas de ambientes húmedos",
+                },
+              ],
+              explanation:
+                "Cada familia de Nematocera se reconoce por un rasgo propio: la sutura en V, el puente ocular, los ojos grandes, la probóscide o el cuerpo velloso.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su hábito o su impacto.",
+              pairs: [
+                {
+                  left: "Cecidomyiidae",
+                  right: "Cecidógenos: agallas por hiperplasia e hipertrofia",
+                },
+                {
+                  left: "Ceratopogonidae",
+                  right: "Forcipomyia: polinizador exclusivo del cacao",
+                },
+                {
+                  left: "Sciaridae",
+                  right: "Plaga en cultivos comerciales de hongos",
+                },
+                {
+                  left: "Culicidae",
+                  right: "Hematófagos: vectores de enfermedades",
+                },
+                {
+                  left: "Bibionidae",
+                  right: "Adultos polinizadores de orquídeas (Vanilla)",
+                },
+              ],
+              explanation:
+                "El hábito alimentario y el impacto agrícola ayudan a recordar cada familia.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Dos familias de moscas negras se distinguen por los ojos. ¿Cuál tiene ojos reniformes que forman un puentecito ocular?",
+              options: ["Sciaridae", "Bibionidae", "Tipulidae", "Culicidae"],
+              answer: 0,
+              explanation:
+                "Los Sciaridae tienen ojos en forma de riñón que casi se tocan por arriba. En Bibionidae los ojos son redondeados y abarcan casi toda la cabeza.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Mosquitas vellosas muy pequeñas, asociadas a la alta humedad y conocidas como «moscas del baño». ¿Qué familia son?",
+              options: [
+                "Psychodidae",
+                "Culicidae",
+                "Ceratopogonidae",
+                "Tipulidae",
+              ],
+              answer: 0,
+              explanation:
+                "Los Psychodidae son saprófagos en ambientes húmedos.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "El polinizador exclusivo del cacao pertenece al género ___.",
+              answer: "Forcipomyia",
+              accepted: ["forcipomyia"],
+              explanation:
+                "Forcipomyia (Ceratopogonidae) es el polinizador obligado del cacao, Theobroma cacao.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 3. Grupo 2: Brachycera basal
+        // ----------------------------------------------------------------
+        {
+          id: "fam-brachycera-basal",
+          title: "Grupo 2 · Brachycera basal",
+          icon: "🐝",
+          exercises: [
+            {
+              type: "info",
+              title: "Caracteres filtro del grupo",
+              bullets: [
+                "Antenas reducidas a 3 segmentos o menos, terminadas en una espina o un estilo.",
+                "Larvas acéfalas, o con la cabeza reducida, con ganchos bucales que desgarran en sentido vertical.",
+                "El adulto emerge a través de un pupario.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Subgrupo A: caracteres especiales",
+              bullets: [
+                "Stratiomyidae: antenas estiladas; ala con una celda discal poligonal redondeada, con muchos ángulos, en el centro del ala; fenestras transparentes. Larvas saprófagas que procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
+                "Tabanidae: aparato bucal cortador-lameador exclusivo (mandíbulas y maxilas laminares cortan la piel y el labio lame la sangre); alas enfuscadas, con patrones y manchas oscuras; calípteros opacos desarrollados. Hembras con ojos dicópticos (separados por la frente) y machos con ojos holópticos (contiguos). Hematófagas de ganado y de humanos.",
+                "Syrphidae: mimetismo batesiano estrecho con abejas y avispas (coloración amarilla, naranja, negra o metalizada y vuelo suspendido); cara o fascia prolongada hacia adelante; la vena spuria, que cruza la transversal r-m sin alcanzar el margen, es el diagnóstico infalsificable. Adultos polinizadores y larvas depredadoras de áfidos.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Subgrupo B: vértex profundamente hundido",
+              bullets: [
+                "Asilidae (moscas ladronas): vértex profundamente hundido entre los ojos compuestos; ocelos prominentes sobre una elevación; denso «bigote» de cerdas rígidas en la cara, el místico; pretarso con empodio setiforme. Depredadores agresivos que capturan insectos al vuelo.",
+                "Dolichopodidae: vértex hundido; moscas pequeñas de color verde o bronce metálico brillante, con alas manchadas; engrosamiento esclerotizado en la unión de la vena transversal r-m; patas largas y esbeltas. Depredadoras de ácaros, trips y áfidos.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Antenas de 3 segmentos o menos terminadas en espina o estilo, y larvas con ganchos bucales verticales. ¿Qué suborden es?",
+              options: [
+                "Brachycera",
+                "Nematocera",
+                "Calyptratae",
+                "Acalyptratae",
+              ],
+              answer: 0,
+              explanation:
+                "Estos son los caracteres filtro de Brachycera. Los Nematocera tienen antenas largas.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada carácter con la familia que lo tiene.",
+              pairs: [
+                {
+                  left: "Vena spuria que no alcanza el margen alar",
+                  right: "Syrphidae",
+                },
+                {
+                  left: "Antena estilada y celda discal poligonal",
+                  right: "Stratiomyidae",
+                },
+                {
+                  left: "Aparato bucal cortador-lameador",
+                  right: "Tabanidae",
+                },
+                {
+                  left: "Místico, el «bigote» de cerdas en la cara",
+                  right: "Asilidae",
+                },
+                {
+                  left: "Engrosamiento esclerotizado en la vena r-m",
+                  right: "Dolichopodidae",
+                },
+              ],
+              explanation:
+                "Cada familia tiene un carácter propio: vena spuria, celda discal poligonal, aparato bucal, místico o nódulo en la r-m.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su hábito.",
+              pairs: [
+                {
+                  left: "Stratiomyidae",
+                  right: "Larvas saprófagas: la «mosca soldado»",
+                },
+                {
+                  left: "Tabanidae",
+                  right: "Hematófagas de ganado y de humanos",
+                },
+                {
+                  left: "Syrphidae",
+                  right:
+                    "Adultos polinizadores y larvas depredadoras de áfidos",
+                },
+                {
+                  left: "Asilidae",
+                  right:
+                    "Depredadores agresivos que capturan insectos al vuelo",
+                },
+                {
+                  left: "Dolichopodidae",
+                  right: "Depredadoras de ácaros, trips y áfidos",
+                },
+              ],
+              explanation:
+                "Este grupo mezcla saprófagos (Stratiomyidae), hematófagos (Tabanidae), polinizadores (Syrphidae adultos) y depredadores.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué dos familias comparten el vértex profundamente hundido entre los ojos compuestos?",
+              options: [
+                "Asilidae y Dolichopodidae",
+                "Tabanidae y Syrphidae",
+                "Stratiomyidae y Tabanidae",
+                "Syrphidae y Asilidae",
+              ],
+              answer: 0,
+              explanation:
+                "El vértex hundido define el subgrupo B de los Brachycera basales.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "En Tabanidae, ¿cómo son los ojos de las hembras y los de los machos?",
+              options: [
+                "Hembras dicópticas (separados por la frente) y machos holópticos (contiguos)",
+                "Hembras holópticas y machos dicópticos",
+                "Ambos sexos holópticos",
+                "Ambos sexos dicópticos",
+              ],
+              answer: 0,
+              explanation:
+                "El dimorfismo sexual ocular de Tabanidae: machos con ojos que se tocan y hembras con ojos separados.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Los sírfidos (Syrphidae) imitan en su aspecto a otros insectos. ¿A cuáles?",
+              options: [
+                "Abejas y avispas (mimetismo batesiano)",
+                "Hormigas",
+                "Mariposas",
+                "Escarabajos",
+              ],
+              answer: 0,
+              explanation:
+                "Su coloración amarilla, naranja o negra y su vuelo suspendido imitan a abejas y avispas.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "El denso «bigote» de cerdas rígidas en la cara de los Asilidae se llama ___.",
+              answer: "místico",
+              accepted: ["místico", "mistico", "mystax"],
+              explanation:
+                "El místico es un penacho de macroquetas rígidas sobre la fascia y el margen oral.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 4. Grupo 3: Acalyptratae
+        // ----------------------------------------------------------------
+        {
+          id: "fam-acalyptratae",
+          title: "Grupo 3 · Acalyptratae",
+          icon: "🍎",
+          exercises: [
+            {
+              type: "info",
+              title: "Caracteres filtro del grupo",
+              bullets: [
+                "Halterios o balancines expuestos y visibles, sin calípteros opacos que los tapen.",
+                "Sutura ptilinal presente en la cabeza.",
+                "Otros caracteres del bloque: vena Sc acodada y caracteres ocelares (setas postocelares).",
+              ],
+            },
+            {
+              type: "info",
+              title:
+                "Subgrupo A: Tephritoidea, moscas carpófagas de oviscapto alargado",
+              bullets: [
+                "Tephritidae (las verdaderas moscas de la fruta): hembras con oviscapto abdominal tubular y alargado, adaptado para perforar frutos; alas fuertemente enfuscadas, con bandas oscuras; vena Sc doblada bruscamente en ángulo recto de 90° hacia la costa, donde se desvanece en una hendidura o ruptura costal. Plagas primarias carpófagas de frutos verdes (Anastrepha spp., como A. curvicauda en papaya y plagas de mango, y Ceratitis spp.).",
+                "Lonchaeidae: a diferencia de Tephritidae, tienen alas completamente hialinas y transparentes, y el cuerpo oscuro metalizado; un par de setas laterales en el primer urómero abdominal. Carpófagas en botones florales y frutos de pasifloras, en flores y en piña.",
+                "Richardiidae: moscas carpófagas asociadas a flores y frutos de piña.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Subgrupo B: moscas pequeñas",
+              bullets: [
+                "Phoridae: moscas jorobadas, con el noto torácico fuertemente arqueado; pedicelo antenal esférico que parece un segundo ojo; fémures posteriores ensanchados. Fitófagas y saprófagas. (En el esquema de la presentación, Phoridae pertenece a Aschiza.)",
+                "Agromyzidae (moscas minadoras de hojas): moscas diminutas, con setas postocelares estrictamente divergentes, que se separan hacia afuera. Larvas mesofilófagas que forman minaduras en serpentina con líneas de excrementos (frass). Géneros clave: Liriomyza spp. y Melanagromyza spp.",
+                "Drosophilidae: moscas oportunistas, de ojos frecuentemente rojos; setas postocelares convergentes, que se inclinan hacia el centro y se cruzan; arista antenal marcadamente plumosa. Saprófagas secundarias que colonizan fruta sobremadura o fermentada, y no son plagas primarias de fruta sana.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Un díptero con los halterios expuestos y visibles, sin calípteros que los cubran, es:",
+              options: [
+                "Acalyptratae",
+                "Calyptratae",
+                "Nematocera",
+                "Tabanidae",
+              ],
+              answer: 0,
+              explanation:
+                "Acalyptratae significa sin calípteros opacos que oculten los halterios.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su carácter diagnóstico.",
+              pairs: [
+                {
+                  left: "Tephritidae",
+                  right: "Alas con bandas oscuras y vena Sc acodada a 90°",
+                },
+                {
+                  left: "Lonchaeidae",
+                  right:
+                    "Alas hialinas, cuerpo oscuro metalizado y par de setas en el urómero I",
+                },
+                {
+                  left: "Phoridae",
+                  right:
+                    "Noto arqueado y pedicelo esférico que parece un segundo ojo",
+                },
+                {
+                  left: "Agromyzidae",
+                  right: "Setas postocelares divergentes",
+                },
+                {
+                  left: "Drosophilidae",
+                  right: "Setas postocelares convergentes y arista plumosa",
+                },
+              ],
+              explanation:
+                "El ala, la quetotaxia postocelar y la forma del noto y de la antena separan a estas cinco familias.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su hábito alimentario.",
+              pairs: [
+                {
+                  left: "Tephritidae",
+                  right: "Plagas carpófagas primarias de frutos verdes",
+                },
+                {
+                  left: "Lonchaeidae",
+                  right:
+                    "Carpófagas en botones florales y frutos de pasifloras",
+                },
+                {
+                  left: "Agromyzidae",
+                  right:
+                    "Larvas mesofilófagas que hacen minaduras en serpentina",
+                },
+                {
+                  left: "Drosophilidae",
+                  right: "Saprófagas secundarias de fruta sobremadura",
+                },
+                {
+                  left: "Richardiidae",
+                  right: "Carpófagas asociadas a flores y frutos de piña",
+                },
+              ],
+              explanation:
+                "Los Tephritoidea son carpófagos; las moscas pequeñas varían entre mesofilófagas y saprófagas.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "La vena subcostal (Sc) se dobla bruscamente en ángulo recto de 90° hacia la costa y se desvanece en una ruptura costal. ¿Qué familia es?",
+              options: [
+                "Tephritidae",
+                "Lonchaeidae",
+                "Drosophilidae",
+                "Phoridae",
+              ],
+              answer: 0,
+              explanation:
+                "Esa acodadura es diagnóstica de Tephritidae. En Lonchaeidae las alas son hialinas y sin manchas.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Las setas postocelares se separan hacia afuera en direcciones opuestas. ¿Qué familia presenta este carácter?",
+              options: [
+                "Agromyzidae",
+                "Drosophilidae",
+                "Phoridae",
+                "Lonchaeidae",
+              ],
+              answer: 0,
+              explanation:
+                "En Agromyzidae son divergentes; en Drosophilidae son convergentes y se cruzan.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Son las Drosophilidae plagas primarias de la fruta sana?",
+              options: [
+                "No: son saprófagas secundarias de fruta sobremadura o fermentada",
+                "Sí: perforan frutos verdes con su oviscapto",
+                "Sí: minan las hojas de los frutales",
+                "No: solo se alimentan de polen",
+              ],
+              answer: 0,
+              explanation:
+                "Las plagas primarias de fruta sana son los Tephritidae, no las Drosophilidae.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "La superfamilia que reúne a Tephritidae, Lonchaeidae y Richardiidae se llama ___.",
+              answer: "Tephritoidea",
+              accepted: ["tephritoidea"],
+              explanation:
+                "Son moscas carpófagas de oviscapto alargado: la superfamilia Tephritoidea.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 5. Grupo 4: Calyptratae
+        // ----------------------------------------------------------------
+        {
+          id: "fam-calyptratae",
+          title: "Grupo 4 · Calyptratae",
+          icon: "🍖",
+          exercises: [
+            {
+              type: "info",
+              title: "Caracteres filtro y árbol de decisión",
+              bullets: [
+                "Presencia de calípteros: lóbulos membranosos opacos en la base posterior del ala, que cubren los halterios.",
+                "Paso 1: examinar la pleura torácica baja y comprobar si el meron (merocoxa) tiene una hilera vertical de setas rígidas.",
+                "Paso 2: evaluar el subescutelo (postescutelo), que está justo debajo del escutelo, visto desde atrás.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Meron desnudo",
+              bullets: [
+                "Muscidae: meron completamente desnudo; subescutelo plano y sin microquetas en su cara inferior. Moscas caseras saprófagas (Musca) y moscas de establos.",
+                "Anthomyiidae: meron desnudo; el borde ventral del subescutelo tiene microquetas erectas. Larvas espermófagas subterráneas, que devoran semillas en el suelo (género Delia).",
+              ],
+            },
+            {
+              type: "info",
+              title: "Meron con hilera de setas",
+              bullets: [
+                "Tachinidae: subescutelo transversalmente convexo y embombado, como un cojín saliente; arista antenal simple o desnuda; cuerpo densamente cubierto de cerdas espiniformes gruesas. Parasitoides benéficos primarios de larvas de Lepidoptera, como el barrenador de la caña Diatraea saccharalis.",
+                "Sarcophagidae: subescutelo plano; arista plumosa en su mitad basal; tórax cenizo con tres bandas longitudinales negras; notopleura con 4 setas, alternando 2 grandes y 2 pequeñas; ápice abdominal frecuentemente amarillo o anaranjado. Hábitos sarcófagos y saprófagos.",
+                "Calliphoridae: subescutelo plano; cuerpo verde o azul metálico brillante; arista plumosa; notopleura con 2 o 3 setas grandes. Hábitos necrófagos y descomponedores.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "En un Calyptratae, ¿qué se examina primero para decidir a qué familia pertenece?",
+              options: [
+                "El meron: si tiene o no una hilera vertical de setas rígidas",
+                "El color de los ojos",
+                "La longitud de las antenas",
+                "El número de segmentos del abdomen",
+              ],
+              answer: 0,
+              explanation:
+                "El meron separa dos ramas: desnudo (Muscidae y Anthomyiidae) o con setas (Tachinidae, Sarcophagidae y Calliphoridae).",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué familias de Calyptratae tienen el meron desnudo?",
+              options: [
+                "Muscidae y Anthomyiidae",
+                "Tachinidae y Sarcophagidae",
+                "Sarcophagidae y Calliphoridae",
+                "Tachinidae y Calliphoridae",
+              ],
+              answer: 0,
+              explanation:
+                "Tachinidae, Sarcophagidae y Calliphoridae tienen una hilera de setas rígidas en el meron.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Meron desnudo y microquetas erectas en el borde ventral del subescutelo. ¿Qué familia es?",
+              options: [
+                "Anthomyiidae",
+                "Muscidae",
+                "Tachinidae",
+                "Calliphoridae",
+              ],
+              answer: 0,
+              explanation:
+                "Muscidae también tiene el meron desnudo, pero su subescutelo no tiene microquetas.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Meron con setas, subescutelo embombado como un cojín, arista desnuda y abdomen con cerdas espiniformes. ¿Qué familia es?",
+              options: [
+                "Tachinidae",
+                "Sarcophagidae",
+                "Calliphoridae",
+                "Muscidae",
+              ],
+              answer: 0,
+              explanation:
+                "El subescutelo convexo es el carácter más distintivo de Tachinidae.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su carácter diagnóstico.",
+              pairs: [
+                {
+                  left: "Muscidae",
+                  right: "Meron desnudo y subescutelo plano sin microquetas",
+                },
+                {
+                  left: "Anthomyiidae",
+                  right:
+                    "Meron desnudo y microquetas en el borde ventral del subescutelo",
+                },
+                {
+                  left: "Tachinidae",
+                  right:
+                    "Subescutelo embombado, arista desnuda y cerdas espiniformes",
+                },
+                {
+                  left: "Sarcophagidae",
+                  right:
+                    "4 setas notopleurales y tres bandas negras en el tórax",
+                },
+                {
+                  left: "Calliphoridae",
+                  right:
+                    "2 o 3 setas notopleurales grandes y cuerpo verde o azul metálico",
+                },
+              ],
+              explanation:
+                "El meron, el subescutelo y la quetotaxia notopleural separan a las cinco familias.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su hábito.",
+              pairs: [
+                {
+                  left: "Muscidae",
+                  right:
+                    "Moscas caseras saprófagas (Musca) y moscas de establos",
+                },
+                {
+                  left: "Anthomyiidae",
+                  right: "Larvas espermófagas subterráneas (Delia)",
+                },
+                {
+                  left: "Tachinidae",
+                  right: "Parasitoides de larvas de Lepidoptera",
+                },
+                {
+                  left: "Sarcophagidae",
+                  right: "Hábitos sarcófagos y saprófagos",
+                },
+                {
+                  left: "Calliphoridae",
+                  right: "Hábitos necrófagos y descomponedores",
+                },
+              ],
+              explanation:
+                "Los Calyptratae incluyen saprófagos, espermófagos, parasitoides y necrófagos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué familia regula de forma indispensable al barrenador de la caña de azúcar, Diatraea saccharalis?",
+              options: [
+                "Tachinidae",
+                "Muscidae",
+                "Calliphoridae",
+                "Anthomyiidae",
+              ],
+              answer: 0,
+              explanation:
+                "Los Tachinidae son parasitoides benéficos primarios de larvas de Lepidoptera, como Diatraea.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Sarcophagidae y Calliphoridae tienen subescutelo plano y meron con setas. ¿Qué las distingue?",
+              options: [
+                "Sarcophagidae: 4 setas notopleurales; Calliphoridae: 2 o 3 y cuerpo metálico",
+                "Sarcophagidae: arista desnuda; Calliphoridae: arista plumosa",
+                "Sarcophagidae: meron desnudo; Calliphoridae: meron con setas",
+                "Sarcophagidae: sin calípteros; Calliphoridae: con calípteros",
+              ],
+              answer: 0,
+              explanation:
+                "Ambas tienen arista plumosa. Se separan por las setas notopleurales y por el color del cuerpo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena el árbol de decisión que lleva a Tachinidae, del primer paso al último.",
+              items: [
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron con hilera de setas rígidas",
+                "Subescutelo convexo y embombado",
+                "Arista desnuda y cerdas espiniformes: Tachinidae",
+              ],
+              explanation:
+                "Primero se confirma el grupo (calípteros), luego se revisa el meron y el subescutelo, y al final se comprueban arista y cerdas.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "En los Calyptratae, la hilera de setas rígidas se busca en el ___, también llamado merocoxa.",
+              answer: "meron",
+              accepted: ["meron"],
+              explanation:
+                "El meron es el esclerito pleural derivado de la coxa posterior.",
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
 
