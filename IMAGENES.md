@@ -1,0 +1,320 @@
+# Plan de imágenes
+
+Esta tabla sirve para **decidir y entregar de una sola vez** todas las imágenes de la app. Cada fila es un paso de una lección, en el mismo orden en que aparece. Hay **una fila por cada tarjeta de repaso y por cada pregunta**.
+
+## Cómo usarla
+
+1. **Sube las imágenes** a la carpeta `images/` del repositorio (*Add file → Upload files*, estando dentro de `images/`).
+2. **Llena las filas** donde quieras una imagen: escribe el nombre del archivo, el pie de foto y el crédito. Las filas que dejes vacías se ignoran.
+3. **Avísame** y conecto todas las filas completas en una sola vez, con su verificación.
+
+Para editar esta tabla en GitHub: abre `IMAGENES.md` y pulsa el lápiz (*Edit this file*). Escribe **entre las barras** `|` de cada fila, sin borrarlas, y no uses el carácter `|` dentro de tu texto.
+
+## Qué va en cada columna
+
+| Columna | Qué escribir |
+|---|---|
+| **Archivo en `images/`** | El nombre exacto del archivo, con su extensión. Ejemplo: `alas-sirfidae-vena-spuria.jpg`. Respeta mayúsculas y minúsculas. |
+| **Pie de foto** | Texto corto que aparece bajo la imagen. Es opcional. |
+| **Crédito y licencia** | Autor o fuente, y licencia. Ejemplo: `Foto: Autor · CC BY 4.0` o `Presentación de la clase`. Es obligatorio si la imagen no es tuya, porque varias licencias lo exigen. |
+| **Texto tras responder** | Solo para preguntas. Es un texto que aparece **después** de responder, útil en ejercicios de identificación. |
+| **Conectada** | La completo yo cuando la imagen ya está en la app (✅). |
+
+## Recomendaciones
+
+- **Nombres de archivo:** sin espacios ni tildes y que indiquen el contenido. Ejemplo: `ojos-tabano-macho.jpg`.
+- **Tamaño:** unos 1000 px de ancho y menos de 300 KB, para que carguen rápido en el celular.
+- **Una imagen por fila.** Si quieres dos imágenes en un mismo paso, avísame.
+- **En las preguntas, la imagen se ve antes de responder.** Si la imagen delata la respuesta, es mejor ponerla en la tarjeta de repaso anterior, o usar solo el *texto tras responder*.
+- **Derechos:** si la imagen viene de una presentación, de un libro o de un artículo, conviene citar la fuente y, de ser posible, tener la autorización. El repositorio es público.
+
+Este archivo se genera a partir del contenido de la app. Si se agregan o cambian lecciones, lo actualizo.
+
+---
+
+## Orden Diptera
+
+### Contexto general del orden
+
+_3 tarjetas de repaso y 5 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | ¿Qué es el orden Diptera? |  |  |  | — |  |
+| 2 | Tarjeta | Mapa taxonómico | `image3.png` | Taxón asociado | Presentación de la clase | — | ✅ |
+| 3 | Tarjeta | Mapa morfológico: seis bloques de caracteres |  |  |  | — |  |
+| 4 | Opción múltiple | ¿Qué sucede con el par de alas posteriores en Diptera? |  |  |  |  |  |
+| 5 | Opción múltiple | Un díptero tiene antenas largas, con más de 6 o 7 segmentos flagelares libres. ¿A qué suborden pertenece? |  |  |  |  |  |
+| 6 | Ordenar | Ordena estos grupos del más general (arriba) al más particular (abajo). |  |  |  |  |  |
+| 7 | Emparejar | Empareja cada bloque de caracteres con lo que se observa en él. |  |  |  |  |  |
+| 8 | Opción múltiple | Quieres comprobar si un díptero tiene vena spuria. ¿En qué bloque de caracteres debes mirar? |  |  |  |  |  |
+
+### Cabeza y órganos de los sentidos
+
+_2 tarjetas de repaso y 9 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Antenas y arista |  |  |  | — |  |
+| 2 | Tarjeta | Ojos, vértex y quetotaxia |  |  |  | — |  |
+| 3 | Opción múltiple | ¿Qué familia se reconoce por un pedicelo globoso que simula un segundo ojo? |  |  |  |  |  |
+| 4 | Opción múltiple | Una antena termina en un estilo rígido multisegmentado o en una espina. ¿Qué familia ejemplifica este tipo (a… |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada familia con el tipo de arista antenal. |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada tipo de ojo con su descripción. |  |  |  |  |  |
+| 7 | Opción múltiple | El vértex presenta una depresión marcada y profunda entre los dos ojos compuestos. ¿Qué familias muestran est… |  |  |  |  |  |
+| 8 | Emparejar | Empareja cada carácter de la cabeza con la familia o el grupo que lo presenta. |  |  |  |  |  |
+| 9 | Completar | La sutura ptilinal, en forma de herradura, bordea un esclerito semilunar situado sobre la inserción antenal.… |  |  |  |  |  |
+| 10 | Opción múltiple | La sutura ptilinal permanente, que marca la presencia del ptilinum, caracteriza a la sección: |  |  |  |  |  |
+| 11 | Emparejar | Empareja cada familia con su tipo de aparato bucal del adulto. |  |  |  |  |  |
+
+### Tórax y quetotaxia
+
+_2 tarjetas de repaso y 9 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Segmentos, noto y subescutelo |  |  |  | — |  |
+| 2 | Tarjeta | Pleura, notopleura y meron |  |  |  | — |  |
+| 3 | Emparejar | Empareja cada segmento torácico con su condición. |  |  |  |  |  |
+| 4 | Opción múltiple | Un surco esclerotizado transversal en forma de 'V' en el dorso del tórax es carácter de: |  |  |  |  |  |
+| 5 | Opción múltiple | Un tórax dorsal con curvatura pronunciada (noto jorobado) indica: |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada familia con su carácter del subescutelo. |  |  |  |  |  |
+| 7 | Opción múltiple | ¿Qué familia tiene cuatro setas notopleurales, con dos grandes alternando con dos pequeñas? |  |  |  |  |  |
+| 8 | Opción múltiple | El meron desnudo, sin cerdas, se presenta en: |  |  |  |  |  |
+| 9 | Completar | El esclerito pleural derivado de la coxa posterior, junto a la cavidad coxal metatorácica y al espiráculo, se… |  |  |  |  |  |
+| 10 | Opción múltiple | La sutura mesopleural divide la pleura en: |  |  |  |  |  |
+| 11 | Opción múltiple | Un tórax con rayas negras longitudinales sobre fondo gris cenizo es típico de: |  |  |  |  |  |
+
+### Alas y órganos de vuelo
+
+_2 tarjetas de repaso y 8 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Alas, halterios y calípteros |  |  |  | — |  |
+| 2 | Tarjeta | Venación diagnóstica |  |  |  | — |  |
+| 3 | Completar | Un díptero vuela con un solo par de alas membranosas. Ese par corresponde a las alas […]. |  |  |  |  |  |
+| 4 | Opción múltiple | Los halterios o balancines son: |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada grupo con la condición de sus calípteros. |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada familia con el carácter alar que la distingue. |  |  |  |  |  |
+| 7 | Opción múltiple | Un pliegue esclerotizado longitudinal cruza la vena r-m sin alcanzar el margen alar. Es la vena spuria, carác… |  |  |  |  |  |
+| 8 | Opción múltiple | La vena subcostal (Sc) se dobla en ángulo recto hacia la costa. ¿Qué familia presenta este carácter? |  |  |  |  |  |
+| 9 | Opción múltiple | Alas transparentes, sin manchas oscuras. ¿Qué familia presenta alas hialinas? |  |  |  |  |  |
+| 10 | Opción múltiple | Las rupturas costales son: |  |  |  |  |  |
+
+### Patas y pretarso
+
+_1 tarjeta de repaso y 6 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Patas y pretarso |  |  |  | — |  |
+| 2 | Opción múltiple | Patas muy largas, esbeltas y quebradizas. ¿A qué familia corresponden? |  |  |  |  |  |
+| 3 | Opción múltiple | Fémures y tibias espinosas caracterizan a: |  |  |  |  |  |
+| 4 | Opción múltiple | Un fémur metatorácico ensanchado o comprimido lateralmente es carácter de: |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada estructura del pretarso con su descripción. |  |  |  |  |  |
+| 6 | Opción múltiple | Si el empodio es una cerda o espina rígida central, se trata de: |  |  |  |  |  |
+| 7 | Completar | El par de almohadillas laterales ubicadas bajo las uñas tarsales se llaman […]. |  |  |  |  |  |
+
+### Abdomen y órganos reproductores
+
+_1 tarjeta de repaso y 6 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Abdomen |  |  |  | — |  |
+| 2 | Opción múltiple | Un oviscapto telescópico y alargado, adaptado a la oviposición endófita profunda, es característico de: |  |  |  |  |  |
+| 3 | Opción múltiple | Un oviscapto marcadamente curvado en forma de hoz corresponde a: |  |  |  |  |  |
+| 4 | Opción múltiple | Un par de setas laterales en el primer segmento abdominal (urómero I) es carácter de: |  |  |  |  |  |
+| 5 | Opción múltiple | Un abdomen densamente revestido de macroquetas rígidas espiniformes indica: |  |  |  |  |  |
+| 6 | Opción múltiple | Terguitos abdominales terminales teñidos de amarillo o anaranjado se observan en: |  |  |  |  |  |
+| 7 | Completar | La oviposición dentro de los tejidos vegetales se denomina oviposición […]. |  |  |  |  |  |
+
+### Estados inmaduros y daño
+
+_2 tarjetas de repaso y 4 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Pupa y larva |  |  |  | — |  |
+| 2 | Tarjeta | Fenotipo extendido: el daño en la planta |  |  |  | — |  |
+| 3 | Emparejar | Empareja cada estado inmaduro con su descripción. |  |  |  |  |  |
+| 4 | Opción múltiple | Una larva sin patas, con la cabeza invaginada y un par de ganchos bucales esclerotizados que se mueven en pla… |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada familia con el daño que causa en la planta. |  |  |  |  |  |
+| 6 | Completar | Las líneas continuas de heces oscuras dentro de una minadura en serpentina se llaman […]. |  |  |  |  |  |
+
+## General
+
+### Hábitos alimentarios y fenotipo extendido
+
+_7 tarjetas de repaso y 19 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Fitofagia: consumo de tejidos vegetales (1 de 2) |  |  |  | — |  |
+| 2 | Opción múltiple | ¿Qué significa fitofagia? |  |  |  |  |  |
+| 3 | Opción múltiple | Las larvas de los mesofilófagos se alimentan exclusivamente de: |  |  |  |  |  |
+| 4 | Emparejar | Empareja cada hábito fitófago con lo que consume. |  |  |  |  |  |
+| 5 | Tarjeta | Fitofagia: consumo de tejidos vegetales (2 de 2) |  |  |  | — |  |
+| 6 | Emparejar | Empareja cada hábito con el recurso del que se alimenta. |  |  |  |  |  |
+| 7 | Completar | Los organismos que se alimentan de agallas se llaman […]. |  |  |  |  |  |
+| 8 | Opción múltiple | ¿Cómo se llama el transporte y la dispersión de semillas por hormigas atraídas por aceites? |  |  |  |  |  |
+| 9 | Tarjeta | Zoofagia: afinidad por los animales |  |  |  | — |  |
+| 10 | Emparejar | Empareja cada hábito zoófago con su descripción. |  |  |  |  |  |
+| 11 | Opción múltiple | Una avispita pone su huevo en un áfido. La larva lo devora por dentro, lo momifica y emerge por un orificio c… |  |  |  |  |  |
+| 12 | Tarjeta | Saprofagia, micetofagia y ambiente |  |  |  | — |  |
+| 13 | Emparejar | Empareja cada hábito con lo que consume. |  |  |  |  |  |
+| 14 | Opción múltiple | Las hormigas arrieras cortan hojas y las llevan a sus nidos subterráneos. ¿De qué se alimentan finalmente? |  |  |  |  |  |
+| 15 | Emparejar | Empareja cada término con su significado. |  |  |  |  |  |
+| 16 | Tarjeta | El fenotipo extendido |  |  |  | — |  |
+| 17 | Opción múltiple | ¿Qué es el fenotipo extendido? |  |  |  |  |  |
+| 18 | Opción múltiple | ¿Cuál es un ejemplo de fenotipo extendido? |  |  |  |  |  |
+| 19 | Opción múltiple | ¿Qué es la fumagina? |  |  |  |  |  |
+| 20 | Tarjeta | Daño mecánico en plantas (1 de 2) |  |  |  | — |  |
+| 21 | Emparejar | Empareja cada tipo de daño con su descripción. |  |  |  |  |  |
+| 22 | Opción múltiple | El margen de una hoja muestra cortes en círculos casi perfectos. ¿Qué lo causó? |  |  |  |  |  |
+| 23 | Opción múltiple | En una minadura en mancha o ampolla, ¿qué ocurre con la ampolla que forma la lámina? |  |  |  |  |  |
+| 24 | Tarjeta | Daño mecánico en plantas (2 de 2) |  |  |  | — |  |
+| 25 | Emparejar | Empareja cada daño con el organismo o hábito típico que lo causa. |  |  |  |  |  |
+| 26 | Completar | El plateado lo producen los trips, insectos del orden […]. |  |  |  |  |  |
+
+## Familias - Diptera
+
+### Cuatro bloques diagnósticos
+
+_3 tarjetas de repaso y 8 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | La pregunta: ¿cómo agrupar las familias? |  |  |  | — |  |
+| 2 | Tarjeta | Los cuatro bloques y sus familias |  |  |  | — |  |
+| 3 | Tarjeta | Una nota sobre esta agrupación |  |  |  | — |  |
+| 4 | Opción múltiple | ¿Cuál es el primer filtro para agrupar las familias? |  |  |  |  |  |
+| 5 | Opción múltiple | Dentro de Cyclorrhapha, ¿qué carácter separa a Acalyptratae de Calyptratae? |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada familia con su bloque diagnóstico (1 de 3). |  |  |  |  |  |
+| 7 | Emparejar | Empareja cada familia con su bloque diagnóstico (2 de 3). |  |  |  |  |  |
+| 8 | Emparejar | Empareja cada familia con su bloque diagnóstico (3 de 3). |  |  |  |  |  |
+| 9 | Opción múltiple | Un díptero tiene antenas cortas y el vértex profundamente hundido entre los ojos compuestos. ¿A qué bloque pe… |  |  |  |  |  |
+| 10 | Opción múltiple | ¿Cuál de estas familias NO pertenece a Nematocera? |  |  |  |  |  |
+| 11 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. |  |  |  |  |  |
+
+### Grupo 1 · Nematocera
+
+_3 tarjetas de repaso y 7 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
+| 2 | Tarjeta | Familias de Nematocera (1 de 2) |  |  |  | — |  |
+| 3 | Tarjeta | Familias de Nematocera (2 de 2) |  |  |  | — |  |
+| 4 | Opción múltiple | ¿Qué tipo de pupa tienen los Nematocera? |  |  |  |  |  |
+| 5 | Opción múltiple | Las larvas de los Nematocera son: |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada familia con su carácter diagnóstico. |  |  |  |  |  |
+| 7 | Emparejar | Empareja cada familia con su hábito o su impacto. |  |  |  |  |  |
+| 8 | Opción múltiple | Dos familias de moscas negras se distinguen por los ojos. ¿Cuál tiene ojos reniformes que forman un puentecit… |  |  |  |  |  |
+| 9 | Opción múltiple | Mosquitas vellosas muy pequeñas, asociadas a la alta humedad y conocidas como «moscas del baño». ¿Qué familia… |  |  |  |  |  |
+| 10 | Completar | El polinizador exclusivo del cacao pertenece al género […]. |  |  |  |  |  |
+
+### Grupo 2 · Brachycera basal
+
+_3 tarjetas de repaso y 7 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
+| 2 | Tarjeta | Subgrupo A: caracteres especiales |  |  |  | — |  |
+| 3 | Tarjeta | Subgrupo B: vértex profundamente hundido |  |  |  | — |  |
+| 4 | Opción múltiple | Antenas de 3 segmentos o menos terminadas en espina o estilo, y larvas con ganchos bucales verticales. ¿Qué s… |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada carácter con la familia que lo tiene. |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada familia con su hábito. |  |  |  |  |  |
+| 7 | Opción múltiple | ¿Qué dos familias comparten el vértex profundamente hundido entre los ojos compuestos? |  |  |  |  |  |
+| 8 | Opción múltiple | En Tabanidae, ¿cómo son los ojos de las hembras y los de los machos? |  |  |  |  |  |
+| 9 | Opción múltiple | Los sírfidos (Syrphidae) imitan en su aspecto a otros insectos. ¿A cuáles? |  |  |  |  |  |
+| 10 | Completar | El denso «bigote» de cerdas rígidas en la cara de los Asilidae se llama […]. |  |  |  |  |  |
+
+### Grupo 3 · Acalyptratae
+
+_3 tarjetas de repaso y 7 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
+| 2 | Tarjeta | Subgrupo A: Tephritoidea, moscas carpófagas de oviscapto alargado |  |  |  | — |  |
+| 3 | Tarjeta | Subgrupo B: moscas pequeñas |  |  |  | — |  |
+| 4 | Opción múltiple | Un díptero con los halterios expuestos y visibles, sin calípteros que los cubran, es: |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada familia con su carácter diagnóstico. |  |  |  |  |  |
+| 6 | Emparejar | Empareja cada familia con su hábito alimentario. |  |  |  |  |  |
+| 7 | Opción múltiple | La vena subcostal (Sc) se dobla bruscamente en ángulo recto de 90° hacia la costa y se desvanece en una ruptu… |  |  |  |  |  |
+| 8 | Opción múltiple | Las setas postocelares se separan hacia afuera en direcciones opuestas. ¿Qué familia presenta este carácter? |  |  |  |  |  |
+| 9 | Opción múltiple | ¿Son las Drosophilidae plagas primarias de la fruta sana? |  |  |  |  |  |
+| 10 | Completar | La superfamilia que reúne a Tephritidae, Lonchaeidae y Richardiidae se llama […]. |  |  |  |  |  |
+
+### Grupo 4 · Calyptratae
+
+_3 tarjetas de repaso y 10 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Caracteres filtro y árbol de decisión |  |  |  | — |  |
+| 2 | Tarjeta | Meron desnudo |  |  |  | — |  |
+| 3 | Tarjeta | Meron con hilera de setas |  |  |  | — |  |
+| 4 | Opción múltiple | En un Calyptratae, ¿qué se examina primero para decidir a qué familia pertenece? |  |  |  |  |  |
+| 5 | Opción múltiple | ¿Qué familias de Calyptratae tienen el meron desnudo? |  |  |  |  |  |
+| 6 | Opción múltiple | Meron desnudo y microquetas erectas en el borde ventral del subescutelo. ¿Qué familia es? |  |  |  |  |  |
+| 7 | Opción múltiple | Meron con setas, subescutelo embombado como un cojín, arista desnuda y abdomen con cerdas espiniformes. ¿Qué… |  |  |  |  |  |
+| 8 | Emparejar | Empareja cada familia con su carácter diagnóstico. |  |  |  |  |  |
+| 9 | Emparejar | Empareja cada familia con su hábito. |  |  |  |  |  |
+| 10 | Opción múltiple | ¿Qué familia regula de forma indispensable al barrenador de la caña de azúcar, Diatraea saccharalis? |  |  |  |  |  |
+| 11 | Opción múltiple | Sarcophagidae y Calliphoridae tienen subescutelo plano y meron con setas. ¿Qué las distingue? |  |  |  |  |  |
+| 12 | Ordenar | Ordena el árbol de decisión que lleva a Tachinidae, del primer paso al último. |  |  |  |  |  |
+| 13 | Completar | En los Calyptratae, la hilera de setas rígidas se busca en el […], también llamado merocoxa. |  |  |  |  |  |
+
+### Agro · Plagas fitófagas
+
+_4 tarjetas de repaso y 11 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Diptera en el agro: tres grandes grupos |  |  |  | — |  |
+| 2 | Opción múltiple | ¿En qué grupo del agro se ubican los Tachinidae? |  |  |  |  |  |
+| 3 | Emparejar | Empareja cada familia con su grupo en el agro. |  |  |  |  |  |
+| 4 | Emparejar | Empareja cada hábito de las plagas con las familias que lo tienen. |  |  |  |  |  |
+| 5 | Tarjeta | Plagas: las verdaderas moscas de la fruta |  |  |  | — |  |
+| 6 | Opción múltiple | ¿Qué hace la hembra de un Tephritidae con su oviscapto perforador? |  |  |  |  |  |
+| 7 | Emparejar | Empareja cada especie de Anastrepha con el cultivo que ataca. |  |  |  |  |  |
+| 8 | Opción múltiple | ¿Qué especie, conocida como mosca del Mediterráneo, es invasora y muy polífaga? |  |  |  |  |  |
+| 9 | Tarjeta | Plagas: carpófagos y minadores |  |  |  | — |  |
+| 10 | Emparejar | Empareja cada género con su daño o su cultivo. |  |  |  |  |  |
+| 11 | Opción múltiple | ¿Qué familia tiene larvas que se alimentan del parénquima entre las dos epidermis y originan minaduras en ser… |  |  |  |  |  |
+| 12 | Tarjeta | Plagas: cecidógenos, espermófagos y otras familias |  |  |  | — |  |
+| 13 | Emparejar | Empareja cada especie de Cecidomyiidae con su daño. |  |  |  |  |  |
+| 14 | Opción múltiple | El «gusano de la semilla» devora el endospermo y el embrión bajo tierra e impide la emergencia de la planta.… |  |  |  |  |  |
+| 15 | Completar | El género […] (Ulidiidae) ataca espigas y granos de maíz. |  |  |  |  |  |
+
+### Agro · Benéficos (MIP)
+
+_2 tarjetas de repaso y 7 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Benéficos: parasitoides y depredadores |  |  |  | — |  |
+| 2 | Opción múltiple | ¿Qué familia es el controlador biológico por excelencia dentro del orden Diptera? |  |  |  |  |  |
+| 3 | Emparejar | Estos taquínidos controlan el barrenador de la caña, Diatraea saccharalis. Empareja cada especie con su orige… |  |  |  |  |  |
+| 4 | Opción múltiple | ¿A quién parasitan las moscas decapitadoras de la familia Phoridae? |  |  |  |  |  |
+| 5 | Emparejar | Empareja cada familia benéfica con su función. |  |  |  |  |  |
+| 6 | Tarjeta | Benéficos: polinizadores y saprófagos del suelo |  |  |  | — |  |
+| 7 | Opción múltiple | ¿Por qué las abejas grandes no pueden polinizar la flor de cacao, y Forcipomyia sí? |  |  |  |  |  |
+| 8 | Opción múltiple | ¿Qué orquídea poliniza el bibiónido Dilophus? |  |  |  |  |  |
+| 9 | Emparejar | Empareja cada familia con su papel en el suelo o en el cultivo. |  |  |  |  |  |
+
+### Agro · Pecuarios y sanitarios
+
+_1 tarjeta de repaso y 4 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Impacto pecuario y sanitario |  |  |  | — |  |
+| 2 | Emparejar | Empareja cada especie con su importancia. |  |  |  |  |  |
+| 3 | Opción múltiple | ¿Por qué las hembras de Tabanidae deben ingerir sangre de vertebrados? |  |  |  |  |  |
+| 4 | Opción múltiple | Las miasis traumáticas («gusaneras») en las heridas del ganado las causa, sobre todo, la familia: |  |  |  |  |  |
+| 5 | Completar | Los Culicidae son zancudos hematófagos y vectores […] de enfermedades en hatos y comunidades rurales. |  |  |  |  |  |
