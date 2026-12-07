@@ -133,16 +133,25 @@
       className: "lesson-figure"
     }, failed ? /* @__PURE__ */ React.createElement("div", {
       className: "img-fail"
-    }, "No se pudo cargar la imagen. Revisa tu conexión.") : /* @__PURE__ */ React.createElement("img", {
+    }, "No se pudo cargar la imagen. Revisa tu conexión.") : /* @__PURE__ */ React.createElement("a", {
+      className: "img-link",
+      href: image.src,
+      target: "_blank",
+      rel: "noopener noreferrer",
+      title: "Toca para ampliar"
+    }, /* @__PURE__ */ React.createElement("img", {
       src: image.src,
       alt: image.alt || "",
       loading: "lazy",
+      referrerPolicy: "no-referrer",
       onError: () => setFailed(true)
-    }), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
+    })), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
     }, image.caption), revealed && image.reveal && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
-    }, image.reveal), image.credit && /* @__PURE__ */ React.createElement("span", null, image.credit, image.link && /* @__PURE__ */ React.createElement(React.Fragment, null, " · ", /* @__PURE__ */ React.createElement("a", {
+    }, image.reveal), !failed && /* @__PURE__ */ React.createElement("span", {
+      className: "img-hint"
+    }, "Toca la imagen para ampliarla."), image.credit && /* @__PURE__ */ React.createElement("span", null, image.credit, image.link && /* @__PURE__ */ React.createElement(React.Fragment, null, " · ", /* @__PURE__ */ React.createElement("a", {
       href: image.link,
       target: "_blank",
       rel: "noopener noreferrer"
