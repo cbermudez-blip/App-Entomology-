@@ -183,17 +183,29 @@
             No se pudo cargar la imagen. Revisa tu conexión.
           </div>
         ) : (
-          <img
-            src={image.src}
-            alt={image.alt || ""}
-            loading="lazy"
-            onError={() => setFailed(true)}
-          />
+          <a
+            className="img-link"
+            href={image.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Toca para ampliar"
+          >
+            <img
+              src={image.src}
+              alt={image.alt || ""}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              onError={() => setFailed(true)}
+            />
+          </a>
         )}
         <figcaption>
           {image.caption && <span className="cap">{image.caption}</span>}
           {revealed && image.reveal && (
             <span className="cap">{image.reveal}</span>
+          )}
+          {!failed && (
+            <span className="img-hint">Toca la imagen para ampliarla.</span>
           )}
           {image.credit && (
             <span>

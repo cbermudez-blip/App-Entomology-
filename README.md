@@ -38,7 +38,9 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
 - **Imágenes opcionales** en cualquier paso: basta con agregar al ejercicio
   `image: { src, alt, caption, reveal, credit, link }`. `caption` siempre se
   ve; `reveal` solo después de responder (útil para no dar la pista en
-  ejercicios de identificación); `credit` y `link` muestran la atribución.
+  ejercicios de identificación); `credit` y `link` muestran la atribución. Al
+  tocar una imagen se abre ampliada. Piloto: la lección «Contexto general del
+  orden» tiene tres imágenes de Wikimedia Commons (licencias CC BY y CC BY-SA).
 
 ## ▶️ Cómo ejecutarlo
 

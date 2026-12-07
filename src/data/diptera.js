@@ -31,6 +31,14 @@ const COURSE = {
             {
               type: "info",
               title: "¿Qué es el orden Diptera?",
+              image: {
+                src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/CSIRO_ScienceImage_3237_Fly_haltere.jpg/960px-CSIRO_ScienceImage_3237_Fly_haltere.jpg",
+                alt: "Fotografía ampliada de un halterio de una mosca, una pequeña estructura en forma de maza",
+                caption:
+                  "Halterio de una mosca: el ala posterior reducida a una pequeña estructura en forma de maza.",
+                credit: "Foto: CSIRO · CC BY 3.0 · Wikimedia Commons",
+                link: "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3237_Fly_haltere.jpg",
+              },
               bullets: [
                 "Diptera significa 'dos alas': solo el par de alas anteriores es funcional.",
                 "Las alas posteriores se reducen a halterios o balancines (perillas estriadas para el equilibrio en vuelo).",
@@ -51,6 +59,15 @@ const COURSE = {
             {
               type: "info",
               title: "Mapa morfológico: seis bloques de caracteres",
+              image: {
+                src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ceratitis_capitata_macro_dorsal_view_-_Tirana%2C_Albania.jpg/960px-Ceratitis_capitata_macro_dorsal_view_-_Tirana%2C_Albania.jpg",
+                alt: "Vista dorsal ampliada de una mosca de la fruta, con la cabeza de ojos rojizos, el tórax y las alas con bandas",
+                caption:
+                  "Vista dorsal de una mosca (Ceratitis capitata, Tephritidae): se ven los ojos compuestos de la cabeza, el tórax y las alas con bandas pigmentadas.",
+                credit:
+                  "Foto: SavTheNeutrinoGuy · CC BY 4.0 · Wikimedia Commons",
+                link: "https://commons.wikimedia.org/wiki/File:Ceratitis_capitata_macro_dorsal_view_-_Tirana,_Albania.jpg",
+              },
               bullets: [
                 "1. Cabeza y órganos de los sentidos: antenas, arista, ojos, vértex, suturas frontales, aparato bucal.",
                 "2. Tórax: proporciones de los segmentos, noto, subescutelo, pleura, notopleura, meron.",
@@ -139,6 +156,15 @@ const COURSE = {
               type: "multiple-choice",
               prompt:
                 "Quieres comprobar si un díptero tiene vena spuria. ¿En qué bloque de caracteres debes mirar?",
+              image: {
+                src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Syrphidae_%28Eristalis%29_wing_veins.svg/960px-Syrphidae_%28Eristalis%29_wing_veins.svg.png",
+                alt: "Diagrama de la venación de un ala de díptero, con las venas rotuladas",
+                reveal:
+                  "Diagrama de la venación alar de Eristalis (Syrphidae). La etiqueta «sv» señala la vena spuria.",
+                credit:
+                  "Diagrama: Giancarlo Dessì · CC BY-SA 3.0 · Wikimedia Commons",
+                link: "https://commons.wikimedia.org/wiki/File:Syrphidae_(Eristalis)_wing_veins.svg",
+              },
               options: [
                 "Alas y órganos de vuelo",
                 "Patas y pretarso",
