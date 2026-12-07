@@ -80,11 +80,11 @@ Nematocera (antenas largas), Brachycera basal (antenas cortas, con caracteres
 especiales o vértex hundido), Acalyptratae (halterios libres) y Calyptratae
 (calípteros opacos, que se separan por el meron y el subescutelo). Una lección
 presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
-lección con las familias, sus caracteres diagnósticos y sus hábitos. Una última lección
-recorre la **importancia económica** de las familias en el agro, con sus **hábitos
-alimentarios** y géneros representativos, en tres grupos: plagas fitófagas, benéficos
-en el manejo integrado de plagas (parasitoides, depredadores y polinizadores) y
-familias de impacto pecuario y sanitario.
+lección con las familias, sus caracteres diagnósticos y sus hábitos. Tres módulos finales
+recorren la **importancia económica** de las familias en el agro, con sus **hábitos
+alimentarios** y géneros representativos: plagas fitófagas, benéficos en el manejo
+integrado de plagas (parasitoides, depredadores y polinizadores) y familias de impacto
+pecuario y sanitario.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.

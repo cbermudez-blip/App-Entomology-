@@ -2133,11 +2133,13 @@ const COURSE = {
           ],
         },
         // ----------------------------------------------------------------
-        // 6. Importancia económica y hábitos alimentarios (agro)
+        // 6. Importancia económica y hábitos alimentarios (agro), en tres módulos:
+        //    plagas fitófagas, benéficos (MIP) y pecuarios y sanitarios.
+        // 6a. Plagas fitófagas
         // ----------------------------------------------------------------
         {
-          id: "fam-agro",
-          title: "Importancia económica y hábitos alimentarios",
+          id: "fam-agro-plagas",
+          title: "Agro · Plagas fitófagas",
           icon: "🌾",
           exercises: [
             // ------------------------------------------- Los tres grupos
@@ -2353,6 +2355,16 @@ const COURSE = {
               explanation:
                 "Los Ulidiidae son mayoritariamente saprófagos, pero Euxesta es fitófago en el maíz.",
             },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 6b. Benéficos en el manejo integrado de plagas (MIP)
+        // ----------------------------------------------------------------
+        {
+          id: "fam-agro-beneficos",
+          title: "Agro · Benéficos (MIP)",
+          icon: "🐞",
+          exercises: [
             // ------------------------------- Benéficos: parasitoides y depredadores
             {
               type: "info",
@@ -2508,6 +2520,16 @@ const COURSE = {
               explanation:
                 "Estas familias son saprófagas en el suelo, aunque Sciaridae también daña los cultivos de hongos.",
             },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 6c. Familias de impacto pecuario y sanitario
+        // ----------------------------------------------------------------
+        {
+          id: "fam-agro-pecuarios",
+          title: "Agro · Pecuarios y sanitarios",
+          icon: "🐄",
+          exercises: [
             // ------------------------------------ Pecuarios y sanitarios
             {
               type: "info",

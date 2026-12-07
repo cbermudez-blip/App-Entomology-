@@ -24,8 +24,8 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   Una tercera sección, _Familias - Diptera_, responde a la pregunta de cómo agrupar
   las familias con caracteres diagnósticos: una lección con los cuatro bloques
   (Nematocera, Brachycera basal, Acalyptratae y Calyptratae), una lección por bloque
-  y una lección sobre la importancia económica y los hábitos alimentarios de las
-  familias en el agro (plagas, benéficos y familias pecuarias o sanitarias).
+  y tres módulos sobre la importancia económica y los hábitos alimentarios de las
+  familias en el agro (plagas fitófagas, benéficos y familias pecuarias o sanitarias).
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin
