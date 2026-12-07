@@ -746,13 +746,3 @@ button {
   border: 2px solid var(--border);
   border-radius: 14px;
 }
-
-.img-link {
-  display: block;
-}
-.lesson-figure figcaption .img-hint {
-  display: block;
-  font-size: 0.72rem;
-  font-style: italic;
-  margin-bottom: 2px;
-}
