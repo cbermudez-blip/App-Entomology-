@@ -40,6 +40,12 @@ const COURSE = {
             {
               type: "info",
               title: "Mapa taxonómico",
+              image: {
+                src: "./images/image3.png",
+                alt: "Árbol filogenético (supertree) de Diptera. Se leen los grupos Culicomorpha, Ptychopteromorpha, Blephariceromorpha, Bibionomorpha, Psychodomorpha, Tipulomorpha, Stratiomyomorpha, Xylophagomorpha, Tabanomorpha, Nemestrinoidea, Asiloidea, Empidoidea, Platypezoidea, Phoroidea, Syrphoidea, Hippoboscoidea, Muscoidea, Oestroidea y Acalyptrata, y los nodos Brachycera, Muscomorpha, Eremoneura, Cyclorrhapha, Calyptrata y Schizophora. A la derecha hay fotos de cuatro moscas.",
+                caption: "Taxón asociado",
+                credit: "Presentación de la clase",
+              },
               bullets: [
                 "Suborden Nematocera: antenas largas, con más de 5 segmentos. Larva eucéfala y pupa obtecta.",
                 "Suborden Brachycera: antenas cortas, de 3 a 5 segmentos o menos.",
