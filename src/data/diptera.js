@@ -2132,6 +2132,458 @@ const COURSE = {
             },
           ],
         },
+        // ----------------------------------------------------------------
+        // 6. Importancia económica y hábitos alimentarios (agro)
+        // ----------------------------------------------------------------
+        {
+          id: "fam-agro",
+          title: "Importancia económica y hábitos alimentarios",
+          icon: "🌾",
+          exercises: [
+            // ------------------------------------------- Los tres grupos
+            {
+              type: "info",
+              title: "Diptera en el agro: tres grandes grupos",
+              bullets: [
+                "Según su importancia económica y sus hábitos alimentarios, los dípteros se agrupan en tres grandes grupos.",
+                "1. Fitófagos o plagas: carpófagos (Tephritidae, Lonchaeidae, Richardiidae), minadores (Agromyzidae), cecidógenos (Cecidomyiidae), espermófagos (Anthomyiidae) y barrenadores (Ulidiidae).",
+                "2. Benéficos, en el manejo integrado de plagas (MIP): parasitoides (Tachinidae, Phoridae), depredadores (Syrphidae, Dolichopodidae, Chamaemyiidae) y polinizadores (Ceratopogonidae, Bibionidae, Syrphidae).",
+                "3. Pecuarios o sanitarios: hematófagos (Tabanidae y Muscidae hematófagos), y causantes de miasis y vectores de enfermedades (Calliphoridae, Muscidae).",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿En qué grupo del agro se ubican los Tachinidae?",
+              options: [
+                "Benéficos: son parasitoides en el manejo integrado de plagas",
+                "Fitófagos o plagas",
+                "Pecuarios o sanitarios",
+                "No tienen importancia agrícola",
+              ],
+              answer: 0,
+              explanation:
+                "Los Tachinidae son los controladores biológicos por excelencia del orden Diptera.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su grupo en el agro.",
+              pairs: [
+                {
+                  left: "Anthomyiidae",
+                  right: "Fitófagos o plagas (espermófagos)",
+                },
+                { left: "Phoridae", right: "Benéficos (parasitoides)" },
+                {
+                  left: "Calliphoridae",
+                  right: "Pecuarios o sanitarios (miasis)",
+                },
+              ],
+              explanation:
+                "Anthomyiidae daña semillas; Phoridae parasita hormigas arrieras; Calliphoridae causa miasis en el ganado.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada hábito de las plagas con las familias que lo tienen.",
+              pairs: [
+                {
+                  left: "Carpófagos",
+                  right: "Tephritidae, Lonchaeidae y Richardiidae",
+                },
+                { left: "Minadores", right: "Agromyzidae" },
+                { left: "Cecidógenos", right: "Cecidomyiidae" },
+                { left: "Espermófagos", right: "Anthomyiidae" },
+                { left: "Barrenadores", right: "Ulidiidae" },
+              ],
+              explanation:
+                "Carpófagos consumen frutos, minadores viven dentro de la hoja, cecidógenos inducen agallas, espermófagos comen semillas y barrenadores perforan mazorcas y tallos.",
+            },
+            // ------------------------------------- Tephritidae (moscas de la fruta)
+            {
+              type: "info",
+              title: "Plagas: las verdaderas moscas de la fruta",
+              bullets: [
+                "Tephritidae: fitófagos carpófagos primarios y cormófagos. Las hembras tienen un oviscapto perforador con el que laceran la epidermis de frutos verdes o maduros e insertan los huevos.",
+                "Las larvas acéfalas endófitas barrenan la pulpa y forman galerías húmedas llenas de heces (frass). Provocan maduración prematura, pudrición y caída del fruto. Son barreras cuarentenarias de exportación.",
+                "Anastrepha spp.: el género más destructivo de la agricultura neotropical. A. curvicauda ataca la papaya y tiene un oviscapto largo y curvado; A. obliqua, el mango; A. striata, la guayaba; A. fraterculus, la guanábana y otros frutales; A. grandis, el melón y la badea; A. pallidipennis, las pasifloras. Algunas especies barrenan tallos de yuca.",
+                "Ceratitis capitata: la mosca del Mediterráneo. Es una especie invasora, muy polífaga, que ataca muchos frutales comerciales.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué hace la hembra de un Tephritidae con su oviscapto perforador?",
+              options: [
+                "Lacera la epidermis de frutos verdes o maduros e inserta los huevos",
+                "Succiona la savia del tallo",
+                "Corta la piel del ganado",
+                "Cava galerías en la madera",
+              ],
+              answer: 0,
+              explanation:
+                "Las larvas nacen dentro del fruto y barrenan la pulpa.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada especie de Anastrepha con el cultivo que ataca.",
+              pairs: [
+                { left: "Anastrepha curvicauda", right: "Papaya" },
+                { left: "Anastrepha obliqua", right: "Mango" },
+                { left: "Anastrepha striata", right: "Guayaba" },
+                { left: "Anastrepha fraterculus", right: "Guanábana" },
+                { left: "Anastrepha grandis", right: "Melón y badea" },
+              ],
+              explanation:
+                "Anastrepha es el género más destructivo del trópico americano, y cada especie se asocia a uno o varios frutales.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué especie, conocida como mosca del Mediterráneo, es invasora y muy polífaga?",
+              options: [
+                "Ceratitis capitata",
+                "Anastrepha curvicauda",
+                "Delia sp.",
+                "Dasiops sp.",
+              ],
+              answer: 0,
+              explanation:
+                "Ceratitis capitata ataca muchos frutales comerciales.",
+            },
+            // ---------------- Lonchaeidae, Richardiidae y Agromyzidae
+            {
+              type: "info",
+              title: "Plagas: carpófagos y minadores",
+              bullets: [
+                "Lonchaeidae: carpófagos y antófagos oligófagos. Atacan botones florales y frutos en desarrollo. Dasiops spp.: botón floral y fruto de pasifloras (maracuyá, granadilla, gulupa). Neosilba spp. (N. batesi): barrena y pudre frutos tiernos de aguacate, que caen. Lonchaea spp.: barrenadores carpófagos y saprófagos secundarios.",
+                "Richardiidae: carpófagos asociados a inflorescencias y frutos. Melanoloma viatrix: la mosca del fruto de la piña, cuyas larvas barrenan la pulpa.",
+                "Agromyzidae: mesofilófagos endófitos (minadores de hojas), barrenadores de tallos, espermófagos y cecidógenos. La larva acéfala se alimenta del parénquima entre las dos epidermis y origina minaduras en serpentina, que reducen el área fotosintética y necrosan la lámina.",
+                "Liriomyza spp.: minador foliar en papa («tostón de la papa»), tomate, uchuva, hortalizas y ornamentales. Melanagromyza spp.: barrenadores de tallos en papa y en leguminosas como el fríjol.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada género con su daño o su cultivo.",
+              pairs: [
+                {
+                  left: "Dasiops",
+                  right: "Botón floral y fruto de pasifloras",
+                },
+                { left: "Neosilba", right: "Frutos tiernos de aguacate" },
+                { left: "Melanoloma viatrix", right: "Fruto de la piña" },
+                {
+                  left: "Liriomyza",
+                  right: "Minador foliar en papa, tomate y uchuva",
+                },
+                {
+                  left: "Melanagromyza",
+                  right: "Barrenador de tallos en papa y fríjol",
+                },
+              ],
+              explanation:
+                "Dasiops, Neosilba y Melanoloma son carpófagos; Liriomyza mina las hojas y Melanagromyza barrena tallos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué familia tiene larvas que se alimentan del parénquima entre las dos epidermis y originan minaduras en serpentina?",
+              options: [
+                "Agromyzidae",
+                "Tephritidae",
+                "Anthomyiidae",
+                "Tabanidae",
+              ],
+              answer: 0,
+              explanation:
+                "Las minaduras reducen el área fotosintética y necrosan la lámina de la hoja.",
+            },
+            // ------- Cecidomyiidae, Anthomyiidae, Ulidiidae, Ephydridae, Drosophilidae
+            {
+              type: "info",
+              title: "Plagas: cecidógenos, espermófagos y otras familias",
+              bullets: [
+                "Cecidomyiidae: cecidófagos, inductores de agallas, antófagos y carpófagos. La larva provoca una reacción defensiva de hiperplasia e hipertrofia celular que deforma ovarios, botones y hojas.",
+                "Bruggmanniella perseae: mosca del ovario del aguacate. Stenodiplosis sorghicola: mosca del ovario del sorgo; destruye las espiguillas e impide el llenado del grano. Prodiplosis longifila: polífaga en espárrago, ají, cebolla, fríjol, cucurbitáceas, alcachofa y caléndula. Prodiplosis sp.: brotes y flores de tomate de árbol y de tomate. Iatrophobia brasiliensis: agallas foliares en yuca.",
+                "Anthomyiidae: espermófagos subterráneos y barrenadores de tallo en plántulas. Devoran el endospermo y el embrión de semillas recién sembradas e impiden su emergencia. Delia sp.: el «gusano de la semilla», plaga subterránea en gramíneas, maíz y leguminosas.",
+                "Ulidiidae: mayoritariamente saprófagas, pero incluyen especies fitófagas que atacan mazorcas de maíz o frutos. Euxesta spp.: espigas y granos de maíz.",
+                "Ephydridae: filófagos minadores en cultivos acuáticos o inundados (plaga del arroz) y algunas formas parásitas de ranas.",
+                "Drosophilidae: saprófagos secundarios y oportunistas de fruta fermentada o sobremadura, rica en levaduras; antófagos como el «gusano de las flores de la curuba»; modelo universal de los estudios genéticos (Drosophila spp.).",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada especie de Cecidomyiidae con su daño.",
+              pairs: [
+                {
+                  left: "Bruggmanniella perseae",
+                  right: "Mosca del ovario del aguacate",
+                },
+                {
+                  left: "Stenodiplosis sorghicola",
+                  right: "Mosca del ovario del sorgo",
+                },
+                {
+                  left: "Prodiplosis longifila",
+                  right: "Polífaga en espárrago, ají, cebolla y fríjol",
+                },
+                {
+                  left: "Iatrophobia brasiliensis",
+                  right: "Agallas foliares en yuca",
+                },
+              ],
+              explanation:
+                "Todas son cecidógenas: inducen agallas o deformaciones por hiperplasia e hipertrofia celular.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "El «gusano de la semilla» devora el endospermo y el embrión bajo tierra e impide la emergencia de la planta. ¿Qué género es?",
+              options: ["Delia", "Euxesta", "Liriomyza", "Anastrepha"],
+              answer: 0,
+              explanation:
+                "Delia (Anthomyiidae) es espermófago subterráneo y ataca gramíneas, maíz y leguminosas.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "El género ___ (Ulidiidae) ataca espigas y granos de maíz.",
+              answer: "Euxesta",
+              accepted: ["euxesta"],
+              explanation:
+                "Los Ulidiidae son mayoritariamente saprófagos, pero Euxesta es fitófago en el maíz.",
+            },
+            // ------------------------------- Benéficos: parasitoides y depredadores
+            {
+              type: "info",
+              title: "Benéficos: parasitoides y depredadores",
+              bullets: [
+                "Tachinidae: los controladores biológicos por excelencia del orden. Sus larvas son endoparasitoides obligadas de orugas de Lepidoptera, Coleoptera y Hemiptera, y regulan de forma natural las poblaciones de barrenadores.",
+                "Control del barrenador de la caña, Diatraea saccharalis (Crambidae): Billaea claripalpis (nativo; se introdujo además una raza peruana de ciclo más corto), Lydella minense (introducida desde Brasil), Jaynesleskia jaynesi (nativo) y Lixophaga diatraeae (introducida desde Cuba).",
+                "Phoridae: hábitos mixtos (saprófagos y fitófagos). Son parasitoides específicos: las moscas decapitadoras de hormigas arrieras (Atta spp.), que se desarrollan dentro de la cápsula cefálica.",
+                "Syrphidae: doble beneficio. Las larvas son depredadoras voraces de insectos de cuerpo blando (pulgones, trips y ácaros); los adultos imitan a abejas y avispas y polinizan al visitar flores en busca de néctar y polen.",
+                "Dolichopodidae: depredadores en estado larval y adulto, en vegetación rastrera y ambientes húmedos. Condylostylus spp.: ácaros, áfidos, trips, pulgas de agua, larvas pequeñas de Lepidoptera y mosquitas.",
+                "Asilidae: adultos depredadores generalistas de vuelo rápido, que cazan presas grandes (saltamontes, avispas, abejas, escarabajos y otros dípteros). Subfamilia clave: Leptogasterinae.",
+                "Chamaemyiidae: depredadores de hemípteros plaga. Chironomidae: parasitoides asociados a caracoles y esponjas.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué familia es el controlador biológico por excelencia dentro del orden Diptera?",
+              options: [
+                "Tachinidae",
+                "Tabanidae",
+                "Calliphoridae",
+                "Anthomyiidae",
+              ],
+              answer: 0,
+              explanation:
+                "Sus larvas son endoparasitoides obligadas de orugas y regulan los barrenadores.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Estos taquínidos controlan el barrenador de la caña, Diatraea saccharalis. Empareja cada especie con su origen.",
+              pairs: [
+                {
+                  left: "Billaea claripalpis",
+                  right: "Nativo, con una raza peruana de ciclo más corto",
+                },
+                {
+                  left: "Lydella minense",
+                  right: "Introducida desde Brasil",
+                },
+                { left: "Jaynesleskia jaynesi", right: "Nativo" },
+                {
+                  left: "Lixophaga diatraeae",
+                  right: "Introducida desde Cuba",
+                },
+              ],
+              explanation:
+                "Se combinaron parasitoides nativos con otros introducidos de Brasil y Cuba para el control biológico.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿A quién parasitan las moscas decapitadoras de la familia Phoridae?",
+              options: [
+                "A las hormigas arrieras (Atta), dentro de la cápsula cefálica",
+                "A las orugas del barrenador de la caña",
+                "A los pulgones",
+                "A los caracoles",
+              ],
+              answer: 0,
+              explanation:
+                "La larva se desarrolla dentro de la cabeza de la hormiga, y por eso se llaman decapitadoras.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia benéfica con su función.",
+              pairs: [
+                {
+                  left: "Syrphidae",
+                  right:
+                    "Larvas depredadoras de pulgones y adultos polinizadores",
+                },
+                {
+                  left: "Dolichopodidae",
+                  right:
+                    "Depredadores en estado larval y adulto, en ambientes húmedos",
+                },
+                {
+                  left: "Asilidae",
+                  right: "Adultos que cazan presas grandes al vuelo",
+                },
+                {
+                  left: "Chamaemyiidae",
+                  right: "Depredadores de hemípteros plaga",
+                },
+              ],
+              explanation:
+                "Estos depredadores ayudan a regular plagas como pulgones, trips, ácaros y hemípteros.",
+            },
+            // -------------------- Polinizadores y saprófagos de suelo
+            {
+              type: "info",
+              title: "Benéficos: polinizadores y saprófagos del suelo",
+              bullets: [
+                "Ceratopogonidae: clave agronómica en los sistemas agroforestales tropicales. Forcipomyia sp. es el polinizador exclusivo y obligado de la flor de cacao: la flor es un tubo estrecho que impide la entrada de abejas grandes, y Forcipomyia entra y lleva el polen hasta el estilo. Sus larvas son saprófagas y dependen de la hojarasca húmeda del suelo.",
+                "Bibionidae: larvas saprófagas edáficas, que procesan abonos, hojarasca y materia orgánica en descomposición en praderas y raíces de pastos. Los adultos son polinizadores especializados. Dilophus sp.: polinizador de la orquídea de vainilla.",
+                "Sciaridae: larvas saprófagas y micófagas. Son plagas económicas de primer orden en la producción comercial de hongos comestibles y en viveros bajo invernadero.",
+                "Tipulidae: larvas saprófagas descomponedoras en humedales y materia orgánica; ocasionalmente rizófagas de plántulas o de raíces de pastos cuando sus densidades son desproporcionadas.",
+                "Stratiomyidae (moscas soldado): larvas saprófagas, eficientes para degradar residuos orgánicos y estiércol, que se aprovechan para producir proteína animal. Hermetia illucens, la mosca soldado negra, es ocasionalmente plaga secundaria en banano y causa miasis accidental en el ganado.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Por qué las abejas grandes no pueden polinizar la flor de cacao, y Forcipomyia sí?",
+              options: [
+                "La flor es un tubo estrecho: solo Forcipomyia entra y lleva el polen al estilo",
+                "La flor se abre solo de noche, cuando las abejas no vuelan",
+                "Las abejas no se alimentan de néctar",
+                "La flor no necesita polinización",
+              ],
+              answer: 0,
+              explanation:
+                "Forcipomyia es el polinizador exclusivo y obligado del cacao.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué orquídea poliniza el bibiónido Dilophus?",
+              options: ["La vainilla", "El cacao", "La piña", "El maíz"],
+              answer: 0,
+              explanation:
+                "Los adultos de Bibionidae son polinizadores especializados, y Dilophus poliniza la vainilla.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia con su papel en el suelo o en el cultivo.",
+              pairs: [
+                {
+                  left: "Sciaridae",
+                  right:
+                    "Plaga de primer orden en cultivos de hongos y viveros",
+                },
+                {
+                  left: "Tipulidae",
+                  right: "Larvas saprófagas, a veces rizófagas de plántulas",
+                },
+                {
+                  left: "Stratiomyidae",
+                  right:
+                    "Larvas que degradan residuos y estiércol para producir proteína",
+                },
+                {
+                  left: "Bibionidae",
+                  right: "Larvas que procesan abonos y hojarasca en praderas",
+                },
+                {
+                  left: "Ceratopogonidae",
+                  right: "Larvas saprófagas de la hojarasca húmeda",
+                },
+              ],
+              explanation:
+                "Estas familias son saprófagas en el suelo, aunque Sciaridae también daña los cultivos de hongos.",
+            },
+            // ------------------------------------ Pecuarios y sanitarios
+            {
+              type: "info",
+              title: "Impacto pecuario y sanitario",
+              bullets: [
+                "Tabanidae: las hembras, con aparato bucal cortador-lameador, están obligadas a ingerir sangre de vertebrados para madurar sus posturas. Causan estrés calórico y anémico en bovinos y equinos, y son vectores mecánicos de patógenos pecuarios.",
+                "Muscidae: saprófagos y coprófagos, vectores de disentería y cólera (Musca domestica); fitófagos secundarios («mosca menor de las frutas»); y hematófagos agresivos del ganado: Stomoxys calcitrans (mosca brava o de los establos) y Haematobia irritans (mosca del cuerno).",
+                "Calliphoridae: larvas saprófagas y necrófagas. Causan miasis traumáticas («gusaneras») al perforar el tejido vivo de las heridas del ganado. Cochliomyia hominivorax produce miasis obligada en el ganado doméstico. También se citan Lucilia sp. y Phaenicia sp.",
+                "Sarcophagidae: larvas saprófagas, coprófagas y necrófagas; algunas especies son parasitoides benéficos de larvas de Lepidoptera, Coleoptera y Orthoptera.",
+                "Culicidae: zancudos hematófagos, vectores biológicos de enfermedades en hatos y comunidades rurales.",
+                "Fanniidae: Fannia sp., moscas domésticas menores y saprófagas.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada especie con su importancia.",
+              pairs: [
+                {
+                  left: "Musca domestica",
+                  right: "Saprófaga y coprófaga: vector de disentería y cólera",
+                },
+                {
+                  left: "Stomoxys calcitrans",
+                  right: "Mosca brava o de los establos",
+                },
+                {
+                  left: "Haematobia irritans",
+                  right: "Mosca del cuerno",
+                },
+                {
+                  left: "Cochliomyia hominivorax",
+                  right: "Miasis obligada en el ganado doméstico",
+                },
+              ],
+              explanation:
+                "Las dos primeras de Muscidae son hematófagas del ganado; Cochliomyia (Calliphoridae) causa gusaneras.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Por qué las hembras de Tabanidae deben ingerir sangre de vertebrados?",
+              options: [
+                "Para madurar sus posturas",
+                "Para alimentar a las larvas con la sangre",
+                "Para poder volar",
+                "Para polinizar las flores",
+              ],
+              answer: 0,
+              explanation:
+                "Además causan estrés calórico y anémico en bovinos y equinos, y transmiten patógenos de forma mecánica.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Las miasis traumáticas («gusaneras») en las heridas del ganado las causa, sobre todo, la familia:",
+              options: [
+                "Calliphoridae",
+                "Syrphidae",
+                "Tephritidae",
+                "Bibionidae",
+              ],
+              answer: 0,
+              explanation:
+                "Las larvas de Calliphoridae perforan el tejido vivo, y Cochliomyia hominivorax produce miasis obligada.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "Los Culicidae son zancudos hematófagos y vectores ___ de enfermedades en hatos y comunidades rurales.",
+              answer: "biológicos",
+              accepted: ["biológicos", "biologicos"],
+              explanation:
+                "Un vector biológico transmite patógenos que se desarrollan o se multiplican dentro de él.",
+            },
+          ],
+        },
       ],
     },
   ],
