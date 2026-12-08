@@ -361,9 +361,15 @@ const COURSE = {
             },
             {
               type: "info",
-              title: "Sutura en 'V' mesonotal y noto jorobado",
+              title: "Sutura en 'V' mesonotal",
               bullets: [
                 "Sutura en 'V' mesonotal: surco esclerotizado transversal en forma de 'V' en el dorso del tórax. Es característica de Tipulidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Noto jorobado",
+              bullets: [
                 "Noto jorobado o arqueado: curvatura pronunciada del dorso del tórax. Es característico de Phoridae.",
               ],
             },

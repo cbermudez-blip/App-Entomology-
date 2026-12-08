@@ -72,31 +72,32 @@ _5 tarjetas de repaso y 9 preguntas._
 
 ### Tórax y quetotaxia
 
-_12 tarjetas de repaso y 9 preguntas._
+_13 tarjetas de repaso y 9 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
 | 1 | Tarjeta | Segmentos del tórax |  |  |  | — |  |
-| 2 | Tarjeta | Sutura en 'V' mesonotal y noto jorobado |  |  |  | — |  |
-| 3 | Tarjeta | Subescutelo convexo o embombado |  |  |  | — |  |
-| 4 | Tarjeta | Subescutelo plano o recto |  |  |  | — |  |
-| 5 | Tarjeta | Microquetas subescutelares |  |  |  | — |  |
-| 6 | Tarjeta | Subescutelo sin microquetas |  |  |  | — |  |
-| 7 | Tarjeta | Sutura mesopleural |  |  |  | — |  |
-| 8 | Tarjeta | Setas notopleurales |  |  |  | — |  |
-| 9 | Tarjeta | Meron con hilera de setas rígidas |  |  |  | — |  |
-| 10 | Tarjeta | Meron desnudo |  |  |  | — |  |
-| 11 | Tarjeta | Coloración: rayas negras sobre gris cenizo |  |  |  | — |  |
-| 12 | Tarjeta | Coloración: tonos metálicos |  |  |  | — |  |
-| 13 | Emparejar | Empareja cada segmento torácico con su condición. |  |  |  |  |  |
-| 14 | Opción múltiple | Un surco esclerotizado transversal en forma de 'V' en el dorso del tórax es carácter de: |  |  |  |  |  |
-| 15 | Opción múltiple | Un tórax dorsal con curvatura pronunciada (noto jorobado) indica: |  |  |  |  |  |
-| 16 | Emparejar | Empareja cada familia con su carácter del subescutelo. |  |  |  |  |  |
-| 17 | Opción múltiple | ¿Qué familia tiene cuatro setas notopleurales, con dos grandes alternando con dos pequeñas? |  |  |  |  |  |
-| 18 | Opción múltiple | El meron desnudo, sin cerdas, se presenta en: |  |  |  |  |  |
-| 19 | Completar | El esclerito pleural derivado de la coxa posterior, junto a la cavidad coxal metatorácica y al espiráculo, se… |  |  |  |  |  |
-| 20 | Opción múltiple | La sutura mesopleural divide la pleura en: |  |  |  |  |  |
-| 21 | Opción múltiple | Un tórax con rayas negras longitudinales sobre fondo gris cenizo es típico de: |  |  |  |  |  |
+| 2 | Tarjeta | Sutura en 'V' mesonotal |  |  |  | — |  |
+| 3 | Tarjeta | Noto jorobado |  |  |  | — |  |
+| 4 | Tarjeta | Subescutelo convexo o embombado |  |  |  | — |  |
+| 5 | Tarjeta | Subescutelo plano o recto |  |  |  | — |  |
+| 6 | Tarjeta | Microquetas subescutelares |  |  |  | — |  |
+| 7 | Tarjeta | Subescutelo sin microquetas |  |  |  | — |  |
+| 8 | Tarjeta | Sutura mesopleural |  |  |  | — |  |
+| 9 | Tarjeta | Setas notopleurales |  |  |  | — |  |
+| 10 | Tarjeta | Meron con hilera de setas rígidas |  |  |  | — |  |
+| 11 | Tarjeta | Meron desnudo |  |  |  | — |  |
+| 12 | Tarjeta | Coloración: rayas negras sobre gris cenizo |  |  |  | — |  |
+| 13 | Tarjeta | Coloración: tonos metálicos |  |  |  | — |  |
+| 14 | Emparejar | Empareja cada segmento torácico con su condición. |  |  |  |  |  |
+| 15 | Opción múltiple | Un surco esclerotizado transversal en forma de 'V' en el dorso del tórax es carácter de: |  |  |  |  |  |
+| 16 | Opción múltiple | Un tórax dorsal con curvatura pronunciada (noto jorobado) indica: |  |  |  |  |  |
+| 17 | Emparejar | Empareja cada familia con su carácter del subescutelo. |  |  |  |  |  |
+| 18 | Opción múltiple | ¿Qué familia tiene cuatro setas notopleurales, con dos grandes alternando con dos pequeñas? |  |  |  |  |  |
+| 19 | Opción múltiple | El meron desnudo, sin cerdas, se presenta en: |  |  |  |  |  |
+| 20 | Completar | El esclerito pleural derivado de la coxa posterior, junto a la cavidad coxal metatorácica y al espiráculo, se… |  |  |  |  |  |
+| 21 | Opción múltiple | La sutura mesopleural divide la pleura en: |  |  |  |  |  |
+| 22 | Opción múltiple | Un tórax con rayas negras longitudinales sobre fondo gris cenizo es típico de: |  |  |  |  |  |
 
 ### Alas y órganos de vuelo
 
