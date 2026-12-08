@@ -55,6 +55,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Anatomia_Diptera_General.png",
+                alt: "Dibujo de una mosca en vista dorsal con sus partes rotuladas en inglés: cabeza (antenas, ojo compuesto, ocelos), tórax (escuto, escutelo, halterios), patas (fémur, tibia, tarsos), abdomen (terguitos abdominales) y ala (venas y celdas).",
+              },
               type: "info",
               title: "Mapa morfológico: seis bloques de caracteres",
               bullets: [
@@ -67,6 +71,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Halterio.png",
+                alt: "Fotografía ampliada con lupa de una mosca en vista lateral, con el halterio resaltado en azul.",
+              },
               type: "multiple-choice",
               prompt: "¿Qué sucede con el par de alas posteriores en Diptera?",
               options: [
@@ -80,6 +88,10 @@ const COURSE = {
                 "Las alas posteriores se reducen a halterios, perillas estriadas que aportan equilibrio inercial durante el vuelo.",
             },
             {
+              image: {
+                src: "./images/Nematocera_antena.png",
+                alt: "Fotografía ampliada con lupa de un díptero nematócero (Mycomya) con su antena larga y multisegmentada resaltada en azul.",
+              },
               type: "multiple-choice",
               prompt:
                 "Un díptero tiene antenas largas, con más de 6 o 7 segmentos flagelares libres. ¿A qué suborden pertenece?",
@@ -142,6 +154,10 @@ const COURSE = {
                 "Estos seis bloques son la guía para identificar una familia: cada uno aporta caracteres que se desarrollan en los módulos siguientes.",
             },
             {
+              image: {
+                src: "./images/VenacionEspureaSyrphidae.jpg",
+                alt: "Dos diagramas, A y B, de la venación del ala de un sírfido, con las venas rotuladas. La etiqueta spv señala la vena spuria.",
+              },
               type: "multiple-choice",
               prompt:
                 "Quieres comprobar si un díptero tiene vena spuria. ¿En qué bloque de caracteres debes mirar?",
@@ -164,6 +180,10 @@ const COURSE = {
           icon: "👁️",
           exercises: [
             {
+              image: {
+                src: "./images/Antenas.png",
+                alt: "Figura 34-1 de antenas de Diptera: A, Mycetophilidae; B, Bibionidae; C y F, Stratiomyidae; D, Tabanidae; E, Asilidae; G, Calliphoridae; H, Tachinidae. Se rotulan la arista (ar) y el estilo (sty).",
+              },
               type: "info",
               title: "Antenas y arista",
               bullets: [
@@ -174,6 +194,18 @@ const COURSE = {
               ],
             },
             {
+              images: [
+                {
+                  src: "./images/Holopticos.jpg",
+                  alt: "Fotografía frontal de una mosca de ojos rojizos muy grandes que ocupan casi toda la cabeza, ejemplo de ojos holópticos.",
+                  caption: "Ojos holópticos",
+                },
+                {
+                  src: "./images/Dicopticos.jpeg",
+                  alt: "Fotografía al microscopio de la cabeza de una mosca vista desde arriba, con los dos ojos compuestos separados por una franja frontal, ejemplo de ojos dicópticos.",
+                  caption: "Ojos dicópticos",
+                },
+              ],
               type: "info",
               title: "Ojos holópticos y dicópticos",
               bullets: [
@@ -181,6 +213,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/ojosreniformessciaridae.jpeg",
+                alt: "Fotografía al microscopio de la cabeza de una mosca negra de antenas largas, con el ojo reniforme de un Sciaridae.",
+              },
               type: "info",
               title: "Ojos reniformes y puente ocular",
               bullets: [
@@ -188,21 +224,45 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Vertexhendido.jpg",
+                alt: "Fotografía lateral de un díptero de cuerpo oscuro y patas anaranjadas posado sobre una hoja, ejemplo de vértex hundido.",
+              },
               type: "info",
               title: "Vértex hundido",
               bullets: ["Vértex hundido: Asilidae y Dolichopodidae."],
             },
             {
+              image: {
+                src: "./images/Asilidae.jpg",
+                alt: "Fotografía frontal de una mosca ladrona de ojos oscuros, con un denso penacho de cerdas en la cara, el místico, y patas con espinas.",
+              },
               type: "info",
               title: "Místico",
               bullets: ["Místico ('barba'): Asilidae."],
             },
             {
+              image: {
+                src: "./images/Syrphidae.jpg",
+                alt: "Cuatro fotografías, de la A a la D, de la cabeza de sírfidos en vista lateral, que muestran el ojo compuesto, la antena y la cara.",
+              },
               type: "info",
               title: "Fascia prominente",
               bullets: ["Fascia prominente: Syrphidae."],
             },
             {
+              images: [
+                {
+                  src: "./images/Divergentes.png",
+                  alt: "Dibujo de la cabeza de una mosca en vista frontal con sus setas rotuladas (spv, svi, sve, ors, ori) y la arista (ar); las setas postocelares se separan hacia afuera.",
+                  caption: "Setas postocelares divergentes",
+                },
+                {
+                  src: "./images/Convergentes.jpeg",
+                  alt: "Fotografía al microscopio de la cabeza de una mosca vista desde arriba, con setas largas en la parte superior, ejemplo de setas postocelares convergentes.",
+                  caption: "Setas postocelares convergentes",
+                },
+              ],
               type: "info",
               title: "Setas postocelares",
               bullets: [
@@ -210,6 +270,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Antenas.png",
+                alt: "Figura 34-1 de antenas de Diptera: A, Mycetophilidae; B, Bibionidae; C y F, Stratiomyidae; D, Tabanidae; E, Asilidae; G, Calliphoridae; H, Tachinidae. Se rotulan la arista (ar) y el estilo (sty).",
+              },
               type: "multiple-choice",
               prompt:
                 "¿Qué familia se reconoce por un pedicelo globoso que simula un segundo ojo?",
@@ -219,6 +283,10 @@ const COURSE = {
                 "El pedicelo globoso o esférico prominente es diagnóstico de Phoridae.",
             },
             {
+              image: {
+                src: "./images/Antenas.png",
+                alt: "Figura 34-1 de antenas de Diptera: A, Mycetophilidae; B, Bibionidae; C y F, Stratiomyidae; D, Tabanidae; E, Asilidae; G, Calliphoridae; H, Tachinidae. Se rotulan la arista (ar) y el estilo (sty).",
+              },
               type: "multiple-choice",
               prompt:
                 "Una antena termina en un estilo rígido multisegmentado o en una espina. ¿Qué familia ejemplifica este tipo (antena estilada)?",
@@ -233,6 +301,10 @@ const COURSE = {
                 "La antena estilada, con estilo rígido o espina terminal, se ejemplifica en Stratiomyidae. La antena aristada lleva una arista dorsal o apical.",
             },
             {
+              image: {
+                src: "./images/Antenas.png",
+                alt: "Figura 34-1 de antenas de Diptera: A, Mycetophilidae; B, Bibionidae; C y F, Stratiomyidae; D, Tabanidae; E, Asilidae; G, Calliphoridae; H, Tachinidae. Se rotulan la arista (ar) y el estilo (sty).",
+              },
               type: "match",
               prompt: "Empareja cada familia con el tipo de arista antenal.",
               pairs: [
@@ -253,6 +325,18 @@ const COURSE = {
                 "La arista desnuda es carácter fundamental de Tachinidae; en Drosophilidae es plumosa o pectada; en Sarcophagidae solo es plumosa en la mitad basal.",
             },
             {
+              images: [
+                {
+                  src: "./images/Holopticos.jpg",
+                  alt: "Fotografía frontal de una mosca de ojos rojizos muy grandes que ocupan casi toda la cabeza, ejemplo de ojos holópticos.",
+                  caption: "Ojos holópticos",
+                },
+                {
+                  src: "./images/Dicopticos.jpeg",
+                  alt: "Fotografía al microscopio de la cabeza de una mosca vista desde arriba, con los dos ojos compuestos separados por una franja frontal, ejemplo de ojos dicópticos.",
+                  caption: "Ojos dicópticos",
+                },
+              ],
               type: "match",
               prompt: "Empareja cada tipo de ojo con su descripción.",
               pairs: [
@@ -275,6 +359,10 @@ const COURSE = {
                 "En Tabanidae el macho es holóptico y la hembra dicóptica. El puente ocular (eye bridge) es diagnóstico de Sciaridae.",
             },
             {
+              image: {
+                src: "./images/Vertexhendido.jpg",
+                alt: "Fotografía lateral de un díptero de cuerpo oscuro y patas anaranjadas posado sobre una hoja, ejemplo de vértex hundido.",
+              },
               type: "multiple-choice",
               prompt:
                 "El vértex presenta una depresión marcada y profunda entre los dos ojos compuestos. ¿Qué familias muestran este carácter?",
@@ -323,6 +411,10 @@ const COURSE = {
                 "La lúnula es el esclerito semilunar dorsal a la inserción antenal; la sutura ptilinal la rodea.",
             },
             {
+              image: {
+                src: "./images/Suturaptilinal.jpeg",
+                alt: "Figura 1: dibujo de la cabeza de Anastrepha obliqua en vista frontal, con rótulos como triángulo ocelar, sedas, lúnula, escapo, pedicelo, flagelo, arista y sutura ptilinal.",
+              },
               type: "multiple-choice",
               prompt:
                 "La sutura ptilinal permanente, que marca la presencia del ptilinum, caracteriza a la sección:",
@@ -361,6 +453,10 @@ const COURSE = {
           icon: "🦴",
           exercises: [
             {
+              image: {
+                src: "./images/Torax.jpg",
+                alt: "Figura 6: dibujo de las áreas y la quetotaxia del tórax de un díptero en vista lateral (A) y dorsal (B).",
+              },
               type: "info",
               title: "Segmentos del tórax",
               bullets: [
@@ -368,6 +464,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Suturavtipulidae.png",
+                alt: "Fotografía del tórax de un Tipulidae en vista dorsal, con la sutura mesonotal en forma de V señalada.",
+              },
               type: "info",
               title: "Sutura en 'V' mesonotal",
               bullets: [
@@ -375,6 +475,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Phoridae.jpg",
+                alt: "Fotografía lateral de un Phoridae de color pardo, con el tórax alto y arqueado y las alas translúcidas.",
+              },
               type: "info",
               title: "Noto jorobado",
               bullets: [
@@ -382,6 +486,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/subescuteloconvexo.jpg",
+                alt: "Dibujo del subescutelo convexo y embombado de un Tachinidae.",
+              },
               type: "info",
               title: "Subescutelo convexo o embombado",
               bullets: [
@@ -389,6 +497,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/subescuteloplano.jpg",
+                alt: "Dibujo del subescutelo plano de otra mosca muscoide.",
+              },
               type: "info",
               title: "Subescutelo plano o recto",
               bullets: [
@@ -396,6 +508,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/microquetassubescutelaresanthomyiidae.jpg",
+                alt: "Fotografía ampliada del escutelo y el subescutelo de una mosca, con una flecha roja que señala los pelos del borde (rótulo en inglés: Hair on Scutellum).",
+              },
               type: "info",
               title: "Microquetas subescutelares",
               bullets: [
@@ -403,6 +519,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/sinmicroquetassubescutelaresmuscidae.jpg",
+                alt: "Fotografía ampliada del escutelo y el subescutelo de una mosca, con una flecha roja que señala el borde sin pelos (rótulo en inglés: No hair on Scutellum).",
+              },
               type: "info",
               title: "Subescutelo sin microquetas",
               bullets: [
@@ -410,6 +530,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Suturamesopleural.png",
+                alt: "Fotografía ampliada con lupa de una mosca en vista lateral, con la sutura mesopleural resaltada en azul como una línea en zigzag.",
+              },
               type: "info",
               title: "Sutura mesopleural",
               bullets: [
@@ -417,6 +541,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/setasnotopleuralesgeneral.png",
+                alt: "Fotografía ampliada con lupa del tórax de una mosca (Rhagadolyra) en vista dorsal, con varias setas resaltadas en azul.",
+              },
               type: "info",
               title: "Setas notopleurales",
               bullets: [
@@ -424,6 +552,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/meroconsetas.jpeg",
+                alt: "Fotografía al microscopio del tórax de una mosca en vista lateral, que muestra el meron con una hilera de setas rígidas.",
+              },
               type: "info",
               title: "Meron con hilera de setas rígidas",
               bullets: [
@@ -431,6 +563,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/merosinsetas.jpeg",
+                alt: "Fotografía al microscopio del tórax de una mosca en vista lateral, que muestra el meron desnudo, sin setas.",
+              },
               type: "info",
               title: "Meron desnudo",
               bullets: [
@@ -438,6 +574,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/sarchophagidaecolor.png",
+                alt: "Fotografía dorsal de una mosca Sarcophagidae con tres bandas negras longitudinales sobre el tórax gris y manchas en el abdomen.",
+              },
               type: "info",
               title: "Coloración: rayas negras sobre gris cenizo",
               bullets: [
@@ -445,6 +585,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Dolichopodidae.jpg",
+                alt: "Fotografía de un Dolichopodidae de color verde metálico brillante, con las alas manchadas, posado sobre una hoja.",
+              },
               type: "info",
               title: "Coloración: tonos metálicos",
               bullets: [
@@ -452,6 +596,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Torax.jpg",
+                alt: "Figura 6: dibujo de las áreas y la quetotaxia del tórax de un díptero en vista lateral (A) y dorsal (B).",
+              },
               type: "match",
               prompt: "Empareja cada segmento torácico con su condición.",
               pairs: [
@@ -473,6 +621,10 @@ const COURSE = {
                 "El mesotórax ocupa casi todo el tórax porque aloja los paquetes musculares que mueven las alas.",
             },
             {
+              image: {
+                src: "./images/Suturavtipulidae.png",
+                alt: "Fotografía del tórax de un Tipulidae en vista dorsal, con la sutura mesonotal en forma de V señalada.",
+              },
               type: "multiple-choice",
               prompt:
                 "Un surco esclerotizado transversal en forma de 'V' en el dorso del tórax es carácter de:",
@@ -482,6 +634,10 @@ const COURSE = {
                 "La sutura en 'V' mesonotal es característica de Tipulidae.",
             },
             {
+              image: {
+                src: "./images/Phoridae.jpg",
+                alt: "Fotografía lateral de un Phoridae de color pardo, con el tórax alto y arqueado y las alas translúcidas.",
+              },
               type: "multiple-choice",
               prompt:
                 "Un tórax dorsal con curvatura pronunciada (noto jorobado) indica:",
@@ -511,6 +667,10 @@ const COURSE = {
                 "El subescutelo convexo es diagnóstico de Tachinidae. En Muscidae, Sarcophagidae y Calliphoridae es plano. Las microquetas subescutelares aparecen en Anthomyiidae y faltan en Muscidae.",
             },
             {
+              image: {
+                src: "./images/setasnotopleuralessarcophagidae.png",
+                alt: "Dibujo del tórax en vista dorsal con las setas notopleurales (S ntpl), acrosticales (S acr) y dorsocentrales (S dc) rotuladas.",
+              },
               type: "multiple-choice",
               prompt:
                 "¿Qué familia tiene cuatro setas notopleurales, con dos grandes alternando con dos pequeñas?",
@@ -525,6 +685,10 @@ const COURSE = {
                 "Cuatro setas notopleurales alternas son diagnósticas de Sarcophagidae. Calliphoridae tiene dos o tres, todas grandes.",
             },
             {
+              image: {
+                src: "./images/merosinsetas.jpeg",
+                alt: "Fotografía al microscopio del tórax de una mosca en vista lateral, que muestra el meron desnudo, sin setas.",
+              },
               type: "multiple-choice",
               prompt: "El meron desnudo, sin cerdas, se presenta en:",
               options: [
@@ -538,6 +702,10 @@ const COURSE = {
                 "Tachinidae, Sarcophagidae y Calliphoridae tienen una hilera de setas rígidas en el meron. Muscidae, Anthomyiidae y Fanniidae lo tienen desnudo.",
             },
             {
+              image: {
+                src: "./images/mero.png",
+                alt: "Fotografía ampliada con lupa de una mosca en vista lateral, con el meron resaltado en azul.",
+              },
               type: "fill-blank",
               prompt:
                 "El esclerito pleural derivado de la coxa posterior, junto a la cavidad coxal metatorácica y al espiráculo, se llama ___.",
@@ -547,6 +715,10 @@ const COURSE = {
                 "El meron (o merocoxa) es el esclerito pleural derivado de la coxa posterior.",
             },
             {
+              image: {
+                src: "./images/suturaydivision.png",
+                alt: "Dibujo del tórax en vista lateral con regiones de la pleura coloreadas (pt, ptb, hypl y cx2) y delimitadas por la sutura.",
+              },
               type: "multiple-choice",
               prompt: "La sutura mesopleural divide la pleura en:",
               options: [
@@ -560,6 +732,10 @@ const COURSE = {
                 "La sutura mesopleural separa el mesoepisterno, que es anterior, del mesoepímero, que es posterior.",
             },
             {
+              image: {
+                src: "./images/sarchophagidaecolor.png",
+                alt: "Fotografía dorsal de una mosca Sarcophagidae con tres bandas negras longitudinales sobre el tórax gris y manchas en el abdomen.",
+              },
               type: "multiple-choice",
               prompt:
                 "Un tórax con rayas negras longitudinales sobre fondo gris cenizo es típico de:",

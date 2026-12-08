@@ -42,12 +42,12 @@ _3 tarjetas de repaso y 5 preguntas._
 |---:|---|---|---|---|---|---|:---:|
 | 1 | Tarjeta | ¿Qué es el orden Diptera? |  |  |  | — |  |
 | 2 | Tarjeta | Mapa taxonómico | `image3.png` | Taxón asociado | Presentación de la clase | — | ✅ |
-| 3 | Tarjeta | Mapa morfológico: seis bloques de caracteres |  |  |  | — |  |
-| 4 | Opción múltiple | ¿Qué sucede con el par de alas posteriores en Diptera? |  |  |  |  |  |
-| 5 | Opción múltiple | Un díptero tiene antenas largas, con más de 6 o 7 segmentos flagelares libres. ¿A qué suborden pertenece? |  |  |  |  |  |
+| 3 | Tarjeta | Mapa morfológico: seis bloques de caracteres | `Anatomia_Diptera_General.png` |  |  | — | ✅ |
+| 4 | Opción múltiple | ¿Qué sucede con el par de alas posteriores en Diptera? | `Halterio.png` |  |  |  | ✅ |
+| 5 | Opción múltiple | Un díptero tiene antenas largas, con más de 6 o 7 segmentos flagelares libres. ¿A qué suborden pertenece? | `Nematocera_antena.png` |  |  |  | ✅ |
 | 6 | Ordenar | Ordena estos grupos del más general (arriba) al más particular (abajo). |  |  |  |  |  |
 | 7 | Emparejar | Empareja cada bloque de caracteres con lo que se observa en él. |  |  |  |  |  |
-| 8 | Opción múltiple | Quieres comprobar si un díptero tiene vena spuria. ¿En qué bloque de caracteres debes mirar? |  |  |  |  |  |
+| 8 | Opción múltiple | Quieres comprobar si un díptero tiene vena spuria. ¿En qué bloque de caracteres debes mirar? | `VenacionEspureaSyrphidae.jpg` |  |  |  | ✅ |
 
 ### Cabeza y órganos de los sentidos
 
@@ -55,21 +55,24 @@ _7 tarjetas de repaso y 9 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Antenas y arista |  |  |  | — |  |
-| 2 | Tarjeta | Ojos holópticos y dicópticos |  |  |  | — |  |
-| 3 | Tarjeta | Ojos reniformes y puente ocular |  |  |  | — |  |
-| 4 | Tarjeta | Vértex hundido |  |  |  | — |  |
-| 5 | Tarjeta | Místico |  |  |  | — |  |
-| 6 | Tarjeta | Fascia prominente |  |  |  | — |  |
-| 7 | Tarjeta | Setas postocelares |  |  |  | — |  |
-| 8 | Opción múltiple | ¿Qué familia se reconoce por un pedicelo globoso que simula un segundo ojo? |  |  |  |  |  |
-| 9 | Opción múltiple | Una antena termina en un estilo rígido multisegmentado o en una espina. ¿Qué familia ejemplifica este tipo (a… |  |  |  |  |  |
-| 10 | Emparejar | Empareja cada familia con el tipo de arista antenal. |  |  |  |  |  |
-| 11 | Emparejar | Empareja cada tipo de ojo con su descripción. |  |  |  |  |  |
-| 12 | Opción múltiple | El vértex presenta una depresión marcada y profunda entre los dos ojos compuestos. ¿Qué familias muestran est… |  |  |  |  |  |
+| 1 | Tarjeta | Antenas y arista | `Antenas.png` |  |  | — | ✅ |
+| 2 | Tarjeta | Ojos holópticos y dicópticos | `Holopticos.jpg` | Ojos holópticos |  | — | ✅ |
+| 2 | Tarjeta | Ojos holópticos y dicópticos | `Dicopticos.jpeg` | Ojos dicópticos |  | — | ✅ |
+| 3 | Tarjeta | Ojos reniformes y puente ocular | `ojosreniformessciaridae.jpeg` |  |  | — | ✅ |
+| 4 | Tarjeta | Vértex hundido | `Vertexhendido.jpg` |  |  | — | ✅ |
+| 5 | Tarjeta | Místico | `Asilidae.jpg` |  |  | — | ✅ |
+| 6 | Tarjeta | Fascia prominente | `Syrphidae.jpg` |  |  | — | ✅ |
+| 7 | Tarjeta | Setas postocelares | `Divergentes.png` | Setas postocelares divergentes |  | — | ✅ |
+| 7 | Tarjeta | Setas postocelares | `Convergentes.jpeg` | Setas postocelares convergentes |  | — | ✅ |
+| 8 | Opción múltiple | ¿Qué familia se reconoce por un pedicelo globoso que simula un segundo ojo? | `Antenas.png` |  |  |  | ✅ |
+| 9 | Opción múltiple | Una antena termina en un estilo rígido multisegmentado o en una espina. ¿Qué familia ejemplifica este tipo (a… | `Antenas.png` |  |  |  | ✅ |
+| 10 | Emparejar | Empareja cada familia con el tipo de arista antenal. | `Antenas.png` |  |  |  | ✅ |
+| 11 | Emparejar | Empareja cada tipo de ojo con su descripción. | `Holopticos.jpg` | Ojos holópticos |  |  | ✅ |
+| 11 | Emparejar | Empareja cada tipo de ojo con su descripción. | `Dicopticos.jpeg` | Ojos dicópticos |  |  | ✅ |
+| 12 | Opción múltiple | El vértex presenta una depresión marcada y profunda entre los dos ojos compuestos. ¿Qué familias muestran est… | `Vertexhendido.jpg` |  |  |  | ✅ |
 | 13 | Emparejar | Empareja cada carácter de la cabeza con la familia o el grupo que lo presenta. |  |  |  |  |  |
 | 14 | Completar | La sutura ptilinal, en forma de herradura, bordea un esclerito semilunar situado sobre la inserción antenal.… |  |  |  |  |  |
-| 15 | Opción múltiple | La sutura ptilinal permanente, que marca la presencia del ptilinum, caracteriza a la sección: |  |  |  |  |  |
+| 15 | Opción múltiple | La sutura ptilinal permanente, que marca la presencia del ptilinum, caracteriza a la sección: | `Suturaptilinal.jpeg` |  |  |  | ✅ |
 | 16 | Emparejar | Empareja cada familia con su tipo de aparato bucal del adulto. |  |  |  |  |  |
 
 ### Tórax y quetotaxia
@@ -78,28 +81,28 @@ _13 tarjetas de repaso y 9 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Segmentos del tórax |  |  |  | — |  |
-| 2 | Tarjeta | Sutura en 'V' mesonotal |  |  |  | — |  |
-| 3 | Tarjeta | Noto jorobado |  |  |  | — |  |
-| 4 | Tarjeta | Subescutelo convexo o embombado |  |  |  | — |  |
-| 5 | Tarjeta | Subescutelo plano o recto |  |  |  | — |  |
-| 6 | Tarjeta | Microquetas subescutelares |  |  |  | — |  |
-| 7 | Tarjeta | Subescutelo sin microquetas |  |  |  | — |  |
-| 8 | Tarjeta | Sutura mesopleural |  |  |  | — |  |
-| 9 | Tarjeta | Setas notopleurales |  |  |  | — |  |
-| 10 | Tarjeta | Meron con hilera de setas rígidas |  |  |  | — |  |
-| 11 | Tarjeta | Meron desnudo |  |  |  | — |  |
-| 12 | Tarjeta | Coloración: rayas negras sobre gris cenizo |  |  |  | — |  |
-| 13 | Tarjeta | Coloración: tonos metálicos |  |  |  | — |  |
-| 14 | Emparejar | Empareja cada segmento torácico con su condición. |  |  |  |  |  |
-| 15 | Opción múltiple | Un surco esclerotizado transversal en forma de 'V' en el dorso del tórax es carácter de: |  |  |  |  |  |
-| 16 | Opción múltiple | Un tórax dorsal con curvatura pronunciada (noto jorobado) indica: |  |  |  |  |  |
+| 1 | Tarjeta | Segmentos del tórax | `Torax.jpg` |  |  | — | ✅ |
+| 2 | Tarjeta | Sutura en 'V' mesonotal | `Suturavtipulidae.png` |  |  | — | ✅ |
+| 3 | Tarjeta | Noto jorobado | `Phoridae.jpg` |  |  | — | ✅ |
+| 4 | Tarjeta | Subescutelo convexo o embombado | `subescuteloconvexo.jpg` |  |  | — | ✅ |
+| 5 | Tarjeta | Subescutelo plano o recto | `subescuteloplano.jpg` |  |  | — | ✅ |
+| 6 | Tarjeta | Microquetas subescutelares | `microquetassubescutelaresanthomyiidae.jpg` |  |  | — | ✅ |
+| 7 | Tarjeta | Subescutelo sin microquetas | `sinmicroquetassubescutelaresmuscidae.jpg` |  |  | — | ✅ |
+| 8 | Tarjeta | Sutura mesopleural | `Suturamesopleural.png` |  |  | — | ✅ |
+| 9 | Tarjeta | Setas notopleurales | `setasnotopleuralesgeneral.png` |  |  | — | ✅ |
+| 10 | Tarjeta | Meron con hilera de setas rígidas | `meroconsetas.jpeg` |  |  | — | ✅ |
+| 11 | Tarjeta | Meron desnudo | `merosinsetas.jpeg` |  |  | — | ✅ |
+| 12 | Tarjeta | Coloración: rayas negras sobre gris cenizo | `sarchophagidaecolor.png` |  |  | — | ✅ |
+| 13 | Tarjeta | Coloración: tonos metálicos | `Dolichopodidae.jpg` |  |  | — | ✅ |
+| 14 | Emparejar | Empareja cada segmento torácico con su condición. | `Torax.jpg` |  |  |  | ✅ |
+| 15 | Opción múltiple | Un surco esclerotizado transversal en forma de 'V' en el dorso del tórax es carácter de: | `Suturavtipulidae.png` |  |  |  | ✅ |
+| 16 | Opción múltiple | Un tórax dorsal con curvatura pronunciada (noto jorobado) indica: | `Phoridae.jpg` |  |  |  | ✅ |
 | 17 | Emparejar | Empareja cada familia con su carácter del subescutelo. |  |  |  |  |  |
-| 18 | Opción múltiple | ¿Qué familia tiene cuatro setas notopleurales, con dos grandes alternando con dos pequeñas? |  |  |  |  |  |
-| 19 | Opción múltiple | El meron desnudo, sin cerdas, se presenta en: |  |  |  |  |  |
-| 20 | Completar | El esclerito pleural derivado de la coxa posterior, junto a la cavidad coxal metatorácica y al espiráculo, se… |  |  |  |  |  |
-| 21 | Opción múltiple | La sutura mesopleural divide la pleura en: |  |  |  |  |  |
-| 22 | Opción múltiple | Un tórax con rayas negras longitudinales sobre fondo gris cenizo es típico de: |  |  |  |  |  |
+| 18 | Opción múltiple | ¿Qué familia tiene cuatro setas notopleurales, con dos grandes alternando con dos pequeñas? | `setasnotopleuralessarcophagidae.png` |  |  |  | ✅ |
+| 19 | Opción múltiple | El meron desnudo, sin cerdas, se presenta en: | `merosinsetas.jpeg` |  |  |  | ✅ |
+| 20 | Completar | El esclerito pleural derivado de la coxa posterior, junto a la cavidad coxal metatorácica y al espiráculo, se… | `mero.png` |  |  |  | ✅ |
+| 21 | Opción múltiple | La sutura mesopleural divide la pleura en: | `suturaydivision.png` |  |  |  | ✅ |
+| 22 | Opción múltiple | Un tórax con rayas negras longitudinales sobre fondo gris cenizo es típico de: | `sarchophagidaecolor.png` |  |  |  | ✅ |
 
 ### Alas y órganos de vuelo
 
