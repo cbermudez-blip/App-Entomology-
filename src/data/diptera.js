@@ -354,22 +354,87 @@ const COURSE = {
           exercises: [
             {
               type: "info",
-              title: "Segmentos, noto y subescutelo",
+              title: "Segmentos del tórax",
               bullets: [
                 "Protórax vestigial (anillo delgado con el primer par de patas), mesotórax hipertrofiado (músculos del vuelo) y metatórax reducido (soporta halterios y patas).",
-                "Sutura en 'V' mesonotal: Tipulidae. Noto jorobado o arqueado: Phoridae.",
-                "Subescutelo convexo o embombado: Tachinidae. Plano o recto: Muscidae, Sarcophagidae, Calliphoridae.",
-                "Microquetas subescutelares en el borde ventral: Anthomyiidae. Sin ellas: Muscidae.",
               ],
             },
             {
               type: "info",
-              title: "Pleura, notopleura y meron",
+              title: "Sutura en 'V' mesonotal y noto jorobado",
+              bullets: [
+                "Sutura en 'V' mesonotal: surco esclerotizado transversal en forma de 'V' en el dorso del tórax. Es característica de Tipulidae.",
+                "Noto jorobado o arqueado: curvatura pronunciada del dorso del tórax. Es característico de Phoridae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Subescutelo convexo o embombado",
+              bullets: [
+                "Subescutelo convexo o embombado: se ve como un cojín saliente bajo el escutelo, en vista posterior. Es característico de Tachinidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Subescutelo plano o recto",
+              bullets: [
+                "Subescutelo plano o recto: no está desarrollado ni sobresale. Se ve en Muscidae, Sarcophagidae y Calliphoridae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Microquetas subescutelares",
+              bullets: [
+                "Microquetas subescutelares en el borde ventral: el borde ventral inferior del subescutelo tiene pequeñas setas erectas. Es carácter de Anthomyiidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Subescutelo sin microquetas",
+              bullets: [
+                "Subescutelo sin microquetas: el borde ventral del subescutelo carece de microquetas. Es carácter de Muscidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Sutura mesopleural",
               bullets: [
                 "La sutura mesopleural divide la pleura en mesoepisterno (anterior) y mesoepímero (posterior).",
-                "Cuatro setas notopleurales (dos grandes alternando con dos pequeñas): Sarcophagidae. Dos o tres setas notopleurales, todas grandes: Calliphoridae.",
-                "Meron con hilera de setas rígidas: Tachinidae, Sarcophagidae y Calliphoridae. Meron desnudo: Muscidae, Anthomyiidae y Fanniidae.",
-                "Coloración: rayas negras sobre fondo gris cenizo (Sarcophagidae); tonos metálicos azul o verde (Calliphoridae, Dolichopodidae).",
+              ],
+            },
+            {
+              type: "info",
+              title: "Setas notopleurales",
+              bullets: [
+                "Setas notopleurales: Sarcophagidae tiene cuatro (dos grandes alternando con dos pequeñas); Calliphoridae tiene dos o tres, todas grandes.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Meron con hilera de setas rígidas",
+              bullets: [
+                "Meron con hilera de setas rígidas: se presenta en Tachinidae, Sarcophagidae y Calliphoridae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Meron desnudo",
+              bullets: [
+                "Meron desnudo, sin cerdas: se presenta en Muscidae, Anthomyiidae y Fanniidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Coloración: rayas negras sobre gris cenizo",
+              bullets: [
+                "Coloración del tórax: rayas o bandas longitudinales negras sobre fondo gris cenizo. Es característica de Sarcophagidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Coloración: tonos metálicos",
+              bullets: [
+                "Coloración del tórax: tonos metálicos azul o verde brillante. Se ven en Calliphoridae y Dolichopodidae.",
               ],
             },
             {
