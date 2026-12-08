@@ -51,21 +51,24 @@ _3 tarjetas de repaso y 5 preguntas._
 
 ### Cabeza y órganos de los sentidos
 
-_2 tarjetas de repaso y 9 preguntas._
+_5 tarjetas de repaso y 9 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
 | 1 | Tarjeta | Antenas y arista |  |  |  | — |  |
-| 2 | Tarjeta | Ojos, vértex y quetotaxia |  |  |  | — |  |
-| 3 | Opción múltiple | ¿Qué familia se reconoce por un pedicelo globoso que simula un segundo ojo? |  |  |  |  |  |
-| 4 | Opción múltiple | Una antena termina en un estilo rígido multisegmentado o en una espina. ¿Qué familia ejemplifica este tipo (a… |  |  |  |  |  |
-| 5 | Emparejar | Empareja cada familia con el tipo de arista antenal. |  |  |  |  |  |
-| 6 | Emparejar | Empareja cada tipo de ojo con su descripción. |  |  |  |  |  |
-| 7 | Opción múltiple | El vértex presenta una depresión marcada y profunda entre los dos ojos compuestos. ¿Qué familias muestran est… |  |  |  |  |  |
-| 8 | Emparejar | Empareja cada carácter de la cabeza con la familia o el grupo que lo presenta. |  |  |  |  |  |
-| 9 | Completar | La sutura ptilinal, en forma de herradura, bordea un esclerito semilunar situado sobre la inserción antenal.… |  |  |  |  |  |
-| 10 | Opción múltiple | La sutura ptilinal permanente, que marca la presencia del ptilinum, caracteriza a la sección: |  |  |  |  |  |
-| 11 | Emparejar | Empareja cada familia con su tipo de aparato bucal del adulto. |  |  |  |  |  |
+| 2 | Tarjeta | Ojos holópticos y dicópticos |  |  |  | — |  |
+| 3 | Tarjeta | Ojos reniformes y puente ocular |  |  |  | — |  |
+| 4 | Tarjeta | Vértex hundido, místico y fascia prominente |  |  |  | — |  |
+| 5 | Tarjeta | Setas postocelares |  |  |  | — |  |
+| 6 | Opción múltiple | ¿Qué familia se reconoce por un pedicelo globoso que simula un segundo ojo? |  |  |  |  |  |
+| 7 | Opción múltiple | Una antena termina en un estilo rígido multisegmentado o en una espina. ¿Qué familia ejemplifica este tipo (a… |  |  |  |  |  |
+| 8 | Emparejar | Empareja cada familia con el tipo de arista antenal. |  |  |  |  |  |
+| 9 | Emparejar | Empareja cada tipo de ojo con su descripción. |  |  |  |  |  |
+| 10 | Opción múltiple | El vértex presenta una depresión marcada y profunda entre los dos ojos compuestos. ¿Qué familias muestran est… |  |  |  |  |  |
+| 11 | Emparejar | Empareja cada carácter de la cabeza con la familia o el grupo que lo presenta. |  |  |  |  |  |
+| 12 | Completar | La sutura ptilinal, en forma de herradura, bordea un esclerito semilunar situado sobre la inserción antenal.… |  |  |  |  |  |
+| 13 | Opción múltiple | La sutura ptilinal permanente, que marca la presencia del ptilinum, caracteriza a la sección: |  |  |  |  |  |
+| 14 | Emparejar | Empareja cada familia con su tipo de aparato bucal del adulto. |  |  |  |  |  |
 
 ### Tórax y quetotaxia
 

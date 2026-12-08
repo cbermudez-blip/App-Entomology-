@@ -175,11 +175,29 @@ const COURSE = {
             },
             {
               type: "info",
-              title: "Ojos, vértex y quetotaxia",
+              title: "Ojos holópticos y dicópticos",
               bullets: [
                 "Ojos holópticos: se tocan en la línea media (machos de Tabanidae y Bibionidae). Dicópticos: separados por una franja frontal (hembras de Tabanidae).",
+              ],
+            },
+            {
+              type: "info",
+              title: "Ojos reniformes y puente ocular",
+              bullets: [
                 "Ojos reniformes con puente ocular (eye bridge) sobre las antenas: Sciaridae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Vértex hundido, místico y fascia prominente",
+              bullets: [
                 "Vértex hundido: Asilidae y Dolichopodidae. Místico ('barba'): Asilidae. Fascia prominente: Syrphidae.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Setas postocelares",
+              bullets: [
                 "Setas postocelares divergentes: Agromyzidae. Convergentes: Drosophilidae.",
               ],
             },
