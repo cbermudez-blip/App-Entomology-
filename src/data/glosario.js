@@ -555,13 +555,6 @@
       ["celda discal"],
       ["celda discal"],
     ],
-    [
-      "Fenestras alares",
-      C.ALA,
-      "Zonas hialinas transparentes en el disco del ala. Son características de Stratiomyidae.",
-      ["fenestras"],
-      ["fenestra"],
-    ],
 
     // ----------------------------------------------------------------- PATAS
     [
@@ -620,6 +613,13 @@
     ],
 
     // --------------------------------------------------------------- ABDOMEN
+    [
+      "Fenestras abdominales",
+      C.ABD,
+      "Zonas transparentes en el abdomen. Son características de Stratiomyidae.",
+      ["fenestras"],
+      ["fenestra"],
+    ],
     [
       "Oviscapto",
       C.ABD,
@@ -1241,7 +1241,7 @@
     [
       "Stratiomyidae",
       C.FAM,
-      "Familia de Brachycera basal con antenas estiladas, celda discal poligonal redondeada y fenestras transparentes. Sus larvas son saprófagas y procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
+      "Familia de Brachycera basal con antenas estiladas, celda discal poligonal redondeada y fenestras abdominales transparentes. Sus larvas son saprófagas y procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
       ["mosca soldado"],
     ],
     [

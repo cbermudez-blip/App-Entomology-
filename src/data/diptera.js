@@ -1192,7 +1192,7 @@ const COURSE = {
                 "Vena Sc acodada en ángulo recto (90°) hacia la costa: Tephritidae.",
                 "Vena spuria: pliegue longitudinal que cruza la vena r-m sin llegar al margen. Diagnóstico absoluto de Syrphidae.",
                 "Nódulo o engrosamiento en la confluencia de la vena r-m: Dolichopodidae.",
-                "Celda discal poligonal y fenestras alares: Stratiomyidae.",
+                "Celda discal poligonal, redondeada y con muchos ángulos: Stratiomyidae.",
               ],
             },
             {
@@ -1253,7 +1253,8 @@ const COURSE = {
                 },
                 {
                   left: "Stratiomyidae",
-                  right: "Celda discal poligonal y fenestras alares",
+                  right:
+                    "Celda discal poligonal, redondeada y con muchos ángulos",
                 },
               ],
               explanation:
@@ -1411,6 +1412,7 @@ const COURSE = {
                 "Par de setas laterales en el primer segmento abdominal (urómero I): Lonchaeidae.",
                 "Abdomen densamente cubierto de macroquetas espiniformes: Tachinidae.",
                 "Terguitos terminales amarillos o anaranjados: Sarcophagidae. Tonos metálicos verdes o bronceados: Dolichopodidae y Calliphoridae.",
+                "Fenestras abdominales (zonas transparentes del abdomen): Stratiomyidae.",
               ],
             },
             {
@@ -1908,7 +1910,7 @@ const COURSE = {
               type: "info",
               title: "Subgrupo A: caracteres especiales",
               bullets: [
-                "Stratiomyidae: antenas estiladas; ala con una celda discal poligonal redondeada, con muchos ángulos, en el centro del ala; fenestras transparentes. Larvas saprófagas que procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
+                "Stratiomyidae: antenas estiladas; ala con una celda discal poligonal redondeada, con muchos ángulos, en el centro del ala; fenestras abdominales transparentes. Larvas saprófagas que procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
                 "Tabanidae: aparato bucal cortador-lameador exclusivo (mandíbulas y maxilas laminares cortan la piel y el labio lame la sangre); alas infuscadas, con patrones y manchas oscuras; calípteros opacos desarrollados. Hembras con ojos dicópticos (separados por la frente) y machos con ojos holópticos (contiguos). Hematófagas de ganado y de humanos.",
                 "Syrphidae: mimetismo batesiano estrecho con abejas y avispas (coloración amarilla, naranja, negra o metalizada y vuelo suspendido); cara o fascia prolongada hacia adelante; la vena spuria, que cruza la transversal r-m sin alcanzar el margen, es el diagnóstico infalsificable. Adultos polinizadores y larvas depredadoras de áfidos.",
               ],
