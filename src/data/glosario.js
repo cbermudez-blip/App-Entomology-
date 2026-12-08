@@ -129,7 +129,7 @@
     [
       "Tabanidae",
       C.FAM,
-      "Tábanos (Orthorrhapha). Machos holópticos y hembras dicópticas, calípteros desarrollados y alas a menudo enfuscadas. Las hembras tienen aparato bucal cortador-lameador y el empodio es pulviliforme.",
+      "Tábanos (Orthorrhapha). Machos holópticos y hembras dicópticas, calípteros desarrollados y alas a menudo infuscadas. Las hembras tienen aparato bucal cortador-lameador y el empodio es pulviliforme.",
       ["tábanos", "moscas del caballo"],
     ],
     [
@@ -146,7 +146,7 @@
     [
       "Tephritidae",
       C.FAM,
-      "Verdaderas moscas de la fruta (Tephritoidea). Tienen la vena Sc acodada en ángulo recto, alas enfuscadas y oviscapto telescópico. Sus larvas son carpófagas: hacen galerías dentro del fruto.",
+      "Verdaderas moscas de la fruta (Tephritoidea). Tienen la vena Sc acodada en ángulo recto, alas infuscadas y oviscapto telescópico. Sus larvas son carpófagas: hacen galerías dentro del fruto.",
       ["moscas de la fruta", "verdaderas moscas de la fruta"],
     ],
     [
@@ -500,11 +500,11 @@
       ["hialin"],
     ],
     [
-      "Alas enfuscadas",
+      "Alas infuscadas",
       C.ALA,
       "Alas con membrana pigmentada, con patrones de bandas, motas y manchas. Ejemplos: Tephritidae y Tabanidae.",
-      ["enfuscadas", "enfuscada"],
-      ["enfuscad"],
+      ["infuscadas", "infuscada"],
+      ["infuscad"],
     ],
     [
       "Élitros, tégminas y hemélitros",

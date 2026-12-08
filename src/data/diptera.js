@@ -1182,7 +1182,7 @@ const COURSE = {
               bullets: [
                 "Solo hay un par de alas membranosas funcionales, las anteriores; las alas posteriores son halterios.",
                 "Calípteros desarrollados y opacos, que ocultan los halterios: Calyptratae y Tabanidae. Calípteros reducidos, con halterios a la vista: Acalyptratae y Nematocera.",
-                "Alas hialinas (transparentes): Lonchaeidae. Alas enfuscadas, con bandas, motas o manchas: Tephritidae y Tabanidae.",
+                "Alas hialinas (transparentes): Lonchaeidae. Alas infuscadas, con bandas, motas o manchas: Tephritidae y Tabanidae.",
               ],
             },
             {
@@ -1289,7 +1289,7 @@ const COURSE = {
               options: ["Lonchaeidae", "Tephritidae", "Tabanidae", "Syrphidae"],
               answer: 0,
               explanation:
-                "Lonchaeidae tiene alas hialinas. Tephritidae y Tabanidae tienen alas enfuscadas, con bandas o manchas.",
+                "Lonchaeidae tiene alas hialinas. Tephritidae y Tabanidae tienen alas infuscadas, con bandas o manchas.",
             },
             {
               type: "multiple-choice",
@@ -1909,7 +1909,7 @@ const COURSE = {
               title: "Subgrupo A: caracteres especiales",
               bullets: [
                 "Stratiomyidae: antenas estiladas; ala con una celda discal poligonal redondeada, con muchos ángulos, en el centro del ala; fenestras transparentes. Larvas saprófagas que procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
-                "Tabanidae: aparato bucal cortador-lameador exclusivo (mandíbulas y maxilas laminares cortan la piel y el labio lame la sangre); alas enfuscadas, con patrones y manchas oscuras; calípteros opacos desarrollados. Hembras con ojos dicópticos (separados por la frente) y machos con ojos holópticos (contiguos). Hematófagas de ganado y de humanos.",
+                "Tabanidae: aparato bucal cortador-lameador exclusivo (mandíbulas y maxilas laminares cortan la piel y el labio lame la sangre); alas infuscadas, con patrones y manchas oscuras; calípteros opacos desarrollados. Hembras con ojos dicópticos (separados por la frente) y machos con ojos holópticos (contiguos). Hematófagas de ganado y de humanos.",
                 "Syrphidae: mimetismo batesiano estrecho con abejas y avispas (coloración amarilla, naranja, negra o metalizada y vuelo suspendido); cara o fascia prolongada hacia adelante; la vena spuria, que cruza la transversal r-m sin alcanzar el margen, es el diagnóstico infalsificable. Adultos polinizadores y larvas depredadoras de áfidos.",
               ],
             },
@@ -2068,7 +2068,7 @@ const COURSE = {
               title:
                 "Subgrupo A: Tephritoidea, moscas carpófagas de oviscapto alargado",
               bullets: [
-                "Tephritidae (las verdaderas moscas de la fruta): hembras con oviscapto abdominal tubular y alargado, adaptado para perforar frutos; alas fuertemente enfuscadas, con bandas oscuras; vena Sc doblada bruscamente en ángulo recto de 90° hacia la costa, donde se desvanece en una hendidura o ruptura costal. Plagas primarias carpófagas de frutos verdes (Anastrepha spp., como A. curvicauda en papaya y plagas de mango, y Ceratitis spp.).",
+                "Tephritidae (las verdaderas moscas de la fruta): hembras con oviscapto abdominal tubular y alargado, adaptado para perforar frutos; alas fuertemente infuscadas, con bandas oscuras; vena Sc doblada bruscamente en ángulo recto de 90° hacia la costa, donde se desvanece en una hendidura o ruptura costal. Plagas primarias carpófagas de frutos verdes (Anastrepha spp., como A. curvicauda en papaya y plagas de mango, y Ceratitis spp.).",
                 "Lonchaeidae: a diferencia de Tephritidae, tienen alas completamente hialinas y transparentes, y el cuerpo oscuro metalizado; un par de setas laterales en el primer urómero abdominal. Carpófagas en botones florales y frutos de pasifloras, en flores y en piña.",
                 "Richardiidae: moscas carpófagas asociadas a flores y frutos de piña.",
               ],
