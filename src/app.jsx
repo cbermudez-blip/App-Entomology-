@@ -355,11 +355,16 @@
         <div className="exercise-kind">{window.KIND_LABEL[exercise.type]}</div>
         <div className="question">{exercise.prompt || exercise.title}</div>
 
-        <LessonImage
-          key={lesson.id + "-img-" + step}
-          image={exercise.image}
-          revealed={answered}
-        />
+        {/* Un paso puede llevar una imagen (`image`) o varias (`images`). */}
+        {(exercise.images || (exercise.image ? [exercise.image] : [])).map(
+          (img, k) => (
+            <LessonImage
+              key={lesson.id + "-img-" + step + "-" + k}
+              image={img}
+              revealed={answered}
+            />
+          ),
+        )}
 
         {React.createElement(window.ExerciseRenderer, {
           key: lesson.id + "-" + step,

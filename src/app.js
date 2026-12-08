@@ -257,11 +257,11 @@
       className: "exercise-kind"
     }, window.KIND_LABEL[exercise.type]), /* @__PURE__ */ React.createElement("div", {
       className: "question"
-    }, exercise.prompt || exercise.title), /* @__PURE__ */ React.createElement(LessonImage, {
-      key: lesson.id + "-img-" + step,
-      image: exercise.image,
+    }, exercise.prompt || exercise.title), (exercise.images || (exercise.image ? [exercise.image] : [])).map((img, k) => /* @__PURE__ */ React.createElement(LessonImage, {
+      key: lesson.id + "-img-" + step + "-" + k,
+      image: img,
       revealed: answered
-    }), React.createElement(window.ExerciseRenderer, {
+    })), React.createElement(window.ExerciseRenderer, {
       key: lesson.id + "-" + step,
       exercise,
       locked: locked || !atFrontier,

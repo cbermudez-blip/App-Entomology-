@@ -24,7 +24,7 @@ Para editar esta tabla en GitHub: abre `IMAGENES.md` y pulsa el lápiz (*Edit th
 
 - **Nombres de archivo:** sin espacios ni tildes y que indiquen el contenido. Ejemplo: `ojos-tabano-macho.jpg`.
 - **Tamaño:** unos 1000 px de ancho y menos de 300 KB, para que carguen rápido en el celular.
-- **Una imagen por fila.** Si quieres dos imágenes en un mismo paso, avísame.
+- **Una imagen por fila.** Si quieres dos o más imágenes en el mismo paso, duplica la fila con el mismo número de paso y escribe una imagen en cada una. Se muestran en ese orden, una debajo de la otra, cada una con su pie de foto y su crédito.
 - **En las preguntas, la imagen se ve antes de responder.** Si la imagen delata la respuesta, es mejor ponerla en la tarjeta de repaso anterior, o usar solo el *texto tras responder*.
 - **Derechos:** si la imagen viene de una presentación, de un libro o de un artículo, conviene citar la fuente y, de ser posible, tener la autorización. El repositorio es público.
 
