@@ -189,10 +189,18 @@ const COURSE = {
             },
             {
               type: "info",
-              title: "Vértex hundido, místico y fascia prominente",
-              bullets: [
-                "Vértex hundido: Asilidae y Dolichopodidae. Místico ('barba'): Asilidae. Fascia prominente: Syrphidae.",
-              ],
+              title: "Vértex hundido",
+              bullets: ["Vértex hundido: Asilidae y Dolichopodidae."],
+            },
+            {
+              type: "info",
+              title: "Místico",
+              bullets: ["Místico ('barba'): Asilidae."],
+            },
+            {
+              type: "info",
+              title: "Fascia prominente",
+              bullets: ["Fascia prominente: Syrphidae."],
             },
             {
               type: "info",
