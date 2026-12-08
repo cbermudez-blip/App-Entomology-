@@ -2,7 +2,7 @@
 
 Prototipo web (Fase 1) de una app de aprendizaje de entomología con mecánica
 tipo Duolingo. La primera unidad cubre el **Orden Diptera**, con contenido real
-derivado de la presentación `12Diptera.pptx` (Profs. Javier Martínez y Francisco
+derivado de la presentación `Diptera.pptx` (Profs. Javier Martínez y Francisco
 Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
 
 ## ✨ Qué incluye
@@ -15,12 +15,12 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   - Ordenar la clasificación taxonómica
 - **Gamificación:** XP, racha diaria (🔥), corazones/vidas (❤️), barra de progreso.
 - **Progreso persistente** en `localStorage` (XP, racha y lecciones completadas).
-- **Contenido real de Diptera**, en la sección _Orden Diptera_: un
-  módulo de contexto general (taxonomía y mapa morfológico) y un módulo por bloque
-  de caracteres (cabeza, tórax, alas, patas, abdomen, estados inmaduros y daño).
-  Una segunda sección, _General_, tiene una lección sobre hábitos alimentarios
-  (fitofagia, zoofagia, saprofagia, micetofagia y ambiente), fenotipo extendido y
-  tipos de daño mecánico en plantas.
+- **Contenido real de Diptera**. La primera sección, _General_, tiene una lección
+  sobre hábitos alimentarios (fitofagia, zoofagia, saprofagia, micetofagia y
+  ambiente), fenotipo extendido y tipos de daño mecánico en plantas.
+  La segunda sección, _Orden Diptera_, tiene un módulo de contexto general
+  (taxonomía y mapa morfológico) y un módulo por bloque de caracteres (cabeza,
+  tórax, alas, patas, abdomen, estados inmaduros y daño).
   Una tercera sección, _Familias - Diptera_, responde a la pregunta de cómo agrupar
   las familias con caracteres diagnósticos: una lección con los cuatro bloques
   (Nematocera, Brachycera basal, Acalyptratae y Calyptratae), una lección por bloque

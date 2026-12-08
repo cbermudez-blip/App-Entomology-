@@ -28,7 +28,7 @@ respuesta recibe una explicación, de modo que el error se convierte en
 aprendizaje.
 
 El contenido no es genérico. Se construyó a partir del material real del curso,
-respetando la estructura temática de la presentación **12Diptera.pptx** (de los
+respetando la estructura temática de la presentación **Diptera.pptx** (de los
 profesores Javier Martínez y Francisco Serna) y complementándola con los
 caracteres diagnósticos del libro de referencia (Borror, capítulo _Order
 Diptera — Flies_).
@@ -46,9 +46,9 @@ avanzar con seguridad y validar la idea sin complicaciones innecesarias.
 ### 2.1. Definición del contenido (la base conceptual)
 
 Antes de programar nada, lo primero fue decidir **qué se iba a enseñar**. Se tomó
-como columna vertebral la presentación `12Diptera.pptx`, porque es la que define
+como columna vertebral la presentación `Diptera.pptx`, porque es la que define
 qué temas entran en el curso y en qué orden. A partir de ahí, el contenido se
-organizó en una sección, **Orden Diptera**, que abre con un módulo
+organizó en tres secciones. La sección **Orden Diptera** abre con un módulo
 de contexto general y continúa con un módulo por cada bloque de caracteres:
 
 1. **Contexto general del orden** — qué es Diptera, un mapa de su clasificación
@@ -67,7 +67,7 @@ de contexto general y continúa con un módulo por cada bloque de caracteres:
 Cada módulo empieza con tarjetas de repaso que resumen los caracteres, y después
 propone ejercicios para practicarlos.
 
-Una segunda sección, **General**, reúne una lección con conocimientos que valen para
+En el mapa de la app, la sección **General** va primero. Reúne una lección con conocimientos que valen para
 los insectos en general: los **hábitos alimentarios** (fitofagia, zoofagia,
 saprofagia, micetofagia y su ubicación en el ambiente), el **fenotipo extendido**
 (la huella que el insecto deja en el cultivo) y los **doce tipos de daño mecánico**
@@ -77,7 +77,7 @@ Una tercera sección, **Familias - Diptera**, parte de una pregunta: _¿cómo se
 agrupar las familias de Diptera vistas en el curso usando caracteres diagnósticos?_
 La respuesta, tomada de la grabación de la clase, son **cuatro bloques**:
 Nematocera (antenas largas), Brachycera basal (antenas cortas, con caracteres
-especiales o vértex hundido), Acalyptratae (halterios libres) y Calyptratae
+especiales o vértex hendido), Acalyptratae (halterios libres) y Calyptratae
 (calípteros opacos, que se separan por el meron y el subescutelo). Una lección
 presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
 lección con las familias, sus caracteres diagnósticos y sus hábitos. Tres módulos finales
@@ -193,7 +193,7 @@ insectos es cuestión de seguir el mismo patrón.
 - Se logró construir, en una primera fase, un **prototipo funcional y real** de
   una herramienta de estudio del Orden Diptera, con la lógica de aprendizaje
   interactivo inspirada en Duolingo.
-- El contenido está **anclado al material del curso** (presentación 12Diptera +
+- El contenido está **anclado al material del curso** (presentación Diptera +
   Borror), lo que hace que la herramienta sea pertinente y no un simple ejercicio
   genérico.
 - Se **cumplió el objetivo específico** de la fase: la aplicación está subida a

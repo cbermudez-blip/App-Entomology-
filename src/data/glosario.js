@@ -1,7 +1,7 @@
 // =============================================================================
 // GLOSARIO — Orden Diptera
 // Definiciones basadas en el mismo material del curso que las lecciones
-// (12Diptera.pptx + Borror, cap. 34). Cada entrada:
+// (Diptera.pptx + Borror, cap. 34). Cada entrada:
 //   [término, categoría, definición, alias (opcional), textos a buscar en las lecciones (opcional)]
 // - alias: otras formas de nombrar el concepto (también se buscan).
 // - textos a buscar: palabras que indican en qué lecciones aparece el concepto.
@@ -41,7 +41,7 @@
     [
       "Brachycera",
       C.TAX,
-      "Suborden de dípteros de antenas cortas (3 segmentos o menos, hasta 3 a 5 según el grupo). Según el material del curso, sus larvas son acéfalas, con ganchos bucales, y su pupa es un pupario. Incluye los Orthorrhapha basales y los Muscomorpha (Cyclorrhapha).",
+      "Suborden de dípteros de antenas cortas (3 segmentos o menos, hasta 3 a 5 según el grupo). Según el material del curso, sus larvas son acéfalas, con ganchos bucales, y su pupa es coarctata. Incluye los Orthorrhapha basales y los Muscomorpha (Cyclorrhapha).",
       [],
     ],
     [
@@ -53,7 +53,7 @@
     [
       "Cyclorrhapha (Muscomorpha)",
       C.TAX,
-      "Grupo de Brachycera cuya pupa se forma dentro de un pupario y cuyo adulto emerge rompiéndolo con el ptilinum. Se divide en Aschiza (sin sutura ptilinal) y Schizophora (con sutura ptilinal).",
+      "Grupo de Brachycera cuya pupa es coarctata y cuyo adulto emerge rompiéndola con el ptilinum. Se divide en Aschiza (sin sutura ptilinal) y Schizophora (con sutura ptilinal).",
       ["Cyclorrhapha", "Muscomorpha"],
     ],
     [
@@ -135,13 +135,13 @@
     [
       "Asilidae",
       C.FAM,
-      "Moscas ladronas, depredadoras que cazan al vuelo. Tienen el vértex hundido, un místico ('barba') sobre la cara y empodio setiforme.",
+      "Moscas ladronas, depredadoras que cazan al vuelo. Tienen el vértex hendido, un místico ('barba') sobre la cara y empodio setiforme.",
       ["moscas ladronas"],
     ],
     [
       "Dolichopodidae",
       C.FAM,
-      "Moscas de patas largas, con fémures y tibias espinosos, vértex hundido, un nódulo en la vena r-m y color metálico verde o bronceado. Larvas y adultos son depredadores.",
+      "Moscas de patas largas, con fémures y tibias espinosos, vértex hendido, un nódulo en la vena r-m y color metálico verde o bronceado. Larvas y adultos son depredadores.",
     ],
     [
       "Tephritidae",
@@ -267,8 +267,8 @@
     [
       "Vértex",
       C.CAB,
-      "Parte superior de la cabeza, entre los ojos compuestos. Puede presentar una depresión marcada y profunda (vértex hundido), carácter de Asilidae y Dolichopodidae.",
-      ["vértex hundido"],
+      "Parte superior de la cabeza, entre los ojos compuestos. Puede presentar una depresión marcada y profunda (vértex hendido), carácter de Asilidae y Dolichopodidae.",
+      ["vértex hendido"],
     ],
     [
       "Ocelos y triángulo ocelar",
@@ -304,7 +304,7 @@
     [
       "Ptilinum",
       C.CAB,
-      "Saco o vesícula frontal que el adulto de Cyclorrhapha evagina para romper el pupario al emerger. Deja como cicatriz la sutura ptilinal.",
+      "Saco o vesícula frontal que el adulto de Cyclorrhapha evagina para romper la pupa coarctata al emerger. Deja como cicatriz la sutura ptilinal.",
       ["ptilino"],
       ["ptilinum", "ptilino"],
     ],
@@ -656,11 +656,11 @@
       ["obtecta"],
     ],
     [
-      "Pupario (pupa coartada)",
+      "Pupa coarctata",
       C.INM,
       "Cápsula cilíndrica endurecida, formada por la cutícula del último estadio larval, con una apertura circular anterior. Según el material del curso, es propia de Brachycera.",
-      ["pupario", "coartada", "coarctada", "pupa coartada"],
-      ["pupario", "coartada", "coarctada"],
+      ["pupa coarctata", "coarctata"],
+      ["coarctata"],
     ],
     [
       "Larva eucéfala",
@@ -686,7 +686,7 @@
     [
       "Estadio larval",
       C.INM,
-      "Etapa del crecimiento de la larva entre dos mudas. El pupario se forma con la cutícula del último estadio.",
+      "Etapa del crecimiento de la larva entre dos mudas. La pupa coarctata se forma con la cutícula del último estadio.",
       ["estadio"],
       ["estadio"],
     ],
@@ -1294,7 +1294,7 @@
     [
       "Brachycera basal",
       C.TAX,
-      "Grupo de Brachycera (Orthorrhapha) con antenas de 3 segmentos o menos, terminadas en espina o estilo, larvas acéfalas o de cabeza reducida con ganchos bucales verticales, y emergencia por pupario. Se divide en el subgrupo con caracteres especiales (Stratiomyidae, Tabanidae, Syrphidae) y el de vértex hundido (Asilidae, Dolichopodidae).",
+      "Grupo de Brachycera (Orthorrhapha) con antenas de 3 segmentos o menos, terminadas en espina o estilo, larvas acéfalas o de cabeza reducida con ganchos bucales verticales, y adulto que emerge de una pupa coarctata. Se divide en el subgrupo con caracteres especiales (Stratiomyidae, Tabanidae, Syrphidae) y el de vértex hendido (Asilidae, Dolichopodidae).",
       ["brachycera basales"],
       ["brachycera basal"],
     ],

@@ -32,6 +32,41 @@ Este archivo se genera a partir del contenido de la app. Si se agregan o cambian
 
 ---
 
+## General
+
+### Hábitos alimentarios y fenotipo extendido
+
+_7 tarjetas de repaso y 19 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Fitofagia: consumo de tejidos vegetales (1 de 2) |  |  |  | — |  |
+| 2 | Opción múltiple | ¿Qué significa fitofagia? |  |  |  |  |  |
+| 3 | Opción múltiple | Las larvas de los mesofilófagos se alimentan exclusivamente de: |  |  |  |  |  |
+| 4 | Emparejar | Empareja cada hábito fitófago con lo que consume. |  |  |  |  |  |
+| 5 | Tarjeta | Fitofagia: consumo de tejidos vegetales (2 de 2) |  |  |  | — |  |
+| 6 | Emparejar | Empareja cada hábito con el recurso del que se alimenta. |  |  |  |  |  |
+| 7 | Completar | Los organismos que se alimentan de agallas se llaman […]. |  |  |  |  |  |
+| 8 | Opción múltiple | ¿Cómo se llama el transporte y la dispersión de semillas por hormigas atraídas por aceites? |  |  |  |  |  |
+| 9 | Tarjeta | Zoofagia: afinidad por los animales |  |  |  | — |  |
+| 10 | Emparejar | Empareja cada hábito zoófago con su descripción. |  |  |  |  |  |
+| 11 | Opción múltiple | Una avispita pone su huevo en un áfido. La larva lo devora por dentro, lo momifica y emerge por un orificio c… |  |  |  |  |  |
+| 12 | Tarjeta | Saprofagia, micetofagia y ambiente |  |  |  | — |  |
+| 13 | Emparejar | Empareja cada hábito con lo que consume. |  |  |  |  |  |
+| 14 | Opción múltiple | Las hormigas arrieras cortan hojas y las llevan a sus nidos subterráneos. ¿De qué se alimentan finalmente? |  |  |  |  |  |
+| 15 | Emparejar | Empareja cada término con su significado. |  |  |  |  |  |
+| 16 | Tarjeta | El fenotipo extendido |  |  |  | — |  |
+| 17 | Opción múltiple | ¿Qué es el fenotipo extendido? |  |  |  |  |  |
+| 18 | Opción múltiple | ¿Cuál es un ejemplo de fenotipo extendido? |  |  |  |  |  |
+| 19 | Opción múltiple | ¿Qué es la fumagina? |  |  |  |  |  |
+| 20 | Tarjeta | Daño mecánico en plantas (1 de 2) |  |  |  | — |  |
+| 21 | Emparejar | Empareja cada tipo de daño con su descripción. |  |  |  |  |  |
+| 22 | Opción múltiple | El margen de una hoja muestra cortes en círculos casi perfectos. ¿Qué lo causó? |  |  |  |  |  |
+| 23 | Opción múltiple | En una minadura en mancha o ampolla, ¿qué ocurre con la ampolla que forma la lámina? |  |  |  |  |  |
+| 24 | Tarjeta | Daño mecánico en plantas (2 de 2) |  |  |  | — |  |
+| 25 | Emparejar | Empareja cada daño con el organismo o hábito típico que lo causa. |  |  |  |  |  |
+| 26 | Completar | El plateado lo producen los trips, insectos del orden […]. |  |  |  |  |  |
+
 ## Orden Diptera
 
 ### Contexto general del orden
@@ -59,7 +94,7 @@ _7 tarjetas de repaso y 9 preguntas._
 | 2 | Tarjeta | Ojos holópticos y dicópticos | `Holopticos.jpg` | Ojos holópticos |  | — | ✅ |
 | 2 | Tarjeta | Ojos holópticos y dicópticos | `Dicopticos.jpeg` | Ojos dicópticos |  | — | ✅ |
 | 3 | Tarjeta | Ojos reniformes y puente ocular | `ojosreniformessciaridae.jpeg` |  |  | — | ✅ |
-| 4 | Tarjeta | Vértex hundido | `Vertexhendido.jpg` |  |  | — | ✅ |
+| 4 | Tarjeta | Vértex hendido | `Vertexhendido.jpg` |  |  | — | ✅ |
 | 5 | Tarjeta | Místico | `Asilidae.jpg` |  |  | — | ✅ |
 | 6 | Tarjeta | Fascia prominente | `Syrphidae.jpg` |  |  | — | ✅ |
 | 7 | Tarjeta | Setas postocelares | `Divergentes.png` | Setas postocelares divergentes |  | — | ✅ |
@@ -162,41 +197,6 @@ _2 tarjetas de repaso y 4 preguntas._
 | 5 | Emparejar | Empareja cada familia con el daño que causa en la planta. |  |  |  |  |  |
 | 6 | Completar | Las líneas continuas de heces oscuras dentro de una minadura en serpentina se llaman […]. |  |  |  |  |  |
 
-## General
-
-### Hábitos alimentarios y fenotipo extendido
-
-_7 tarjetas de repaso y 19 preguntas._
-
-| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
-|---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Fitofagia: consumo de tejidos vegetales (1 de 2) |  |  |  | — |  |
-| 2 | Opción múltiple | ¿Qué significa fitofagia? |  |  |  |  |  |
-| 3 | Opción múltiple | Las larvas de los mesofilófagos se alimentan exclusivamente de: |  |  |  |  |  |
-| 4 | Emparejar | Empareja cada hábito fitófago con lo que consume. |  |  |  |  |  |
-| 5 | Tarjeta | Fitofagia: consumo de tejidos vegetales (2 de 2) |  |  |  | — |  |
-| 6 | Emparejar | Empareja cada hábito con el recurso del que se alimenta. |  |  |  |  |  |
-| 7 | Completar | Los organismos que se alimentan de agallas se llaman […]. |  |  |  |  |  |
-| 8 | Opción múltiple | ¿Cómo se llama el transporte y la dispersión de semillas por hormigas atraídas por aceites? |  |  |  |  |  |
-| 9 | Tarjeta | Zoofagia: afinidad por los animales |  |  |  | — |  |
-| 10 | Emparejar | Empareja cada hábito zoófago con su descripción. |  |  |  |  |  |
-| 11 | Opción múltiple | Una avispita pone su huevo en un áfido. La larva lo devora por dentro, lo momifica y emerge por un orificio c… |  |  |  |  |  |
-| 12 | Tarjeta | Saprofagia, micetofagia y ambiente |  |  |  | — |  |
-| 13 | Emparejar | Empareja cada hábito con lo que consume. |  |  |  |  |  |
-| 14 | Opción múltiple | Las hormigas arrieras cortan hojas y las llevan a sus nidos subterráneos. ¿De qué se alimentan finalmente? |  |  |  |  |  |
-| 15 | Emparejar | Empareja cada término con su significado. |  |  |  |  |  |
-| 16 | Tarjeta | El fenotipo extendido |  |  |  | — |  |
-| 17 | Opción múltiple | ¿Qué es el fenotipo extendido? |  |  |  |  |  |
-| 18 | Opción múltiple | ¿Cuál es un ejemplo de fenotipo extendido? |  |  |  |  |  |
-| 19 | Opción múltiple | ¿Qué es la fumagina? |  |  |  |  |  |
-| 20 | Tarjeta | Daño mecánico en plantas (1 de 2) |  |  |  | — |  |
-| 21 | Emparejar | Empareja cada tipo de daño con su descripción. |  |  |  |  |  |
-| 22 | Opción múltiple | El margen de una hoja muestra cortes en círculos casi perfectos. ¿Qué lo causó? |  |  |  |  |  |
-| 23 | Opción múltiple | En una minadura en mancha o ampolla, ¿qué ocurre con la ampolla que forma la lámina? |  |  |  |  |  |
-| 24 | Tarjeta | Daño mecánico en plantas (2 de 2) |  |  |  | — |  |
-| 25 | Emparejar | Empareja cada daño con el organismo o hábito típico que lo causa. |  |  |  |  |  |
-| 26 | Completar | El plateado lo producen los trips, insectos del orden […]. |  |  |  |  |  |
-
 ## Familias - Diptera
 
 ### Cuatro bloques diagnósticos
@@ -213,7 +213,7 @@ _3 tarjetas de repaso y 8 preguntas._
 | 6 | Emparejar | Empareja cada familia con su bloque diagnóstico (1 de 3). |  |  |  |  |  |
 | 7 | Emparejar | Empareja cada familia con su bloque diagnóstico (2 de 3). |  |  |  |  |  |
 | 8 | Emparejar | Empareja cada familia con su bloque diagnóstico (3 de 3). |  |  |  |  |  |
-| 9 | Opción múltiple | Un díptero tiene antenas cortas y el vértex profundamente hundido entre los ojos compuestos. ¿A qué bloque pe… |  |  |  |  |  |
+| 9 | Opción múltiple | Un díptero tiene antenas cortas y el vértex profundamente hendido entre los ojos compuestos. ¿A qué bloque pe… |  |  |  |  |  |
 | 10 | Opción múltiple | ¿Cuál de estas familias NO pertenece a Nematocera? |  |  |  |  |  |
 | 11 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. |  |  |  |  |  |
 
@@ -242,11 +242,11 @@ _3 tarjetas de repaso y 7 preguntas._
 |---:|---|---|---|---|---|---|:---:|
 | 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
 | 2 | Tarjeta | Subgrupo A: caracteres especiales |  |  |  | — |  |
-| 3 | Tarjeta | Subgrupo B: vértex profundamente hundido |  |  |  | — |  |
+| 3 | Tarjeta | Subgrupo B: vértex profundamente hendido |  |  |  | — |  |
 | 4 | Opción múltiple | Antenas de 3 segmentos o menos terminadas en espina o estilo, y larvas con ganchos bucales verticales. ¿Qué s… |  |  |  |  |  |
 | 5 | Emparejar | Empareja cada carácter con la familia que lo tiene. |  |  |  |  |  |
 | 6 | Emparejar | Empareja cada familia con su hábito. |  |  |  |  |  |
-| 7 | Opción múltiple | ¿Qué dos familias comparten el vértex profundamente hundido entre los ojos compuestos? |  |  |  |  |  |
+| 7 | Opción múltiple | ¿Qué dos familias comparten el vértex profundamente hendido entre los ojos compuestos? |  |  |  |  |  |
 | 8 | Opción múltiple | En Tabanidae, ¿cómo son los ojos de las hembras y los de los machos? |  |  |  |  |  |
 | 9 | Opción múltiple | Los sírfidos (Syrphidae) imitan en su aspecto a otros insectos. ¿A cuáles? |  |  |  |  |  |
 | 10 | Completar | El denso «bigote» de cerdas rígidas en la cara de los Asilidae se llama […]. |  |  |  |  |  |
