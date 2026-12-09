@@ -1841,6 +1841,13 @@
       ["isometopinae"],
     ],
     [
+      "Declive en «rodadero»",
+      C.HET,
+      "Declive pronunciado desde el escutelo hacia el pronoto y la cabeza, visto de lado. Así lo describió la clase en Coreidae; Alydidae tiene el perfil recto y aplanado.",
+      ["rodadero", "declive pronunciado"],
+      ["rodadero"],
+    ],
+    [
       "Pentatomomorpha",
       C.HET,
       "Infraorden de Heteroptera sin arolio en el pretarso y con tricobotrias abdominales. Su proporción antenal típica es: primer artejo largo y más grueso que el 2° y el 3°, y 4° mayor o igual al 3°. Incluye los bloques de fórmula 5–4 y 4–4.",
@@ -1967,13 +1974,13 @@
     [
       "Coreidae",
       C.HTF,
-      "Chinches con la cabeza mucho más pequeña que el ancho del cuerpo, que es distendido, con un declive pronunciado hacia la cabeza y frecuentes expansiones foliáceas en las patas. Coreoidea. Anisosceles gradadia es plaga de la granadilla.",
+      "Chinches con la cabeza mucho más pequeña que el ancho del cuerpo, que es distendido, con un declive pronunciado («rodadero») desde el escutelo hacia el pronoto y la cabeza, y frecuentes expansiones foliáceas en las patas. Coreoidea. Ataca con fuerza la granadilla (Anisosceles gradadia).",
       [],
     ],
     [
       "Alydidae",
       C.HTF,
-      "Chinches con la cabeza del mismo ancho del cuerpo, que es muy aplanado. Coreoidea. Leptocorisa spp. tiene importancia agrícola en el arroz.",
+      "Chinches con la cabeza del mismo ancho del cuerpo, que es muy aplanado, de perfil recto y con patas largas y delgadas, sin expansiones foliáceas. Coreoidea. Se asocia al arroz (Leptocorisa spp.).",
       [],
     ],
     [
@@ -2135,7 +2142,12 @@
       ["Dysdercus spp."],
       ["dysdercus"],
     ],
-    ["Anisosceles gradadia", C.HTF, "Coreidae. Plaga de la granadilla.", []],
+    [
+      "Anisosceles gradadia",
+      C.HTF,
+      "Coreidae. Se alimenta del fruto de la granadilla (fitófago carpófago). La lámina de la presentación la escribe «Anisosseles gradadia».",
+      ["Anisosseles gradadia"],
+    ],
     [
       "Leptocorisa",
       C.HTF,

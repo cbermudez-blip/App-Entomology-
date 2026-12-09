@@ -3365,20 +3365,6 @@ const COURSE = {
             {
               type: "order",
               prompt:
-                "Ordena los filtros que llevan a Cydnidae, del primero al último.",
-              items: [
-                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
-                "Fórmula 5–4: antena de 5 y probóscide de 4 segmentos",
-                "Escutelo triangular que llega hasta la base de la membrana alar",
-                "Coloración oscura y patas con tibias muy espinosas: Cydnidae",
-              ],
-              explanation:
-                "Con la fórmula 5–4, el escutelo triangular que llega hasta la base de la membrana orienta hacia Cydnidae. Se confirma por la coloración oscura y las tibias muy espinosas, parecidas a las de una cucaracha. Cyrtomenus bergi es plaga subterránea en raíces de yuca y espárragos.",
-            },
-            {
-              type: "order",
-              prompt:
                 "Ordena los filtros que llevan a Thyreocoridae, del primero al último.",
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
@@ -3389,6 +3375,20 @@ const COURSE = {
               ],
               explanation:
                 "El escutelo muy grande lo comparte con Scutelleridae. Thyreocoridae se separa por ser diminuta, aplanada y de color negro, sin espinas tibiales fuertes.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Cydnidae, del primero al último.",
+              items: [
+                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
+                "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
+                "Fórmula 5–4: antena de 5 y probóscide de 4 segmentos",
+                "Escutelo triangular que llega hasta la base de la membrana alar",
+                "Coloración oscura y patas con tibias muy espinosas: Cydnidae",
+              ],
+              explanation:
+                "Con la fórmula 5–4, el escutelo triangular que llega hasta la base de la membrana orienta hacia Cydnidae. Se confirma por la coloración oscura y las tibias muy espinosas, parecidas a las de una cucaracha. Cyrtomenus bergi es plaga subterránea en raíces de yuca y espárragos.",
             },
             {
               type: "order",
@@ -3461,6 +3461,51 @@ const COURSE = {
                 "Lygaeidae se reconoce por descarte, con alas completas y ojos no pedunculados, y por su cuerpo robusto y mayor.",
             },
             {
+              type: "info",
+              title: "Coreidae frente a Alydidae",
+              bullets: [
+                "Coreidae es Pentatomomorpha (sin arolio, con tricobotrias abdominales y primer artejo antenal largo y/o igual o más grueso que el 2° y el 3°), con fórmula 4–4.",
+                "Coreoidea se separa de Lygaeoidea (4 a 5 venas) porque la membrana del hemiélitro tiene 8 o más venas, de aspecto similar a huellas dactilares, y de Pyrrhocoroidea porque tiene ocelos presentes.",
+                "Proporción cabeza y cuerpo: en Coreidae la cabeza es mucho más pequeña que el cuerpo; en Alydidae es grande y casi del mismo ancho.",
+                "Volumen: Coreidae tiene el cuerpo más distendido; Alydidae lo tiene muy deprimido (aplanado).",
+                "Perfil lateral: Coreidae tiene un declive pronunciado desde el escutelo hacia el pronoto y la cabeza (en clase, un «rodadero»); Alydidae tiene el perfil recto y aplanado.",
+                "Patas: Coreidae suele tener expansiones foliáceas («patas oleadas»); Alydidae tiene patas largas y delgadas, sin ellas.",
+                "Importancia agrícola: Coreidae ataca con fuerza la granadilla, y Alydidae se asocia al arroz. La especie citada es Anisosceles gradadia (escrita Anisosseles gradadia en la lámina), que se alimenta del fruto de la granadilla (fitófago carpófago).",
+              ],
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Coreidae, del primero al último.",
+              items: [
+                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
+                "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
+                "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
+                "8 o más venas en la membrana, tipo huella dactilar: se revisan los ocelos",
+                "Ocelos presentes: Coreoidea",
+                "Cabeza mucho más pequeña que el cuerpo, que es distendido",
+                "Declive pronunciado («rodadero») hacia la cabeza y patas con expansiones foliáceas: Coreidae",
+              ],
+              explanation:
+                "Con 8 o más venas y ocelos presentes se llega a Coreoidea. Coreidae tiene la cabeza mucho más pequeña que el cuerpo, que es distendido, con un declive pronunciado desde el escutelo hacia el pronoto y la cabeza (un «rodadero») y con frecuencia patas «oleadas». Ataca con fuerza la granadilla: Anisosceles gradadia se alimenta de su fruto.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Alydidae, del primero al último.",
+              items: [
+                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
+                "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
+                "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
+                "8 o más venas en la membrana, tipo huella dactilar: se revisan los ocelos",
+                "Ocelos presentes: Coreoidea",
+                "Cabeza del mismo ancho que el cuerpo, que es muy aplanado",
+                "Perfil recto, sin declive, y patas largas y delgadas sin expansiones foliáceas: Alydidae",
+              ],
+              explanation:
+                "Dentro de Coreoidea, Alydidae tiene la cabeza casi del ancho del cuerpo, que es muy deprimido, de perfil recto y con patas largas y delgadas, sin expansiones foliáceas. Se asocia al arroz (Leptocorisa spp.), a diferencia de Coreidae, que ataca la granadilla.",
+            },
+            {
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Pyrrhocoridae, del primero al último.",
@@ -3489,36 +3534,6 @@ const COURSE = {
               ],
               explanation:
                 "Como Pyrrhocoridae, no tiene ocelos. Se separa por su cuerpo robusto, los ojos protuberantes y el pronoto sin borde lateral. Las hembras tienen una abertura en la base del sexto urosternito.",
-            },
-            {
-              type: "order",
-              prompt:
-                "Ordena los filtros que llevan a Coreidae, del primero al último.",
-              items: [
-                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
-                "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
-                "8 o más venas en la membrana, tipo huella dactilar: se revisan los ocelos",
-                "Ocelos presentes: Coreoidea",
-                "Cabeza mucho más pequeña que el cuerpo y patas con expansiones foliáceas: Coreidae",
-              ],
-              explanation:
-                "Con 8 o más venas y ocelos presentes se llega a Coreoidea. Coreidae tiene la cabeza mucho más pequeña que el cuerpo, que es distendido, y con frecuencia patas «oleadas». Anisosceles gradadia es plaga de la granadilla.",
-            },
-            {
-              type: "order",
-              prompt:
-                "Ordena los filtros que llevan a Alydidae, del primero al último.",
-              items: [
-                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
-                "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
-                "8 o más venas en la membrana, tipo huella dactilar: se revisan los ocelos",
-                "Ocelos presentes: Coreoidea",
-                "Cabeza del mismo ancho que el cuerpo, que es muy aplanado: Alydidae",
-              ],
-              explanation:
-                "Dentro de Coreoidea, Alydidae tiene la cabeza casi del ancho del cuerpo y este es muy deprimido. Leptocorisa spp. importa en el arroz.",
             },
             {
               type: "order",
@@ -3575,6 +3590,20 @@ const COURSE = {
             {
               type: "order",
               prompt:
+                "Ordena los filtros que llevan a Reduviidae, del primero al último.",
+              items: [
+                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
+                "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
+                "Fórmula 4–3: antena de 4 y probóscide de 3 segmentos",
+                "Cabeza en forma de diamante, separada del pronoto por una constricción estrecha",
+                "Prosterno con sulco: Reduviidae",
+              ],
+              explanation:
+                "La fórmula 4–3 (probóscide de solo 3 segmentos) orienta hacia Reduviidae. Se confirma por la cabeza en diamante con su «cuellito» y el sulco prosternal. Incluye depredadores benéficos (Zelus spp.) y hematófagos que transmiten Trypanosoma, causante del mal de Chagas (Rhodnius prolixus y Triatoma spp.).",
+            },
+            {
+              type: "order",
+              prompt:
                 "Ordena los filtros que llevan a Cimicidae (chinche de la cama), del primero al último.",
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
@@ -3588,16 +3617,39 @@ const COURSE = {
             {
               type: "order",
               prompt:
-                "Ordena los filtros que llevan a Reduviidae, del primero al último.",
+                "Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último.",
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
-                "Fórmula 4–3: antena de 4 y probóscide de 3 segmentos",
-                "Cabeza en forma de diamante, separada del pronoto por una constricción estrecha",
-                "Prosterno con sulco: Reduviidae",
+                "Chinches de zonas húmedas y riberas",
+                "Corredoras y de hábito depredador: Leptopodomorpha",
               ],
               explanation:
-                "La fórmula 4–3 (probóscide de solo 3 segmentos) orienta hacia Reduviidae. Se confirma por la cabeza en diamante con su «cuellito» y el sulco prosternal. Incluye depredadores benéficos (Zelus spp.) y hematófagos que transmiten Trypanosoma, causante del mal de Chagas (Rhodnius prolixus y Triatoma spp.).",
+                "Leptopodomorpha reúne chinches corredoras y depredadoras de zonas húmedas y riberas: Saldidae y Leptopodidae. El material del curso no da caracteres para separar las dos familias.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último.",
+              items: [
+                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
+                "Chinches de hojarasca y de tamaño diminuto, de 1,5 a 2,5 mm",
+                "Antena larga en forma de látigo, con vellosidades largas: Dipsocoromorpha",
+              ],
+              explanation:
+                "Las Dipsocoromorpha son diminutas y se reconocen por la antena larga en forma de látigo con vellosidades largas. Comprenden Ceratocombidae, Dipsocoridae y Schizopteridae.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Notonectidae, del primero al último.",
+              items: [
+                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
+                "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
+                "Tamaño mayor que Corixidae y nada de espaldas",
+                "Notum claro y esternón oscuro: Notonectidae",
+              ],
+              explanation:
+                "Notonectidae es más grande que Corixidae y nada de espaldas. Su notum es claro y su esternón oscuro, al contrario de Corixidae.",
             },
             {
               type: "order",
@@ -3615,15 +3667,14 @@ const COURSE = {
             {
               type: "order",
               prompt:
-                "Ordena los filtros que llevan a Notonectidae, del primero al último.",
+                "Ordena los filtros que llevan a Nepidae, del primero al último.",
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
-                "Tamaño mayor que Corixidae y nada de espaldas",
-                "Notum claro y esternón oscuro: Notonectidae",
+                "Sifón respiratorio caudal: Nepidae",
               ],
               explanation:
-                "Notonectidae es más grande que Corixidae y nada de espaldas. Su notum es claro y su esternón oscuro, al contrario de Corixidae.",
+                "Dentro de Nepomorpha, el sifón respiratorio caudal identifica a Nepidae. Naucoridae, que comparte los caracteres generales del infraorden, no lo tiene en la lámina de la presentación.",
             },
             {
               type: "order",
@@ -3653,18 +3704,6 @@ const COURSE = {
             {
               type: "order",
               prompt:
-                "Ordena los filtros que llevan a Nepidae, del primero al último.",
-              items: [
-                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
-                "Sifón respiratorio caudal: Nepidae",
-              ],
-              explanation:
-                "Dentro de Nepomorpha, el sifón respiratorio caudal identifica a Nepidae. Naucoridae, que comparte los caracteres generales del infraorden, no lo tiene en la lámina de la presentación.",
-            },
-            {
-              type: "order",
-              prompt:
                 "Ordena los filtros que llevan a Gerridae (patinadores), del primero al último.",
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
@@ -3673,30 +3712,6 @@ const COURSE = {
               ],
               explanation:
                 "Gerromorpha se reconoce por el arolio ventral y dorsal y por desplazarse sobre el agua. Los Gerridae son los patinadores de patas largas. Veliidae y Macroveliidae también pertenecen al grupo.",
-            },
-            {
-              type: "order",
-              prompt:
-                "Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último.",
-              items: [
-                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Chinches de zonas húmedas y riberas",
-                "Corredoras y de hábito depredador: Leptopodomorpha",
-              ],
-              explanation:
-                "Leptopodomorpha reúne chinches corredoras y depredadoras de zonas húmedas y riberas: Saldidae y Leptopodidae. El material del curso no da caracteres para separar las dos familias.",
-            },
-            {
-              type: "order",
-              prompt:
-                "Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último.",
-              items: [
-                "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
-                "Chinches de hojarasca y de tamaño diminuto, de 1,5 a 2,5 mm",
-                "Antena larga en forma de látigo, con vellosidades largas: Dipsocoromorpha",
-              ],
-              explanation:
-                "Las Dipsocoromorpha son diminutas y se reconocen por la antena larga en forma de látigo con vellosidades largas. Comprenden Ceratocombidae, Dipsocoridae y Schizopteridae.",
             },
           ],
         },

@@ -90,7 +90,8 @@ pecuario y sanitario.
 
 Una cuarta sección, **Heteroptera**, se basa en la presentación Hemiptera y en la clase
 del 17 de noviembre de 2026. Tiene una lección de **Identificación**: tres tarjetas con los
-caracteres del suborden, sus cuatro grupos y el método de identificación, y 25 ejercicios
+caracteres del suborden, sus cuatro grupos y el método de identificación, una tarjeta que
+compara Coreidae con Alydidae, y 25 ejercicios
 de ordenar los filtros (infraorden, fórmula antena–probóscide, superfamilia y familia)
 que llevan a cada familia o infraorden.
 
