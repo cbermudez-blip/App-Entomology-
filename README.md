@@ -34,7 +34,8 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   el cultivo y el daño de cada familia, con tarjetas, emparejar y preguntas.
   Una quinta sección, _Hymenoptera_, tiene otra lección de Identificación, basada en las
   clases 39 y 41: ordenar los filtros (suborden, infraorden, grupo y familia) que llevan
-  a cada una de las 18 familias vistas.
+  a cada una de las 18 familias vistas. Otra lección, _Hábitos y daño_, repasa el hábito
+  alimentario y el daño de cada familia.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin

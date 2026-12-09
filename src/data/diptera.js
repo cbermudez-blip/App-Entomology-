@@ -3695,7 +3695,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
                 "Ectoparásito hematófago, de importancia médica y urbana",
-                "Alas vestigiales, como la chinche de la cama (Cimex lectularius): Cimicidae",
+                "Alas vestigiales, como la chinche de la cama (Cimex lectularius): Cimicidae (ectoparásito hematófago)",
               ],
               explanation:
                 "Cimicidae es ectoparásita hematófaga de alas vestigiales. Su representante es la chinche de la cama, Cimex lectularius.",
@@ -3988,7 +3988,7 @@ const COURSE = {
                 "Nabidae: depredador (Nabis sp.), controlador biológico importante de Collaria spp.",
                 "Tingidae: fitófago polífago. Corythucha gossypii ataca diversos cultivos; Leptopharsa gibbicarina, la palma; Dyctila monotropidia, el nogal cafetero; y Gargaphia spp., las Fabaceae. Como huella de su fenotipo extendido dejan excrementos en forma de circulitos negros alrededor del área afectada.",
                 "Reduviidae: depredador (Zelus spp., usado en control biológico) y, en algunas especies, hematófago. Rhodnius prolixus y Triatoma spp. se alimentan de sangre y transmiten Trypanosoma spp., que producen el mal de Chagas en humanos.",
-                "Cimicidae: las fuentes no desarrollan su hábito. Solo figuran la fotografía y su nombre común, chinche de la cama (Cimex lectularius).",
+                "Cimicidae: ectoparásito hematófago, de importancia médica y urbana. En las diapositivas solo figuran su fotografía y su nombre común, chinche de la cama (Cimex lectularius), sin texto sobre su hábito ni daño agrícola.",
               ],
             },
             {
@@ -4205,7 +4205,7 @@ const COURSE = {
                 "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
                 "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
                 "Antena de 3 antenómeros: escapo, pedicelo y un flagelómero largo",
-                "Celda discal y celda anal en el ala posterior: Argidae",
+                "Celda discal y celda anal en el ala posterior: Argidae (fitófago, filófago)",
               ],
               explanation:
                 "Dentro de Symphyta, Argidae se reconoce por sus 3 antenómeros y por las celdas discal y anal del ala posterior. Es filófaga: sus larvas son gregarias y esqueletizan hojas.",
@@ -4222,7 +4222,7 @@ const COURSE = {
                 "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
                 "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
                 "Antena de 6 a 9 antenómeros, a veces pectinada",
-                "Ala posterior sin celda costal ni celda anal: Pergidae",
+                "Ala posterior sin celda costal ni celda anal: Pergidae (fitófago, filófago)",
               ],
               explanation:
                 "Pergidae tiene de 6 a 9 antenómeros y le faltan la celda costal y la celda anal en el ala posterior. Es fitófaga (filófaga).",
@@ -4245,7 +4245,7 @@ const COURSE = {
                 "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
                 "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
                 "Antena de 9 a 12 antenómeros, filiforme o pectinada",
-                "Ala posterior con celda discal y celda anal: Tenthredinidae",
+                "Ala posterior con celda discal y celda anal: Tenthredinidae (fitófago, filófago)",
               ],
               explanation:
                 "Como Argidae, tiene celda discal y celda anal en el ala posterior, pero se separa por sus 9 a 12 antenómeros. Es filófaga: esqueletiza hojas de manzana, pera e Hibiscus.",
@@ -4262,7 +4262,7 @@ const COURSE = {
                 "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
                 "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
                 "Muchas celdas proximales y distales en el ala",
-                "Cuerno en el ápice del abdomen y ovipositor muy esclerotizado: Siricidae",
+                "Cuerno en el ápice del abdomen y ovipositor muy esclerotizado: Siricidae (xilófago)",
               ],
               explanation:
                 "Siricidae se reconoce por el «cuerno» en el ápice posterior del abdomen, presente en larva y adulto, y por el ovipositor muy esclerotizado. Es xilófaga, endófita en madera (Urocerus gigas).",
@@ -4286,7 +4286,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Ojos reniformes y pronoto en forma de «U» extendido hacia la tégula",
-                "Celda discal del ala anterior muy larga y triangular, y alas enrolladas como pergamino al morir: Vespidae",
+                "Celda discal del ala anterior muy larga y triangular, y alas enrolladas como pergamino al morir: Vespidae (depredador)",
               ],
               explanation:
                 "La celda discal larga y triangular ocupa de la mitad a 2/3 del ala anterior. Al morir enrollan las alas longitudinalmente, como pergaminos. Son depredadoras y muchas son eusociales (Polistes).",
@@ -4310,7 +4310,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Patas medias y posteriores muy largas y esbeltas",
-                "Sutura transversa en la mesopleura y celda discal no triangular: Pompilidae",
+                "Sutura transversa en la mesopleura y celda discal no triangular: Pompilidae (larva carnívora, adulto nectarívoro)",
               ],
               explanation:
                 "Las patas largas y la sutura transversa de la mesopleura identifican a Pompilidae. Cazan arañas y tarántulas (Pepsis), las paralizan con veneno y las entierran para alimentar a la larva. Los adultos son nectarívoros.",
@@ -4334,7 +4334,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Cuerpo muy robusto y densamente cerdoso, con ojos reniformes",
-                "Pseudovenas, o pliegues longitudinales, en la porción apical de las alas: Scoliidae",
+                "Pseudovenas, o pliegues longitudinales, en la porción apical de las alas: Scoliidae (endoparasitoide de chizas)",
               ],
               explanation:
                 "Scoliidae es robusta y de pelos gruesos, con ojos reniformes y pseudovenas en las alas. Es endoparasitoide de larvas de Melolonthidae («chizas»).",
@@ -4352,7 +4352,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Glándula metapleural",
-                "Uno o dos peciolos, por dos constricciones, antes del gáster: Formicidae",
+                "Uno o dos peciolos, por dos constricciones, antes del gáster: Formicidae (hábitos variados; arrieras defoliadoras)",
               ],
               explanation:
                 "Formicidae tiene glándula metapleural y de uno a dos peciolos (peciolo y postpeciolo) antes del gáster. Las antenas son geniculadas en obreras y ginas, y filiformes en machos. Son eusociales y haplodiploides. Atta y Acromyrmex son hormigas arrieras defoliadoras que cultivan hongos.",
@@ -4376,7 +4376,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Ojos ovalados, no reniformes",
-                "Lóbulo pronotal en forma de orejita y avispa peciolada, de peciolo estrecho y alargado: Sphecidae",
+                "Lóbulo pronotal en forma de orejita y avispa peciolada, de peciolo estrecho y alargado: Sphecidae (depredador)",
               ],
               explanation:
                 "Los ojos ovalados y el lóbulo pronotal en forma de orejita, en lugar del pronoto arqueado en «U» de Vespidae, caracterizan a Sphecidae. Son avispas pecioladas y depredadoras.",
@@ -4394,7 +4394,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Cuerpo muy robusto y ojos no reniformes",
-                "Avispa pedunculada, con una sola constricción sin peciolo largo: Crabronidae",
+                "Avispa pedunculada, con una sola constricción sin peciolo largo: Crabronidae (depredador)",
               ],
               explanation:
                 "Crabronidae es muy robusta, de ojos no reniformes, y se separa de Sphecidae por ser pedunculada, con una sola constricción y sin peciolo largo. Es depredadora.",
@@ -4419,7 +4419,7 @@ const COURSE = {
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
                 "Glosa larga",
-                "Metatibia con corbícula, aurícula y escopa en el basitarso, y 3 celdas submarginales: Apidae",
+                "Metatibia con corbícula, aurícula y escopa en el basitarso, y 3 celdas submarginales: Apidae (polinizador)",
               ],
               explanation:
                 "La corbícula («cucharita») es una metatibia ensanchada y cóncava. Apidae incluye Apis mellifera, Euglossini, Bombus y Xylocopa (polinización por zumbido) y Meliponini (Trigona, Scaptotrigona).",
@@ -4444,7 +4444,7 @@ const COURSE = {
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
                 "Glosa larga",
-                "Escopa ventral en el metasoma y 2 celdas submarginales: Megachilidae",
+                "Escopa ventral en el metasoma y 2 celdas submarginales: Megachilidae (polinizador)",
               ],
               explanation:
                 "Megachilidae carga el polen en pelos ramificados de la cara ventral del metasoma y tiene 2 celdas submarginales. Hace cortes circulares casi perfectos en hojas para envolver los nidos larvales.",
@@ -4469,7 +4469,7 @@ const COURSE = {
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
                 "Glosa corta",
-                "Vena M fuertemente curveada en el ala anterior y 3 celdas submarginales: Halictidae",
+                "Vena M fuertemente curveada en el ala anterior y 3 celdas submarginales: Halictidae (polinizador)",
               ],
               explanation:
                 "La vena M (medial) fuertemente curveada es el diagnóstico definitivo de Halictidae, que con frecuencia es de color verde metálico brillante.",
@@ -4494,7 +4494,7 @@ const COURSE = {
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
                 "Glosa corta",
-                "Una sutura subantenal bajo cada antena: Colletidae",
+                "Una sutura subantenal bajo cada antena: Colletidae (polinizador)",
               ],
               explanation:
                 "Colletidae tiene la glosa muy corta y una sola sutura subantenal bajo cada antena. Andrenidae tiene dos.",
@@ -4519,7 +4519,7 @@ const COURSE = {
                 "Ovipositor modificado en aguijón con veneno: Aculeata",
                 "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
                 "Glosa corta",
-                "Dos suturas subantenales bajo cada antena: Andrenidae",
+                "Dos suturas subantenales bajo cada antena: Andrenidae (polinizador)",
               ],
               explanation:
                 "Andrenidae tiene la glosa corta y dos suturas subantenales bajo cada antena. Colletidae tiene una.",
@@ -4543,7 +4543,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Parasitoides sin aguijón: Parasitica",
                 "Sin celda costal en el ala anterior: Ichneumonoidea",
-                "Vena recurrente 2m-cu que cierra la celda discal 3: Ichneumonidae",
+                "Vena recurrente 2m-cu que cierra la celda discal 3: Ichneumonidae (parasitoide de larvas)",
               ],
               explanation:
                 "Ichneumonidae tiene la vena recurrente 2m-cu, que cierra la celda discal 3, y por eso presenta 3 celdas discales. Con frecuencia las celdas forman una «cabeza de caballo» y hay una pequeña areola. El metasoma suele estar comprimido, y el ovipositor es largo.",
@@ -4567,7 +4567,7 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Parasitoides sin aguijón: Parasitica",
                 "Sin celda costal en el ala anterior: Ichneumonoidea",
-                "Sin vena recurrente 2m-cu, por lo que solo tiene 2 celdas discales: Braconidae",
+                "Sin vena recurrente 2m-cu, por lo que solo tiene 2 celdas discales: Braconidae (endoparasitoide de larvas y áfidos)",
               ],
               explanation:
                 "Braconidae no tiene la vena recurrente 2m-cu, así que carece de la celda discal 3. Puede tener areola, por lo que esta no sirve como carácter exclusivo de Ichneumonidae.",
@@ -4585,10 +4585,346 @@ const COURSE = {
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Parasitoides sin aguijón: Parasitica",
                 "Microavispas de menos de 1 cm, con prepecto y venación muy reducida: Chalcidoidea",
-                "Polinizadores y agallícolas de higos, con hembras aladas de cabeza aplanada y machos ápteros: Agaonidae",
+                "Polinizadores y agallícolas de higos, con hembras aladas de cabeza aplanada y machos ápteros: Agaonidae (polinizador y agallícola)",
               ],
               explanation:
                 "Agaonidae está dentro de Chalcidoidea. Poliniza y forma agallas en los higos y las brevas (sicono de Ficus). Las hembras son aladas, de cabeza aplanada y ovipositor largo. Los machos son ápteros y fecundan a las hembras todavía en estado de pupa.",
+            },
+          ],
+        },
+        {
+          id: "hym-habitos",
+          title: "Hábitos y daño",
+          icon: "🌿",
+          exercises: [
+            {
+              type: "info",
+              title: "Symphyta: hábito y daño",
+              bullets: [
+                "En Symphyta están las únicas familias estrictamente fitófagas del orden vistas en clase. Sus larvas son polípodas y no tienen ganchillos en las pseudopatas.",
+                "Argidae: fitófago (filófago). Las larvas son gregarias y forman masas sobre el follaje. Las hembras abren el tejido por el envés con su ovipositor aserrado y dejan agujeros de oviposición. Las larvas esqueletizan las hojas, es decir, consumen solo partes de la lámina, y se agrupan para acabar el tejido más rápido. No se especifica un cultivo.",
+                "Pergidae: fitófago (filófago). Comparte la oviposición en el envés y la esqueletización foliar de las larvas. No se cita un cultivo ni otro daño.",
+                "Tenthredinidae: fitófago (filófago). Las larvas esqueletizan las hojas y levantan el abdomen mientras se alimentan, para dar paso a otras larvas. Son plagas importantes en manzana, pera e Hibiscus.",
+                "Siricidae: xilófago endófito. La hembra inserta los huevos dentro de la madera con un ovipositor fuertemente esclerotizado, y la larva consume el tejido leñoso interno (Urocerus gigas).",
+                "En la grabación se menciona, sin nombrar la familia, que un grupo hermano de Apocrita dentro de Symphyta tiene hábitos parasitoides.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de Symphyta con su hábito o su daño.",
+              pairs: [
+                {
+                  left: "Argidae",
+                  right: "Larvas gregarias que esqueletizan hojas",
+                },
+                {
+                  left: "Tenthredinidae",
+                  right: "Plaga de manzana, pera e Hibiscus",
+                },
+                {
+                  left: "Siricidae",
+                  right: "Xilófago: la larva consume madera (Urocerus gigas)",
+                },
+              ],
+              explanation:
+                "Argidae y Tenthredinidae son filófagas que esqueletizan hojas. Siricidae es xilófaga.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué significa que las larvas de Symphyta «esqueletizan» las hojas?",
+              options: [
+                "Consumen solo partes de la lámina, sin devorarla por completo",
+                "Perforan el tallo y se alimentan de la médula",
+                "Devoran la hoja completa, incluido el peciolo",
+                "Inducen agallas en la hoja",
+              ],
+              answer: 0,
+              explanation:
+                "La esqueletización deja la lámina en parte intacta. Las larvas se agrupan para acabar el tejido más rápido.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Cómo abren las hembras de Argidae el tejido foliar para ovipositar?",
+              options: [
+                "Por el envés, con el ovipositor aserrado",
+                "Por el haz, con un aguijón con veneno",
+                "Perforando el tallo con las mandíbulas",
+                "Sin abrir el tejido: ponen los huevos sobre la hoja",
+              ],
+              answer: 0,
+              explanation:
+                "El ovipositor aserrado de Symphyta abre el tejido vegetal, con frecuencia por el envés.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Dónde inserta los huevos la hembra de Siricidae?",
+              options: [
+                "Dentro de la madera, con un ovipositor fuertemente esclerotizado",
+                "En el envés de las hojas",
+                "En el interior de las flores",
+                "En el cuerpo de otro insecto",
+              ],
+              answer: 0,
+              explanation:
+                "La larva se desarrolla consumiendo el tejido leñoso interno.",
+            },
+            {
+              type: "info",
+              title: "Aculeata: avispas cazadoras, parasitoides y hormigas",
+              bullets: [
+                "Vespidae: generalmente depredadoras (Polistes y avispas de chaqueta amarilla). No se menciona daño agrícola.",
+                "Pompilidae: las larvas son carnívoras y consumen arañas o tarántulas que la madre paraliza con veneno y entierra (Pepsis). Los adultos son nectarívoros. No se menciona daño agrícola.",
+                "Scoliidae: endoparasitoides de larvas de Melolonthidae («chizas»). No se menciona daño agrícola: controlan chizas en el suelo.",
+                "Formicidae: hábitos variados. Son detritívoras (reciclan nutrientes), nectarívoras, algunas depredadoras, y hay simbiontes que protegen áfidos y hemípteros a cambio de secreciones. Las hormigas arrieras (Acromyrmex y Atta) no son filófagas directas: son defoliadoras que cortan hojas para alimentar un hongo cultivado en cámaras subterráneas.",
+                "Daño de Formicidae: las arrieras son uno de los mayores problemas agrícolas por la defoliación severa, al cortar trozos de hojas con sus mandíbulas. No se especifica un cultivo.",
+                "Sphecidae y Crabronidae: depredadoras (avispas apiformes, pecioladas y pedunculadas). No se menciona daño agrícola.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de avispas u hormigas con su hábito.",
+              pairs: [
+                {
+                  left: "Vespidae",
+                  right: "Depredadora (Polistes, avispas de chaqueta amarilla)",
+                },
+                {
+                  left: "Pompilidae",
+                  right: "Larvas carnívoras de arañas; adultos nectarívoros",
+                },
+                {
+                  left: "Scoliidae",
+                  right: "Endoparasitoide de chizas (Melolonthidae)",
+                },
+                {
+                  left: "Formicidae",
+                  right:
+                    "Hábitos variados; las arrieras defolian para cultivar un hongo",
+                },
+                {
+                  left: "Sphecidae",
+                  right: "Depredadora (avispa apiforme peciolada)",
+                },
+              ],
+              explanation:
+                "Cada familia tiene un hábito propio. Ninguna, salvo las hormigas arrieras, se menciona como daño agrícola.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué consumen las larvas de Pompilidae?",
+              options: [
+                "Arañas o tarántulas paralizadas con veneno",
+                "Larvas de Melolonthidae (chizas)",
+                "Hojas esqueletizadas",
+                "Néctar y polen",
+              ],
+              answer: 0,
+              explanation:
+                "La madre paraliza la presa con veneno y la entierra para alimentar a la larva.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué hormigas representan uno de los mayores problemas agrícolas por defoliación?",
+              options: [
+                "Las arrieras (Acromyrmex y Atta)",
+                "Las hormigas detritívoras",
+                "Las hormigas nectarívoras",
+                "Las hormigas que protegen áfidos",
+              ],
+              answer: 0,
+              explanation:
+                "Las arrieras cortan trozos de hojas con sus mandíbulas.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Las hormigas arrieras no son filófagas directas. ¿Para qué cortan hojas?",
+              options: [
+                "Para alimentar un hongo cultivado en cámaras subterráneas",
+                "Para envolver a sus larvas",
+                "Para alimentarse de la lámina foliar",
+                "Para construir nidos en la madera",
+              ],
+              answer: 0,
+              explanation:
+                "Son defoliadoras: el hongo es su alimento, no la hoja.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué controlan los Scoliidae en el suelo?",
+              options: [
+                "Chizas (larvas de Melolonthidae)",
+                "Áfidos",
+                "Larvas de Lepidoptera",
+                "Arañas",
+              ],
+              answer: 0,
+              explanation: "Son endoparasitoides de larvas de Melolonthidae.",
+            },
+            {
+              type: "fill-blank",
+              prompt: "Los adultos de Pompilidae son ___.",
+              answer: "nectarívoros",
+              accepted: [
+                "nectarívoros",
+                "nectarivoros",
+                "nectarívoro",
+                "nectarivoro",
+              ],
+              explanation:
+                "Mientras las larvas son carnívoras, los adultos se alimentan de néctar.",
+            },
+            {
+              type: "info",
+              title: "Aculeata: abejas",
+              bullets: [
+                "Las abejas tienen aparato bucal masticador-lamedor y se alimentan de néctar y polen. Cumplen el servicio ecosistémico más importante, la polinización, para la producción de alimentos.",
+                "Apidae: polinizadoras, nectarívoras y recolectoras de polen en la corbícula y la escopa. Incluye Apis mellifera (abeja mielera), Euglossini (abejas de las orquídeas, cuyos machos recolectan aromas florales en bolsillos de la metatibia para atraer hembras), Bombus y Xylocopa (polinización por zumbido, que transfiere polen al pistilo) y Meliponini (Trigona y Scaptotrigona). No se menciona daño agrícola.",
+                "Megachilidae: recolectan polen en la escopa ventral y provisionan los nidos larvales con sustancias azucaradas. Se les llama «abejas cortadoras de hojas» porque hacen cortes semicirculares en el follaje para envolver a sus larvas, pero no se alimentan de las hojas. El corte es constructivo, para armar la celda larval, y no es un daño fitófago.",
+                "Halictidae, Colletidae y Andrenidae: abejas de glosa corta, polinizadoras que se alimentan de polen y néctar. No se menciona daño ni otro hábito particular.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué servicio ecosistémico cumplen principalmente las abejas?",
+              options: [
+                "La polinización",
+                "El control de plagas",
+                "El reciclaje de madera",
+                "La dispersión de semillas por hormigas",
+              ],
+              answer: 0,
+              explanation:
+                "Su alimentación de néctar y polen las vuelve polinizadoras clave para la producción de alimentos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Por qué a Megachilidae se le llama «abejas cortadoras de hojas»?",
+              options: [
+                "Cortan hojas para armar la celda larval, pero no se alimentan de ellas",
+                "Se alimentan de la lámina foliar",
+                "Esqueletizan las hojas como las larvas de Symphyta",
+                "Inducen agallas en las hojas",
+              ],
+              answer: 0,
+              explanation: "El corte es constructivo, no un daño fitófago.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada grupo de abejas con su rasgo de hábito.",
+              pairs: [
+                { left: "Apis mellifera", right: "Abeja mielera" },
+                {
+                  left: "Euglossini",
+                  right:
+                    "Los machos recolectan aromas florales en bolsillos de la metatibia",
+                },
+                {
+                  left: "Bombus y Xylocopa",
+                  right: "Polinización por zumbido",
+                },
+                {
+                  left: "Meliponini",
+                  right: "Incluye Trigona y Scaptotrigona",
+                },
+              ],
+              explanation:
+                "Todos son Apidae y polinizadores. No se menciona daño agrícola.",
+            },
+            {
+              type: "info",
+              title: "Parasitica: hábito y daño",
+              bullets: [
+                "La mayoría de los adultos son nectarívoros o melífagos, o no se alimentan. Sus larvas son parasitoides: consumen el interior de otro insecto.",
+                "Koinobiontes: mantienen vivo al hospedante durante su desarrollo. Idiobiontes: detienen el desarrollo del hospedante, como los parasitoides de huevos.",
+                "Ichneumonidae: larvas parasitoides de larvas de otros insectos, que censan al hospedante oculto con las antenas y el ovipositor. No causan daño agrícola y se usan mucho en control biológico, por ejemplo del barrenador de la caña, Diatraea saccharalis (Crambidae).",
+                "Braconidae: larvas endoparasitoides de larvas y también de áfidos. No causan daño agrícola y se usan mucho en control biológico contra Diatraea saccharalis y los pulgones.",
+                "Chalcidoidea (familia representativa: Chalcididae): microavispas parasitoides de menos de 1 cm (menos de 5 mm en Chalcididae). No se menciona daño agrícola.",
+                "Agaonidae: polinizadores y agallícolas (cecidófagos) obligados en las flores internas del higo o la breva (sicono de Ficus). La hembra entra al sicono y deposita huevos en algunas flores, y la larva induce una agalla de la que se alimenta. Los machos ápteros fecundan a las hembras todavía en pupa y abren los orificios de salida. No son plaga: son una asociación mutualista indispensable para polinizar el higo.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia de Parasitica con su hábito.",
+              pairs: [
+                {
+                  left: "Ichneumonidae",
+                  right: "Parasitoide de larvas; controla Diatraea saccharalis",
+                },
+                {
+                  left: "Braconidae",
+                  right: "Endoparasitoide de larvas y de áfidos",
+                },
+                {
+                  left: "Chalcidoidea",
+                  right:
+                    "Microavispas parasitoides; sin daño agrícola mencionado",
+                },
+                {
+                  left: "Agaonidae",
+                  right: "Polinizador y agallícola obligado del higo",
+                },
+              ],
+              explanation:
+                "Tres de estas familias son parasitoides de control biológico. Agaonidae poliniza y forma agallas en el higo.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué diferencia a los parasitoides koinobiontes de los idiobiontes?",
+              options: [
+                "Los koinobiontes mantienen vivo al hospedante mientras se desarrollan, y los idiobiontes detienen su desarrollo",
+                "Los koinobiontes son ectoparásitos y los idiobiontes endoparásitos",
+                "Los koinobiontes son adultos y los idiobiontes larvas",
+                "Los koinobiontes atacan plantas y los idiobiontes insectos",
+              ],
+              answer: 0,
+              explanation:
+                "Los parasitoides de huevos son un ejemplo de idiobiontes.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué plaga se controla con Ichneumonidae y Braconidae en la caña?",
+              options: [
+                "El barrenador Diatraea saccharalis",
+                "Las chizas de Melolonthidae",
+                "Las arrieras Atta y Acromyrmex",
+                "Las larvas de Tenthredinidae",
+              ],
+              answer: 0,
+              explanation:
+                "Ambas familias se usan mucho en control biológico del barrenador de la caña.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Además de larvas, ¿qué insectos parasitan los Braconidae?",
+              options: ["Áfidos (pulgones)", "Chizas", "Arañas", "Hormigas"],
+              answer: 0,
+              explanation:
+                "Braconidae son endoparasitoides de larvas y también de áfidos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Por qué Agaonidae no se considera una plaga, aunque forme agallas?",
+              options: [
+                "Es una asociación mutualista indispensable para polinizar el higo y la breva",
+                "Porque no se alimenta de la agalla",
+                "Porque solo vive en la madera",
+                "Porque ataca únicamente plantas silvestres",
+              ],
+              answer: 0,
+              explanation:
+                "Forma agallas en flores individuales del sicono, pero polinizar el higo depende de ella.",
             },
           ],
         },

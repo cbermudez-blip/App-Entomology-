@@ -99,7 +99,8 @@ preguntas.
 
 Una quinta sección, **Hymenoptera**, se basa en las clases 39 y 41. Tiene una lección de
 **Identificación**: tres tarjetas (caracteres del orden, grupos y método) y 18 ejercicios de
-ordenar los filtros (suborden, infraorden, grupo y familia) que llevan a cada familia.
+ordenar los filtros (suborden, infraorden, grupo y familia) que llevan a cada familia. Una
+segunda lección, **Hábitos y daño**, repasa el hábito alimentario y el daño de cada familia.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.

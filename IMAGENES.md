@@ -479,3 +479,32 @@ _3 tarjetas de repaso y 18 preguntas._
 | 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae.jpg` |  |  |  | ✅ |
 | 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae1.jpg` |  |  |  | ✅ |
 | 21 | Ordenar | Ordena los filtros que llevan a Agaonidae, del primero al último. | `Agaonidae.jpg` |  |  |  | ✅ |
+
+### Hábitos y daño
+
+_4 tarjetas de repaso y 18 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Symphyta: hábito y daño |  |  |  | — |  |
+| 2 | Emparejar | Empareja cada familia de Symphyta con su hábito o su daño. |  |  |  |  |  |
+| 3 | Opción múltiple | ¿Qué significa que las larvas de Symphyta «esqueletizan» las hojas? |  |  |  |  |  |
+| 4 | Opción múltiple | ¿Cómo abren las hembras de Argidae el tejido foliar para ovipositar? |  |  |  |  |  |
+| 5 | Opción múltiple | ¿Dónde inserta los huevos la hembra de Siricidae? |  |  |  |  |  |
+| 6 | Tarjeta | Aculeata: avispas cazadoras, parasitoides y hormigas |  |  |  | — |  |
+| 7 | Emparejar | Empareja cada familia de avispas u hormigas con su hábito. |  |  |  |  |  |
+| 8 | Opción múltiple | ¿Qué consumen las larvas de Pompilidae? |  |  |  |  |  |
+| 9 | Opción múltiple | ¿Qué hormigas representan uno de los mayores problemas agrícolas por defoliación? |  |  |  |  |  |
+| 10 | Opción múltiple | Las hormigas arrieras no son filófagas directas. ¿Para qué cortan hojas? |  |  |  |  |  |
+| 11 | Opción múltiple | ¿Qué controlan los Scoliidae en el suelo? |  |  |  |  |  |
+| 12 | Completar | Los adultos de Pompilidae son […]. |  |  |  |  |  |
+| 13 | Tarjeta | Aculeata: abejas |  |  |  | — |  |
+| 14 | Opción múltiple | ¿Qué servicio ecosistémico cumplen principalmente las abejas? |  |  |  |  |  |
+| 15 | Opción múltiple | ¿Por qué a Megachilidae se le llama «abejas cortadoras de hojas»? |  |  |  |  |  |
+| 16 | Emparejar | Empareja cada grupo de abejas con su rasgo de hábito. |  |  |  |  |  |
+| 17 | Tarjeta | Parasitica: hábito y daño |  |  |  | — |  |
+| 18 | Emparejar | Empareja cada familia de Parasitica con su hábito. |  |  |  |  |  |
+| 19 | Opción múltiple | ¿Qué diferencia a los parasitoides koinobiontes de los idiobiontes? |  |  |  |  |  |
+| 20 | Opción múltiple | ¿Qué plaga se controla con Ichneumonidae y Braconidae en la caña? |  |  |  |  |  |
+| 21 | Opción múltiple | Además de larvas, ¿qué insectos parasitan los Braconidae? |  |  |  |  |  |
+| 22 | Opción múltiple | ¿Por qué Agaonidae no se considera una plaga, aunque forme agallas? |  |  |  |  |  |
