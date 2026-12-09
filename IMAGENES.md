@@ -295,29 +295,29 @@ _1 tarjeta de repaso y 23 preguntas._
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
 | 1 | Tarjeta | Cómo se identifica una familia |  |  |  | — |  |
-| 2 | Ordenar | Ordena los filtros que llevan a Cecidomyiidae, del primero al último. |  |  |  |  |  |
-| 3 | Ordenar | Ordena los filtros que llevan a Ceratopogonidae (jejenes), del primero al último. |  |  |  |  |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Bibionidae (moscas negras I), del primero al último. |  |  |  |  |  |
-| 5 | Ordenar | Ordena los filtros que llevan a Sciaridae (moscas negras II), del primero al último. |  |  |  |  |  |
-| 6 | Ordenar | Ordena los filtros que llevan a Tipulidae (zancudos gigantescos), del primero al último. |  |  |  |  |  |
-| 7 | Ordenar | Ordena los filtros que llevan a Culicidae (zancudos), del primero al último. |  |  |  |  |  |
-| 8 | Ordenar | Ordena los filtros que llevan a Psychodidae (moscas del baño), del primero al último. |  |  |  |  |  |
-| 9 | Ordenar | Ordena los filtros que llevan a Stratiomyidae (moscas soldado), del primero al último. |  |  |  |  |  |
-| 10 | Ordenar | Ordena los filtros que llevan a Tabanidae (tábanos), del primero al último. |  |  |  |  |  |
-| 11 | Ordenar | Ordena los filtros que llevan a Syrphidae, del primero al último. |  |  |  |  |  |
-| 12 | Ordenar | Ordena los filtros que llevan a Asilidae (moscas ladronas), del primero al último. |  |  |  |  |  |
-| 13 | Ordenar | Ordena los filtros que llevan a Dolichopodidae, del primero al último. |  |  |  |  |  |
-| 14 | Ordenar | Ordena los filtros que llevan a Tephritidae (verdaderas moscas de la fruta), del primero al último. |  |  |  |  |  |
-| 15 | Ordenar | Ordena los filtros que llevan a Lonchaeidae, del primero al último. |  |  |  |  |  |
-| 16 | Ordenar | Ordena los filtros que llevan a Richardiidae, del primero al último. |  |  |  |  |  |
-| 17 | Ordenar | Ordena los filtros que llevan a Phoridae (moscas jorobadas), del primero al último. |  |  |  |  |  |
-| 18 | Ordenar | Ordena los filtros que llevan a Agromyzidae (moscas minadoras de hojas), del primero al último. |  |  |  |  |  |
-| 19 | Ordenar | Ordena los filtros que llevan a Drosophilidae, del primero al último. |  |  |  |  |  |
-| 20 | Ordenar | Ordena los filtros que llevan a Muscidae (moscas caseras), del primero al último. |  |  |  |  |  |
-| 21 | Ordenar | Ordena los filtros que llevan a Anthomyiidae, del primero al último. |  |  |  |  |  |
-| 22 | Ordenar | Ordena los filtros que llevan a Tachinidae, del primero al último. |  |  |  |  |  |
-| 23 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. |  |  |  |  |  |
-| 24 | Ordenar | Ordena los filtros que llevan a Calliphoridae, del primero al último. |  |  |  |  |  |
+| 2 | Ordenar | Ordena los filtros que llevan a Cecidomyiidae, del primero al último. | `Cecidomyiidae.JPG` |  |  |  | ✅ |
+| 3 | Ordenar | Ordena los filtros que llevan a Ceratopogonidae (jejenes), del primero al último. | `Ceratopogonidae.JPG` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los filtros que llevan a Bibionidae (moscas negras I), del primero al último. | `Bibionidae.JPG` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los filtros que llevan a Sciaridae (moscas negras II), del primero al último. | `Sciaridae.JPG` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los filtros que llevan a Tipulidae (zancudos gigantescos), del primero al último. | `Tipulidae.JPG` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los filtros que llevan a Culicidae (zancudos), del primero al último. | `Culicidae.JPG` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los filtros que llevan a Psychodidae (moscas del baño), del primero al último. | `Psychodidae.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los filtros que llevan a Stratiomyidae (moscas soldado), del primero al último. | `Stratiomyidae.JPG` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los filtros que llevan a Tabanidae (tábanos), del primero al último. | `Tabanidae.JPG` |  |  |  | ✅ |
+| 11 | Ordenar | Ordena los filtros que llevan a Syrphidae, del primero al último. | `Syrphidae2.jpg` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los filtros que llevan a Asilidae (moscas ladronas), del primero al último. | `Asilidae2.jpg` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los filtros que llevan a Dolichopodidae, del primero al último. | `Dolichopodidae2.jpg` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los filtros que llevan a Tephritidae (verdaderas moscas de la fruta), del primero al último. | `Tephritidae.jpg` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los filtros que llevan a Lonchaeidae, del primero al último. | `Lonchaeidae.jpg` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los filtros que llevan a Richardiidae, del primero al último. | `Richardiidae.jpg` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los filtros que llevan a Phoridae (moscas jorobadas), del primero al último. | `Phoridae.jpg` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los filtros que llevan a Agromyzidae (moscas minadoras de hojas), del primero al último. | `Agromyzidae.JPG` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los filtros que llevan a Drosophilidae, del primero al último. | `Drosophilidae.JPG` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los filtros que llevan a Muscidae (moscas caseras), del primero al último. | `Muscidae.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los filtros que llevan a Anthomyiidae, del primero al último. | `Anthomyiidae.JPG` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los filtros que llevan a Tachinidae, del primero al último. | `Tachinidae.jpg` |  |  |  | ✅ |
+| 23 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. | `Sarcophagidae.JPG` |  |  |  | ✅ |
+| 24 | Ordenar | Ordena los filtros que llevan a Calliphoridae, del primero al último. | `Calliphoridae.jpg` |  |  |  | ✅ |
 
 ### Agro · Plagas fitófagas
 

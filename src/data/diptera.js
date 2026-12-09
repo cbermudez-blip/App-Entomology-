@@ -2434,6 +2434,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Cecidomyiidae.JPG",
+                alt: "Fotografía de un díptero de la familia Cecidomyiidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Cecidomyiidae, del primero al último.",
@@ -2447,6 +2451,10 @@ const COURSE = {
                 "Primero se confirma Nematocera por la antena y la pupa. Luego se nota el tamaño diminuto y, al final, el rasgo propio: las agallas que inducen en hojas y flores.",
             },
             {
+              image: {
+                src: "./images/Ceratopogonidae.JPG",
+                alt: "Fotografía de un díptero de la familia Ceratopogonidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Ceratopogonidae (jejenes), del primero al último.",
@@ -2460,6 +2468,10 @@ const COURSE = {
                 "Tras confirmar Nematocera se reconoce el tamaño de jején y, al final, las piezas bucales para flores tubulares, que hacen de Forcipomyia el polinizador del cacao.",
             },
             {
+              image: {
+                src: "./images/Bibionidae.JPG",
+                alt: "Fotografía de un díptero de la familia Bibionidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Bibionidae (moscas negras I), del primero al último.",
@@ -2473,6 +2485,10 @@ const COURSE = {
                 "El color negro reúne a Bibionidae y Sciaridae. Lo que decide es el ojo: redondeado y muy grande en Bibionidae, reniforme en Sciaridae.",
             },
             {
+              image: {
+                src: "./images/Sciaridae.JPG",
+                alt: "Fotografía de un díptero de la familia Sciaridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Sciaridae (moscas negras II), del primero al último.",
@@ -2486,6 +2502,10 @@ const COURSE = {
                 "Como Bibionidae, es una mosca negra. Se separa porque sus ojos reniformes casi se tocan por arriba y forman el puente ocular.",
             },
             {
+              image: {
+                src: "./images/Tipulidae.JPG",
+                alt: "Fotografía de un díptero de la familia Tipulidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tipulidae (zancudos gigantescos), del primero al último.",
@@ -2499,6 +2519,10 @@ const COURSE = {
                 "Primero el bloque, luego el aspecto general (patas larguísimas y quebradizas) y al final la sutura en 'V' del mesonoto.",
             },
             {
+              image: {
+                src: "./images/Culicidae.JPG",
+                alt: "Fotografía de un díptero de la familia Culicidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Culicidae (zancudos), del primero al último.",
@@ -2511,6 +2535,10 @@ const COURSE = {
                 "Una vez confirmado Nematocera, la probóscide alargada de punción y succión identifica a Culicidae.",
             },
             {
+              image: {
+                src: "./images/Psychodidae.jpg",
+                alt: "Fotografía de un díptero de la familia Psychodidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Psychodidae (moscas del baño), del primero al último.",
@@ -2524,6 +2552,10 @@ const COURSE = {
                 "Tras confirmar Nematocera se reconoce la mosquita pequeña y vellosa y, al final, su asociación con la alta humedad.",
             },
             {
+              image: {
+                src: "./images/Stratiomyidae.JPG",
+                alt: "Fotografía de un díptero de la familia Stratiomyidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Stratiomyidae (moscas soldado), del primero al último.",
@@ -2537,6 +2569,10 @@ const COURSE = {
                 "Antena corta, luego el grupo basal y su subgrupo A. La familia se reconoce por la celda discal poligonal del ala y por las fenestras transparentes del abdomen.",
             },
             {
+              image: {
+                src: "./images/Tabanidae.JPG",
+                alt: "Fotografía de un díptero de la familia Tabanidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tabanidae (tábanos), del primero al último.",
@@ -2550,6 +2586,10 @@ const COURSE = {
                 "Dentro del subgrupo A, el aparato bucal cortador-lameador es exclusivo de Tabanidae, junto con las alas infuscadas y los calípteros opacos.",
             },
             {
+              image: {
+                src: "./images/Syrphidae2.jpg",
+                alt: "Fotografía de un díptero de la familia Syrphidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Syrphidae, del primero al último.",
@@ -2564,6 +2604,10 @@ const COURSE = {
                 "El mimetismo con abejas y avispas orienta, pero el diagnóstico determinante es la vena spuria.",
             },
             {
+              image: {
+                src: "./images/Asilidae2.jpg",
+                alt: "Fotografía de un díptero de la familia Asilidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Asilidae (moscas ladronas), del primero al último.",
@@ -2577,6 +2621,10 @@ const COURSE = {
                 "En el subgrupo B (vértex hendido), Asilidae se reconoce por los ocelos prominentes y el místico. También tiene el pretarso con empodio setiforme.",
             },
             {
+              image: {
+                src: "./images/Dolichopodidae2.jpg",
+                alt: "Fotografía de un díptero de la familia Dolichopodidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Dolichopodidae, del primero al último.",
@@ -2591,6 +2639,10 @@ const COURSE = {
                 "También tiene el vértex hendido, pero se separa de Asilidae por el color metálico, las patas largas y el engrosamiento en la vena r-m.",
             },
             {
+              image: {
+                src: "./images/Tephritidae.jpg",
+                alt: "Fotografía de un díptero de la familia Tephritidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tephritidae (verdaderas moscas de la fruta), del primero al último.",
@@ -2605,6 +2657,10 @@ const COURSE = {
                 "Tras ubicar a Tephritoidea por el oviscapto alargado, Tephritidae se distingue de Lonchaeidae por sus alas infuscadas con bandas y su vena Sc acodada.",
             },
             {
+              image: {
+                src: "./images/Lonchaeidae.jpg",
+                alt: "Fotografía de un díptero de la familia Lonchaeidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Lonchaeidae, del primero al último.",
@@ -2619,6 +2675,10 @@ const COURSE = {
                 "A diferencia de Tephritidae, tiene las alas hialinas y un par de setas laterales en el primer segmento abdominal (urómero I).",
             },
             {
+              image: {
+                src: "./images/Richardiidae.jpg",
+                alt: "Fotografía de un díptero de la familia Richardiidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Richardiidae, del primero al último.",
@@ -2633,6 +2693,10 @@ const COURSE = {
                 "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña.",
             },
             {
+              image: {
+                src: "./images/Phoridae.jpg",
+                alt: "Fotografía de un díptero de la familia Phoridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Phoridae (moscas jorobadas), del primero al último.",
@@ -2647,6 +2711,10 @@ const COURSE = {
                 "Entre las moscas pequeñas, Phoridae se reconoce por el noto muy arqueado, el pedicelo antenal esférico que parece un segundo ojo y los fémures posteriores ensanchados.",
             },
             {
+              image: {
+                src: "./images/Agromyzidae.JPG",
+                alt: "Fotografía de un díptero de la familia Agromyzidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Agromyzidae (moscas minadoras de hojas), del primero al último.",
@@ -2661,6 +2729,10 @@ const COURSE = {
                 "Entre las moscas pequeñas, las setas postocelares divergentes, que se separan hacia afuera, identifican a Agromyzidae.",
             },
             {
+              image: {
+                src: "./images/Drosophilidae.JPG",
+                alt: "Fotografía de un díptero de la familia Drosophilidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Drosophilidae, del primero al último.",
@@ -2675,6 +2747,10 @@ const COURSE = {
                 "Sus setas postocelares convergen y se cruzan, al contrario de Agromyzidae, y tiene la arista antenal marcadamente plumosa.",
             },
             {
+              image: {
+                src: "./images/Muscidae.jpg",
+                alt: "Fotografía de un díptero de la familia Muscidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Muscidae (moscas caseras), del primero al último.",
@@ -2689,6 +2765,10 @@ const COURSE = {
                 "Con el meron desnudo hay dos opciones. Muscidae tiene el subescutelo plano y sin microquetas.",
             },
             {
+              image: {
+                src: "./images/Anthomyiidae.JPG",
+                alt: "Fotografía de un díptero de la familia Anthomyiidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Anthomyiidae, del primero al último.",
@@ -2703,6 +2783,10 @@ const COURSE = {
                 "Con el meron desnudo, Anthomyiidae se separa de Muscidae por las microquetas erectas del borde ventral del subescutelo.",
             },
             {
+              image: {
+                src: "./images/Tachinidae.jpg",
+                alt: "Fotografía de un díptero de la familia Tachinidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tachinidae, del primero al último.",
@@ -2718,6 +2802,10 @@ const COURSE = {
                 "Con el meron con setas, el subescutelo embombado como un cojín orienta hacia Tachinidae. Al final se comprueban la arista desnuda y las cerdas espiniformes.",
             },
             {
+              image: {
+                src: "./images/Sarcophagidae.JPG",
+                alt: "Fotografía de un díptero de la familia Sarcophagidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último.",
@@ -2732,6 +2820,10 @@ const COURSE = {
                 "Se avanza de lo más general a lo más específico: antena, pupa coarctata y arista, calípteros, meron y, al final, subescutelo y quetotaxia notopleural.",
             },
             {
+              image: {
+                src: "./images/Calliphoridae.jpg",
+                alt: "Fotografía de un díptero de la familia Calliphoridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Calliphoridae, del primero al último.",
