@@ -2414,6 +2414,340 @@ const COURSE = {
           ],
         },
         // ----------------------------------------------------------------
+        // 5b. Identificación: un ejercicio de ordenar los filtros por cada familia.
+        // ----------------------------------------------------------------
+        {
+          id: "fam-identificacion",
+          title: "Identificación",
+          icon: "🔎",
+          exercises: [
+            {
+              type: "info",
+              title: "Cómo se identifica una familia",
+              bullets: [
+                "Se avanza de lo más general a lo más específico: cada filtro descarta un bloque hasta llegar a la familia.",
+                "1. Antena: más de 6 a 7 segmentos, Nematocera; corta, con arista o estilo, Brachycera.",
+                "2. En Brachycera, la antena con espina o estilo y las larvas con ganchos bucales indican Brachycera basal: subgrupo A (caracteres especiales) o subgrupo B (vértex hendido). Con pupa coarctata y arista es Cyclorrhapha.",
+                "3. En Cyclorrhapha, los halterios libres indican Acalyptratae y los calípteros opacos, Calyptratae.",
+                "4. En Calyptratae se revisa el meron (desnudo o con hilera de setas) y después el subescutelo y la quetotaxia.",
+                "Cada pregunta pide ordenar esos filtros, del primero al último, hasta llegar a una familia.",
+              ],
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Cecidomyiidae, del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Insectos de tamaño diminuto",
+                "Agallas foliares o florales por hiperplasia e hipertrofia: Cecidomyiidae",
+              ],
+              explanation:
+                "Primero se confirma Nematocera por la antena y la pupa. Luego se nota el tamaño diminuto y, al final, el rasgo propio: las agallas que inducen en hojas y flores.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Ceratopogonidae (jejenes), del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Jejenes diminutos",
+                "Piezas bucales adaptadas a flores tubulares pequeñas (polinizador del cacao): Ceratopogonidae",
+              ],
+              explanation:
+                "Tras confirmar Nematocera se reconoce el tamaño de jején y, al final, las piezas bucales para flores tubulares, que hacen de Forcipomyia el polinizador del cacao.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Bibionidae (moscas negras I), del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Cuerpo y alas totalmente negros",
+                "Ojos redondeados que abarcan casi toda la cabeza: Bibionidae",
+              ],
+              explanation:
+                "El color negro reúne a Bibionidae y Sciaridae. Lo que decide es el ojo: redondeado y muy grande en Bibionidae, reniforme en Sciaridae.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Sciaridae (moscas negras II), del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Moscas negras de antenas largas y delgadas",
+                "Ojos reniformes casi unidos por arriba, con puente ocular: Sciaridae",
+              ],
+              explanation:
+                "Como Bibionidae, es una mosca negra. Se separa porque sus ojos reniformes casi se tocan por arriba y forman el puente ocular.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tipulidae (zancudos gigantescos), del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Zancudos gigantescos de patas muy largas y quebradizas",
+                "Sutura transversal en forma de 'V' en el mesonoto: Tipulidae",
+              ],
+              explanation:
+                "Primero el bloque, luego el aspecto general (patas larguísimas y quebradizas) y al final la sutura en 'V' del mesonoto.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Culicidae (zancudos), del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Zancudos con probóscide alargada, adaptada a la punción y la succión: Culicidae",
+              ],
+              explanation:
+                "Una vez confirmado Nematocera, la probóscide alargada de punción y succión identifica a Culicidae.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Psychodidae (moscas del baño), del primero al último.",
+              items: [
+                "Antenas con más de 6 a 7 segmentos: Nematocera",
+                "Pupa obtecta y larva eucéfala: se confirma Nematocera",
+                "Mosquitas muy pequeñas y vellosas",
+                "Asociadas a la alta humedad, las «moscas del baño»: Psychodidae",
+              ],
+              explanation:
+                "Tras confirmar Nematocera se reconoce la mosquita pequeña y vellosa y, al final, su asociación con la alta humedad.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Stratiomyidae (moscas soldado), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
+                "Caracteres especiales: subgrupo A de los Brachycera basales",
+                "Celda discal poligonal redondeada y fenestras abdominales transparentes: Stratiomyidae",
+              ],
+              explanation:
+                "Antena corta, luego el grupo basal y su subgrupo A. La familia se reconoce por la celda discal poligonal del ala y por las fenestras transparentes del abdomen.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tabanidae (tábanos), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
+                "Caracteres especiales: subgrupo A de los Brachycera basales",
+                "Alas infuscadas, calípteros desarrollados y aparato bucal cortador-lameador: Tabanidae",
+              ],
+              explanation:
+                "Dentro del subgrupo A, el aparato bucal cortador-lameador es exclusivo de Tabanidae, junto con las alas infuscadas y los calípteros opacos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Syrphidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
+                "Caracteres especiales: subgrupo A de los Brachycera basales",
+                "Mimetismo con abejas y avispas, vuelo suspendido y cara prolongada",
+                "Vena spuria que cruza la transversal r-m sin alcanzar el margen: Syrphidae",
+              ],
+              explanation:
+                "El mimetismo con abejas y avispas orienta, pero el diagnóstico determinante es la vena spuria.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Asilidae (moscas ladronas), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
+                "Vértex profundamente hendido: subgrupo B de los Brachycera basales",
+                "Ocelos sobre una elevación y «bigote» de cerdas rígidas en la cara, el místico: Asilidae",
+              ],
+              explanation:
+                "En el subgrupo B (vértex hendido), Asilidae se reconoce por los ocelos prominentes y el místico. También tiene el pretarso con empodio setiforme.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Dolichopodidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
+                "Vértex profundamente hendido: subgrupo B de los Brachycera basales",
+                "Moscas pequeñas verdes o bronce metálico, de patas largas y esbeltas",
+                "Alas manchadas y engrosamiento en la unión de la vena r-m: Dolichopodidae",
+              ],
+              explanation:
+                "También tiene el vértex hendido, pero se separa de Asilidae por el color metálico, las patas largas y el engrosamiento en la vena r-m.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tephritidae (verdaderas moscas de la fruta), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Halterios libres, sin calípteros opacos: Acalyptratae",
+                "Moscas carpófagas de oviscapto alargado: Tephritoidea",
+                "Alas infuscadas con bandas y vena Sc doblada a 90° hacia la costa: Tephritidae",
+              ],
+              explanation:
+                "Tras ubicar a Tephritoidea por el oviscapto alargado, Tephritidae se distingue de Lonchaeidae por sus alas infuscadas con bandas y su vena Sc acodada.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Lonchaeidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Halterios libres, sin calípteros opacos: Acalyptratae",
+                "Moscas carpófagas de oviscapto alargado: Tephritoidea",
+                "Alas hialinas, cuerpo oscuro metalizado y un par de setas laterales en el primer urómero: Lonchaeidae",
+              ],
+              explanation:
+                "A diferencia de Tephritidae, tiene las alas hialinas y un par de setas laterales en el primer segmento abdominal (urómero I).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Richardiidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Halterios libres, sin calípteros opacos: Acalyptratae",
+                "Moscas carpófagas de oviscapto alargado: Tephritoidea",
+                "Carpófaga asociada a flores y frutos de piña: Richardiidae",
+              ],
+              explanation:
+                "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Phoridae (moscas jorobadas), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Halterios libres, sin calípteros opacos: Acalyptratae",
+                "Moscas pequeñas: subgrupo B de los Acalyptratae",
+                "Noto jorobado, pedicelo antenal esférico y fémures posteriores ensanchados: Phoridae",
+              ],
+              explanation:
+                "Entre las moscas pequeñas, Phoridae se reconoce por el noto muy arqueado, el pedicelo antenal esférico que parece un segundo ojo y los fémures posteriores ensanchados.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Agromyzidae (moscas minadoras de hojas), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Halterios libres, sin calípteros opacos: Acalyptratae",
+                "Moscas pequeñas: subgrupo B de los Acalyptratae",
+                "Moscas diminutas con setas postocelares divergentes: Agromyzidae",
+              ],
+              explanation:
+                "Entre las moscas pequeñas, las setas postocelares divergentes, que se separan hacia afuera, identifican a Agromyzidae.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Drosophilidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Halterios libres, sin calípteros opacos: Acalyptratae",
+                "Moscas pequeñas: subgrupo B de los Acalyptratae",
+                "Setas postocelares convergentes, que se cruzan, y arista plumosa: Drosophilidae",
+              ],
+              explanation:
+                "Sus setas postocelares convergen y se cruzan, al contrario de Agromyzidae, y tiene la arista antenal marcadamente plumosa.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Muscidae (moscas caseras), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron desnudo",
+                "Subescutelo plano y sin microquetas: Muscidae",
+              ],
+              explanation:
+                "Con el meron desnudo hay dos opciones. Muscidae tiene el subescutelo plano y sin microquetas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Anthomyiidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron desnudo",
+                "Subescutelo con microquetas erectas en el borde ventral: Anthomyiidae",
+              ],
+              explanation:
+                "Con el meron desnudo, Anthomyiidae se separa de Muscidae por las microquetas erectas del borde ventral del subescutelo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tachinidae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron con hilera de setas rígidas",
+                "Subescutelo convexo y embombado",
+                "Arista desnuda y cerdas espiniformes: Tachinidae",
+              ],
+              explanation:
+                "Con el meron con setas, el subescutelo embombado como un cojín orienta hacia Tachinidae. Al final se comprueban la arista desnuda y las cerdas espiniformes.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron con hilera de setas rígidas",
+                "Subescutelo plano y 4 setas notopleurales: Sarcophagidae",
+              ],
+              explanation:
+                "Se avanza de lo más general a lo más específico: antena, pupa coarctata y arista, calípteros, meron y, al final, subescutelo y quetotaxia notopleural.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Calliphoridae, del primero al último.",
+              items: [
+                "Antenas cortas con arista o estilo: Brachycera",
+                "Pupa coarctata y arista: Cyclorrhapha",
+                "Calípteros opacos sobre los halterios: Calyptratae",
+                "Meron con hilera de setas rígidas",
+                "Subescutelo plano, cuerpo verde o azul metálico y 2 o 3 setas notopleurales: Calliphoridae",
+              ],
+              explanation:
+                "Como Sarcophagidae, tiene el subescutelo plano y el meron con setas. Se separa por el cuerpo verde o azul metálico y por tener 2 o 3 setas notopleurales.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
         // 6. Importancia económica y hábitos alimentarios (agro), en tres módulos:
         //    plagas fitófagas, benéficos (MIP) y pecuarios y sanitarios.
         // 6a. Plagas fitófagas

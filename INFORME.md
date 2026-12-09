@@ -80,7 +80,9 @@ Nematocera (antenas largas), Brachycera basal (antenas cortas, con caracteres
 especiales o vértex hendido), Acalyptratae (halterios libres) y Calyptratae
 (calípteros opacos, que se separan por el meron y el subescutelo). Una lección
 presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
-lección con las familias, sus caracteres diagnósticos y sus hábitos. Tres módulos finales
+lección con las familias, sus caracteres diagnósticos y sus hábitos. Una lección de
+Identificación pide ordenar los filtros, del primero al último, que llevan a cada una de
+las 23 familias de esos bloques. Tres módulos finales
 recorren la **importancia económica** de las familias en el agro, con sus **hábitos
 alimentarios** y géneros representativos: plagas fitófagas, benéficos en el manejo
 integrado de plagas (parasitoides, depredadores y polinizadores) y familias de impacto
