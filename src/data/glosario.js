@@ -2037,13 +2037,13 @@
     [
       "Naucoridae",
       C.HTF,
-      "Familia de Nepomorpha mencionada en la clase sin más caracteres diferenciales.",
+      "Familia de Nepomorpha que comparte los caracteres generales del infraorden. A diferencia de Nepidae, no tiene sifón respiratorio caudal en la lámina de la presentación. No hay otros caracteres escritos que la separen de Belostomatidae o Gelastocoridae.",
       [],
     ],
     [
       "Nepidae",
       C.HTF,
-      "Familia de Nepomorpha con sifón respiratorio caudal.",
+      "Familia de Nepomorpha con sifón respiratorio caudal, que la separa de Naucoridae.",
       [],
     ],
     [
@@ -2067,7 +2067,7 @@
     [
       "Saldidae",
       C.HTF,
-      "Familia de Leptopodomorpha: chinches corredoras de zonas húmedas y riberas, depredadoras.",
+      "Familia de Leptopodomorpha: chinches corredoras de zonas húmedas y riberas, depredadoras. En la clase se mencionó como depredador típico de zonas húmedas, sin importancia agrícola relevante.",
       [],
     ],
     [

@@ -3660,7 +3660,7 @@ const COURSE = {
                 "Sifón respiratorio caudal: Nepidae",
               ],
               explanation:
-                "Dentro de Nepomorpha, el sifón respiratorio caudal identifica a Nepidae.",
+                "Dentro de Nepomorpha, el sifón respiratorio caudal identifica a Nepidae. Naucoridae, que comparte los caracteres generales del infraorden, no lo tiene en la lámina de la presentación.",
             },
             {
               type: "order",
