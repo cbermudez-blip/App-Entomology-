@@ -3363,6 +3363,10 @@ const COURSE = {
               ],
             },
             {
+              image: {
+                src: "./images/Thyreocoridae.png",
+                alt: "Fotografía de la familia Thyreocoridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Thyreocoridae, del primero al último.",
@@ -3377,6 +3381,10 @@ const COURSE = {
                 "El escutelo muy grande lo comparte con Scutelleridae. Thyreocoridae se separa por ser diminuta, aplanada y de color negro, sin espinas tibiales fuertes.",
             },
             {
+              image: {
+                src: "./images/Cydnidae.jpg",
+                alt: "Fotografía de la familia Cydnidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Cydnidae, del primero al último.",
@@ -3391,6 +3399,10 @@ const COURSE = {
                 "Con la fórmula 5–4, el escutelo triangular que llega hasta la base de la membrana orienta hacia Cydnidae. Se confirma por la coloración oscura y las tibias muy espinosas, parecidas a las de una cucaracha. Cyrtomenus bergi es plaga subterránea en raíces de yuca y espárragos.",
             },
             {
+              image: {
+                src: "./images/Scutelleridae.jpg",
+                alt: "Fotografía de la familia Scutelleridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Scutelleridae, del primero al último.",
@@ -3405,6 +3417,10 @@ const COURSE = {
                 "Comparte con Thyreocoridae el escutelo muy grande. Scutelleridae se separa por sus colores variados y manchas, su cuerpo distendido («gordito») y su tamaño de 1 cm o más.",
             },
             {
+              image: {
+                src: "./images/Pentatomidae.jpg",
+                alt: "Fotografía de la familia Pentatomidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Pentatomidae, del primero al último.",
@@ -3418,6 +3434,10 @@ const COURSE = {
                 "El escutelo triangular mediano, que no cubre todo el abdomen, caracteriza a Pentatomidae. La familia reúne hábitos opuestos: fitófagos plaga de cacao y frutales (Antiteuchus tripterus, A. nigricans y A. mixtus) y la subfamilia depredadora Asopinae.",
             },
             {
+              image: {
+                src: "./images/Blissidae.jpg",
+                alt: "Fotografía de la familia Blissidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Blissidae, del primero al último.",
@@ -3432,6 +3452,10 @@ const COURSE = {
                 "Con la fórmula 4–4 se cuentan las venas de la membrana: pocas (4 a 5) indican Lygaeoidea. Blissidae tiene las alas cortas y es pequeña. Blissus leucopterus es plaga de pastos, sorgo, maíz y arroz.",
             },
             {
+              image: {
+                src: "./images/Geocoridae.png",
+                alt: "Fotografía de la familia Geocoridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Geocoridae, del primero al último.",
@@ -3446,6 +3470,10 @@ const COURSE = {
                 "Dentro de Lygaeoidea, los ojos pedunculados que sobresalen identifican a Geocoridae. Es depredadora (Geocoris spp.).",
             },
             {
+              image: {
+                src: "./images/Lygaeidae.png",
+                alt: "Fotografía de la familia Lygaeidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Lygaeidae, del primero al último.",
@@ -3474,6 +3502,16 @@ const COURSE = {
               ],
             },
             {
+              images: [
+                {
+                  src: "./images/Coreidae.png",
+                  alt: "Fotografía 1 de 2 de la familia Coreidae.",
+                },
+                {
+                  src: "./images/Coreidae2.png",
+                  alt: "Fotografía 2 de 2 de la familia Coreidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Coreidae, del primero al último.",
@@ -3490,6 +3528,10 @@ const COURSE = {
                 "Con 8 o más venas y ocelos presentes se llega a Coreoidea. Coreidae tiene la cabeza mucho más pequeña que el cuerpo, que es distendido, con un declive pronunciado desde el escutelo hacia el pronoto y la cabeza (un «rodadero») y con frecuencia patas «oleadas». Ataca con fuerza la granadilla: Anisosceles gradadia se alimenta de su fruto.",
             },
             {
+              image: {
+                src: "./images/Alydidae.png",
+                alt: "Fotografía de la familia Alydidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Alydidae, del primero al último.",
@@ -3506,6 +3548,16 @@ const COURSE = {
                 "Dentro de Coreoidea, Alydidae tiene la cabeza casi del ancho del cuerpo, que es muy deprimido, de perfil recto y con patas largas y delgadas, sin expansiones foliáceas. Se asocia al arroz (Leptocorisa spp.), a diferencia de Coreidae, que ataca la granadilla.",
             },
             {
+              images: [
+                {
+                  src: "./images/Pyrrhocoridae.png",
+                  alt: "Fotografía 1 de 2 de la familia Pyrrhocoridae.",
+                },
+                {
+                  src: "./images/Pyrrhocoridae1.png",
+                  alt: "Fotografía 2 de 2 de la familia Pyrrhocoridae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Pyrrhocoridae, del primero al último.",
@@ -3521,6 +3573,10 @@ const COURSE = {
                 "Primero se cuentan las venas de la membrana y luego se revisan los ocelos: ausentes indican Pyrrhocoroidea. Pyrrhocoridae suele tener una banda blanca tipo collar. Incluye al manchador del algodón (Dysdercus spp.).",
             },
             {
+              image: {
+                src: "./images/Largidae.png",
+                alt: "Fotografía de la familia Largidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Largidae, del primero al último.",
@@ -3536,6 +3592,10 @@ const COURSE = {
                 "Como Pyrrhocoridae, no tiene ocelos. Se separa por su cuerpo robusto, los ojos protuberantes y el pronoto sin borde lateral. Las hembras tienen una abertura en la base del sexto urosternito.",
             },
             {
+              image: {
+                src: "./images/Miridae.png",
+                alt: "Fotografía de la familia Miridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Miridae, del primero al último.",
@@ -3550,6 +3610,10 @@ const COURSE = {
                 "El cúneo marcado por la muesca cuneal es inequívoco de Miridae. Los ocelos solo están presentes en la subfamilia Isometopinae. Monalonion spp. ataca las mazorcas de cacao, y Collaria spp. es plaga de pastos.",
             },
             {
+              image: {
+                src: "./images/Anthocoridae.png",
+                alt: "Fotografía de la familia Anthocoridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Anthocoridae, del primero al último.",
@@ -3563,6 +3627,10 @@ const COURSE = {
                 "Anthocoridae también tiene cúneo, pero se separa de Miridae porque su labio tiene 3 segmentos, tiene ocelos y no tiene celdas en la membrana. Orius sp. es una chinche depredadora pequeña.",
             },
             {
+              image: {
+                src: "./images/Nabidae.png",
+                alt: "Fotografía de la familia Nabidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Nabidae, del primero al último.",
@@ -3575,6 +3643,10 @@ const COURSE = {
                 "El material del curso no da caracteres morfológicos propios de Nabidae. Solo destaca su hábito depredador: Nabis sp. regula de forma natural a Collaria spp. en las pasturas.",
             },
             {
+              image: {
+                src: "./images/Tingidae.png",
+                alt: "Fotografía de la familia Tingidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tingidae (chinches de encaje), del primero al último.",
@@ -3588,6 +3660,16 @@ const COURSE = {
                 "La esculturación reticulada, como un encaje, identifica a Tingidae. Dejan circulitos negros de excremento, parte de su fenotipo extendido. Incluye Corythucha gossypii, Leptopharsa gibbicarina (palma), Dyctila monotropidia (nogal cafetero) y Gargaphia spp. (Fabaceae).",
             },
             {
+              images: [
+                {
+                  src: "./images/Reduviidae.png",
+                  alt: "Fotografía 1 de 2 de la familia Reduviidae.",
+                },
+                {
+                  src: "./images/Reduviidae2.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Reduviidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Reduviidae, del primero al último.",
@@ -3602,6 +3684,10 @@ const COURSE = {
                 "La fórmula 4–3 (probóscide de solo 3 segmentos) orienta hacia Reduviidae. Se confirma por la cabeza en diamante con su «cuellito» y el sulco prosternal. Incluye depredadores benéficos (Zelus spp.) y hematófagos que transmiten Trypanosoma, causante del mal de Chagas (Rhodnius prolixus y Triatoma spp.).",
             },
             {
+              image: {
+                src: "./images/Cimicidae.png",
+                alt: "Fotografía de la familia Cimicidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Cimicidae (chinche de la cama), del primero al último.",
@@ -3615,6 +3701,10 @@ const COURSE = {
                 "Cimicidae es ectoparásita hematófaga de alas vestigiales. Su representante es la chinche de la cama, Cimex lectularius.",
             },
             {
+              image: {
+                src: "./images/Leptopodomorpha.png",
+                alt: "Fotografía del infraorden Leptopodomorpha.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último.",
@@ -3627,6 +3717,10 @@ const COURSE = {
                 "Leptopodomorpha reúne chinches corredoras y depredadoras de zonas húmedas y riberas: Saldidae y Leptopodidae. El material del curso no da caracteres para separar las dos familias.",
             },
             {
+              image: {
+                src: "./images/Dipsocoromorpha.png",
+                alt: "Fotografía del infraorden Dipsocoromorpha.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último.",
@@ -3639,6 +3733,10 @@ const COURSE = {
                 "Las Dipsocoromorpha son diminutas y se reconocen por la antena larga en forma de látigo con vellosidades largas. Comprenden Ceratocombidae, Dipsocoridae y Schizopteridae.",
             },
             {
+              image: {
+                src: "./images/Notonectidae.png",
+                alt: "Fotografía de la familia Notonectidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Notonectidae, del primero al último.",
@@ -3652,6 +3750,10 @@ const COURSE = {
                 "Notonectidae es más grande que Corixidae y nada de espaldas. Su notum es claro y su esternón oscuro, al contrario de Corixidae.",
             },
             {
+              image: {
+                src: "./images/Corixidae.jpg",
+                alt: "Fotografía de la familia Corixidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Corixidae, del primero al último.",
@@ -3665,6 +3767,10 @@ const COURSE = {
                 "Corixidae y Notonectidae son Nepomorpha. Corixidae es más pequeña y tiene las patas anteriores en forma de cuchara, el notum oscuro y el esternón claro.",
             },
             {
+              image: {
+                src: "./images/Nepidae.png",
+                alt: "Fotografía de la familia Nepidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Nepidae, del primero al último.",
@@ -3677,6 +3783,10 @@ const COURSE = {
                 "Dentro de Nepomorpha, el sifón respiratorio caudal identifica a Nepidae. Naucoridae, que comparte los caracteres generales del infraorden, no lo tiene en la lámina de la presentación.",
             },
             {
+              image: {
+                src: "./images/Belostomatidae.png",
+                alt: "Fotografía de la familia Belostomatidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Belostomatidae (cucarachas de agua), del primero al último.",
@@ -3690,6 +3800,10 @@ const COURSE = {
                 "Belostomatidae son las «cucarachas de agua», de 10 a 15 cm. Capturan vertebrados pequeños y cargan los huevos sobre el dorso.",
             },
             {
+              image: {
+                src: "./images/Gelastocoridae.jpg",
+                alt: "Fotografía de la familia Gelastocoridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Gelastocoridae, del primero al último.",
@@ -3702,6 +3816,10 @@ const COURSE = {
                 "Gelastocoridae se reconoce por su aspecto de rana, su salto y sus ojos muy protuberantes.",
             },
             {
+              image: {
+                src: "./images/Gerridae.png",
+                alt: "Fotografía de la familia Gerridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Gerridae (patinadores), del primero al último.",

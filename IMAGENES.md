@@ -380,32 +380,35 @@ _4 tarjetas de repaso y 25 preguntas._
 | 1 | Tarjeta | Heteroptera: caracteres que unen al suborden |  |  |  | — |  |
 | 2 | Tarjeta | Los cuatro grupos de Heteroptera |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica una familia de Heteroptera |  |  |  | — |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Thyreocoridae, del primero al último. |  |  |  |  |  |
-| 5 | Ordenar | Ordena los filtros que llevan a Cydnidae, del primero al último. |  |  |  |  |  |
-| 6 | Ordenar | Ordena los filtros que llevan a Scutelleridae, del primero al último. |  |  |  |  |  |
-| 7 | Ordenar | Ordena los filtros que llevan a Pentatomidae, del primero al último. |  |  |  |  |  |
-| 8 | Ordenar | Ordena los filtros que llevan a Blissidae, del primero al último. |  |  |  |  |  |
-| 9 | Ordenar | Ordena los filtros que llevan a Geocoridae, del primero al último. |  |  |  |  |  |
-| 10 | Ordenar | Ordena los filtros que llevan a Lygaeidae, del primero al último. |  |  |  |  |  |
+| 4 | Ordenar | Ordena los filtros que llevan a Thyreocoridae, del primero al último. | `Thyreocoridae.png` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los filtros que llevan a Cydnidae, del primero al último. | `Cydnidae.jpg` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los filtros que llevan a Scutelleridae, del primero al último. | `Scutelleridae.jpg` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los filtros que llevan a Pentatomidae, del primero al último. | `Pentatomidae.jpg` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los filtros que llevan a Blissidae, del primero al último. | `Blissidae.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los filtros que llevan a Geocoridae, del primero al último. | `Geocoridae.png` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los filtros que llevan a Lygaeidae, del primero al último. | `Lygaeidae.png` |  |  |  | ✅ |
 | 11 | Tarjeta | Coreidae frente a Alydidae |  |  |  | — |  |
-| 12 | Ordenar | Ordena los filtros que llevan a Coreidae, del primero al último. |  |  |  |  |  |
-| 13 | Ordenar | Ordena los filtros que llevan a Alydidae, del primero al último. |  |  |  |  |  |
-| 14 | Ordenar | Ordena los filtros que llevan a Pyrrhocoridae, del primero al último. |  |  |  |  |  |
-| 15 | Ordenar | Ordena los filtros que llevan a Largidae, del primero al último. |  |  |  |  |  |
-| 16 | Ordenar | Ordena los filtros que llevan a Miridae, del primero al último. |  |  |  |  |  |
-| 17 | Ordenar | Ordena los filtros que llevan a Anthocoridae, del primero al último. |  |  |  |  |  |
-| 18 | Ordenar | Ordena los filtros que llevan a Nabidae, del primero al último. |  |  |  |  |  |
-| 19 | Ordenar | Ordena los filtros que llevan a Tingidae (chinches de encaje), del primero al último. |  |  |  |  |  |
-| 20 | Ordenar | Ordena los filtros que llevan a Reduviidae, del primero al último. |  |  |  |  |  |
-| 21 | Ordenar | Ordena los filtros que llevan a Cimicidae (chinche de la cama), del primero al último. |  |  |  |  |  |
-| 22 | Ordenar | Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último. |  |  |  |  |  |
-| 23 | Ordenar | Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último. |  |  |  |  |  |
-| 24 | Ordenar | Ordena los filtros que llevan a Notonectidae, del primero al último. |  |  |  |  |  |
-| 25 | Ordenar | Ordena los filtros que llevan a Corixidae, del primero al último. |  |  |  |  |  |
-| 26 | Ordenar | Ordena los filtros que llevan a Nepidae, del primero al último. |  |  |  |  |  |
-| 27 | Ordenar | Ordena los filtros que llevan a Belostomatidae (cucarachas de agua), del primero al último. |  |  |  |  |  |
-| 28 | Ordenar | Ordena los filtros que llevan a Gelastocoridae, del primero al último. |  |  |  |  |  |
-| 29 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. |  |  |  |  |  |
+| 12 | Ordenar | Ordena los filtros que llevan a Coreidae, del primero al último. | `Coreidae.png` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los filtros que llevan a Coreidae, del primero al último. | `Coreidae2.png` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los filtros que llevan a Alydidae, del primero al último. | `Alydidae.png` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los filtros que llevan a Pyrrhocoridae, del primero al último. | `Pyrrhocoridae.png` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los filtros que llevan a Pyrrhocoridae, del primero al último. | `Pyrrhocoridae1.png` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los filtros que llevan a Largidae, del primero al último. | `Largidae.png` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los filtros que llevan a Miridae, del primero al último. | `Miridae.png` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los filtros que llevan a Anthocoridae, del primero al último. | `Anthocoridae.png` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los filtros que llevan a Nabidae, del primero al último. | `Nabidae.png` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los filtros que llevan a Tingidae (chinches de encaje), del primero al último. | `Tingidae.png` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los filtros que llevan a Reduviidae, del primero al último. | `Reduviidae.png` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los filtros que llevan a Reduviidae, del primero al último. | `Reduviidae2.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los filtros que llevan a Cimicidae (chinche de la cama), del primero al último. | `Cimicidae.png` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último. | `Leptopodomorpha.png` |  |  |  | ✅ |
+| 23 | Ordenar | Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último. | `Dipsocoromorpha.png` |  |  |  | ✅ |
+| 24 | Ordenar | Ordena los filtros que llevan a Notonectidae, del primero al último. | `Notonectidae.png` |  |  |  | ✅ |
+| 25 | Ordenar | Ordena los filtros que llevan a Corixidae, del primero al último. | `Corixidae.jpg` |  |  |  | ✅ |
+| 26 | Ordenar | Ordena los filtros que llevan a Nepidae, del primero al último. | `Nepidae.png` |  |  |  | ✅ |
+| 27 | Ordenar | Ordena los filtros que llevan a Belostomatidae (cucarachas de agua), del primero al último. | `Belostomatidae.png` |  |  |  | ✅ |
+| 28 | Ordenar | Ordena los filtros que llevan a Gelastocoridae, del primero al último. | `Gelastocoridae.jpg` |  |  |  | ✅ |
+| 29 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. | `Gerridae.png` |  |  |  | ✅ |
 
 ## Hymenoptera
 
