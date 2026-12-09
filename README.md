@@ -27,6 +27,10 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   una lección de Identificación (ordenar los filtros que llevan a cada una de las 23 familias)
   y tres módulos sobre la importancia económica y los hábitos alimentarios de las
   familias en el agro (plagas fitófagas, benéficos y familias pecuarias o sanitarias).
+  Una cuarta sección, _Heteroptera_, tiene una lección de Identificación, basada en
+  `Presentación_Hemiptera.pdf` y en la clase del 17 de noviembre de 2026: ordenar los
+  filtros (infraorden, fórmula antena–probóscide, superfamilia y familia) que llevan a
+  cada familia o infraorden.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin

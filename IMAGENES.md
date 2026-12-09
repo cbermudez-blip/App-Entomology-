@@ -368,3 +368,40 @@ _1 tarjeta de repaso y 4 preguntas._
 | 3 | Opción múltiple | ¿Por qué las hembras de Tabanidae deben ingerir sangre de vertebrados? |  |  |  |  |  |
 | 4 | Opción múltiple | Las miasis traumáticas («gusaneras») en las heridas del ganado las causa, sobre todo, la familia: |  |  |  |  |  |
 | 5 | Completar | Los Culicidae son zancudos hematófagos y vectores […] de enfermedades en hatos y comunidades rurales. |  |  |  |  |  |
+
+## Heteroptera
+
+### Identificación
+
+_3 tarjetas de repaso y 25 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Heteroptera: caracteres que unen al suborden |  |  |  | — |  |
+| 2 | Tarjeta | Los cuatro grupos de Heteroptera |  |  |  | — |  |
+| 3 | Tarjeta | Cómo se identifica una familia de Heteroptera |  |  |  | — |  |
+| 4 | Ordenar | Ordena los filtros que llevan a Cydnidae, del primero al último. |  |  |  |  |  |
+| 5 | Ordenar | Ordena los filtros que llevan a Thyreocoridae, del primero al último. |  |  |  |  |  |
+| 6 | Ordenar | Ordena los filtros que llevan a Scutelleridae, del primero al último. |  |  |  |  |  |
+| 7 | Ordenar | Ordena los filtros que llevan a Pentatomidae, del primero al último. |  |  |  |  |  |
+| 8 | Ordenar | Ordena los filtros que llevan a Blissidae, del primero al último. |  |  |  |  |  |
+| 9 | Ordenar | Ordena los filtros que llevan a Geocoridae, del primero al último. |  |  |  |  |  |
+| 10 | Ordenar | Ordena los filtros que llevan a Lygaeidae, del primero al último. |  |  |  |  |  |
+| 11 | Ordenar | Ordena los filtros que llevan a Pyrrhocoridae, del primero al último. |  |  |  |  |  |
+| 12 | Ordenar | Ordena los filtros que llevan a Largidae, del primero al último. |  |  |  |  |  |
+| 13 | Ordenar | Ordena los filtros que llevan a Coreidae, del primero al último. |  |  |  |  |  |
+| 14 | Ordenar | Ordena los filtros que llevan a Alydidae, del primero al último. |  |  |  |  |  |
+| 15 | Ordenar | Ordena los filtros que llevan a Miridae, del primero al último. |  |  |  |  |  |
+| 16 | Ordenar | Ordena los filtros que llevan a Anthocoridae, del primero al último. |  |  |  |  |  |
+| 17 | Ordenar | Ordena los filtros que llevan a Nabidae, del primero al último. |  |  |  |  |  |
+| 18 | Ordenar | Ordena los filtros que llevan a Tingidae (chinches de encaje), del primero al último. |  |  |  |  |  |
+| 19 | Ordenar | Ordena los filtros que llevan a Cimicidae (chinche de la cama), del primero al último. |  |  |  |  |  |
+| 20 | Ordenar | Ordena los filtros que llevan a Reduviidae, del primero al último. |  |  |  |  |  |
+| 21 | Ordenar | Ordena los filtros que llevan a Corixidae, del primero al último. |  |  |  |  |  |
+| 22 | Ordenar | Ordena los filtros que llevan a Notonectidae, del primero al último. |  |  |  |  |  |
+| 23 | Ordenar | Ordena los filtros que llevan a Belostomatidae (cucarachas de agua), del primero al último. |  |  |  |  |  |
+| 24 | Ordenar | Ordena los filtros que llevan a Gelastocoridae, del primero al último. |  |  |  |  |  |
+| 25 | Ordenar | Ordena los filtros que llevan a Nepidae, del primero al último. |  |  |  |  |  |
+| 26 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. |  |  |  |  |  |
+| 27 | Ordenar | Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último. |  |  |  |  |  |
+| 28 | Ordenar | Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último. |  |  |  |  |  |

@@ -2,6 +2,7 @@
   const { useState, useEffect, useRef, useCallback } = React;
   const UNITS = window.COURSE.units;
   const ALL_LESSONS = UNITS.flatMap((u) => u.lessons);
+  const LESSON_LABEL = UNITS.flatMap((u) => u.lessons.map((l) => ALL_LESSONS.filter((x) => x.title === l.title).length > 1 ? l.title + " · " + u.title : l.title));
   const UNIT_START = UNITS.map((_, k) => UNITS.slice(0, k).reduce((n, u) => n + u.lessons.length, 0));
   const GLOSSARY = window.GLOSSARY || [];
   const GLOSSARY_CATEGORIES = window.GLOSSARY_CATEGORIES || [];
@@ -365,10 +366,10 @@
         key: i,
         className: "chip small",
         onClick: () => onOpenLesson(i)
-      }, ALL_LESSONS[i].title) : /* @__PURE__ */ React.createElement("span", {
+      }, LESSON_LABEL[i]) : /* @__PURE__ */ React.createElement("span", {
         key: i,
         className: "chip small static"
-      }, ALL_LESSONS[i].title));
+      }, LESSON_LABEL[i]));
     }
     return /* @__PURE__ */ React.createElement("div", {
       className: "glossary"

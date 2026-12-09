@@ -10,6 +10,15 @@
   const UNITS = window.COURSE.units;
   // Lista plana de lecciones, en el orden del mapa.
   const ALL_LESSONS = UNITS.flatMap((u) => u.lessons);
+  // Nombre de cada lección para los chips del glosario. Si dos lecciones tienen
+  // el mismo título (p. ej. «Identificación»), se añade el nombre de la sección.
+  const LESSON_LABEL = UNITS.flatMap((u) =>
+    u.lessons.map((l) =>
+      ALL_LESSONS.filter((x) => x.title === l.title).length > 1
+        ? l.title + " · " + u.title
+        : l.title,
+    ),
+  );
   // Índice global de la primera lección de cada sección.
   const UNIT_START = UNITS.map((_, k) =>
     UNITS.slice(0, k).reduce((n, u) => n + u.lessons.length, 0),
@@ -504,11 +513,11 @@
             className="chip small"
             onClick={() => onOpenLesson(i)}
           >
-            {ALL_LESSONS[i].title}
+            {LESSON_LABEL[i]}
           </button>
         ) : (
           <span key={i} className="chip small static">
-            {ALL_LESSONS[i].title}
+            {LESSON_LABEL[i]}
           </span>
         ),
       );

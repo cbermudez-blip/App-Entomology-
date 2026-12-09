@@ -48,7 +48,7 @@ avanzar con seguridad y validar la idea sin complicaciones innecesarias.
 Antes de programar nada, lo primero fue decidir **qué se iba a enseñar**. Se tomó
 como columna vertebral la presentación `Diptera.pptx`, porque es la que define
 qué temas entran en el curso y en qué orden. A partir de ahí, el contenido se
-organizó en tres secciones. La sección **Orden Diptera** abre con un módulo
+organizó en cuatro secciones. La sección **Orden Diptera** abre con un módulo
 de contexto general y continúa con un módulo por cada bloque de caracteres:
 
 1. **Contexto general del orden** — qué es Diptera, un mapa de su clasificación
@@ -87,6 +87,12 @@ recorren la **importancia económica** de las familias en el agro, con sus **há
 alimentarios** y géneros representativos: plagas fitófagas, benéficos en el manejo
 integrado de plagas (parasitoides, depredadores y polinizadores) y familias de impacto
 pecuario y sanitario.
+
+Una cuarta sección, **Heteroptera**, se basa en la presentación Hemiptera y en la clase
+del 17 de noviembre de 2026. Tiene una lección de **Identificación**: tres tarjetas con los
+caracteres del suborden, sus cuatro grupos y el método de identificación, y 25 ejercicios
+de ordenar los filtros (infraorden, fórmula antena–probóscide, superfamilia y familia)
+que llevan a cada familia o infraorden.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.
