@@ -3393,7 +3393,7 @@ const COURSE = {
                 "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
                 "Fórmula 5–4: antena de 5 y probóscide de 4 segmentos",
                 "Escutelo triangular que llega hasta la base de la membrana alar",
-                "Coloración oscura y patas con tibias muy espinosas: Cydnidae",
+                "Coloración oscura y patas con tibias muy espinosas: Cydnidae (fitófago, rizófago)",
               ],
               explanation:
                 "Con la fórmula 5–4, el escutelo triangular que llega hasta la base de la membrana orienta hacia Cydnidae. Se confirma por la coloración oscura y las tibias muy espinosas, parecidas a las de una cucaracha. Cyrtomenus bergi es plaga subterránea en raíces de yuca y espárragos.",
@@ -3428,7 +3428,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
                 "Fórmula 5–4: antena de 5 y probóscide de 4 segmentos",
-                "Escutelo triangular mediano, que no recubre todo el abdomen: Pentatomidae",
+                "Escutelo triangular mediano, que no recubre todo el abdomen: Pentatomidae (depredador o fitófago)",
               ],
               explanation:
                 "El escutelo triangular mediano, que no cubre todo el abdomen, caracteriza a Pentatomidae. La familia reúne hábitos opuestos: fitófagos plaga de cacao y frutales (Antiteuchus tripterus, A. nigricans y A. mixtus) y la subfamilia depredadora Asopinae.",
@@ -3446,7 +3446,7 @@ const COURSE = {
                 "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
                 "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
                 "Pocas venas en la membrana, de 4 a 5: Lygaeoidea",
-                "Alas cortas que no cubren todo el abdomen y tamaño pequeño, de unos 5 mm: Blissidae",
+                "Alas cortas que no cubren todo el abdomen y tamaño pequeño, de unos 5 mm: Blissidae (fitófago)",
               ],
               explanation:
                 "Con la fórmula 4–4 se cuentan las venas de la membrana: pocas (4 a 5) indican Lygaeoidea. Blissidae tiene las alas cortas y es pequeña. Blissus leucopterus es plaga de pastos, sorgo, maíz y arroz.",
@@ -3464,7 +3464,7 @@ const COURSE = {
                 "Sin arolio en el pretarso y con tricobotrias abdominales: Pentatomomorpha",
                 "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
                 "Pocas venas en la membrana, de 4 a 5: Lygaeoidea",
-                "Cuerpo distendido, pequeño y con ojos pedunculados sobresalientes: Geocoridae",
+                "Cuerpo distendido, pequeño y con ojos pedunculados sobresalientes: Geocoridae (depredador)",
               ],
               explanation:
                 "Dentro de Lygaeoidea, los ojos pedunculados que sobresalen identifican a Geocoridae. Es depredadora (Geocoris spp.).",
@@ -3483,7 +3483,7 @@ const COURSE = {
                 "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
                 "Pocas venas en la membrana, de 4 a 5: Lygaeoidea",
                 "Alas completas y ojos no pedunculados, por descarte",
-                "Cuerpo robusto de unos 1,5 a 2 cm: Lygaeidae",
+                "Cuerpo robusto de unos 1,5 a 2 cm: Lygaeidae (fitófago)",
               ],
               explanation:
                 "Lygaeidae se reconoce por descarte, con alas completas y ojos no pedunculados, y por su cuerpo robusto y mayor.",
@@ -3522,7 +3522,7 @@ const COURSE = {
                 "8 o más venas en la membrana, tipo huella dactilar: se revisan los ocelos",
                 "Ocelos presentes: Coreoidea",
                 "Cabeza mucho más pequeña que el cuerpo, que es distendido",
-                "Declive pronunciado («rodadero») hacia la cabeza y patas con expansiones foliáceas: Coreidae",
+                "Declive pronunciado («rodadero») hacia la cabeza y patas con expansiones foliáceas: Coreidae (fitófago, carpófago)",
               ],
               explanation:
                 "Con 8 o más venas y ocelos presentes se llega a Coreoidea. Coreidae tiene la cabeza mucho más pequeña que el cuerpo, que es distendido, con un declive pronunciado desde el escutelo hacia el pronoto y la cabeza (un «rodadero») y con frecuencia patas «oleadas». Ataca con fuerza la granadilla: Anisosceles gradadia se alimenta de su fruto.",
@@ -3542,7 +3542,7 @@ const COURSE = {
                 "8 o más venas en la membrana, tipo huella dactilar: se revisan los ocelos",
                 "Ocelos presentes: Coreoidea",
                 "Cabeza del mismo ancho que el cuerpo, que es muy aplanado",
-                "Perfil recto, sin declive, y patas largas y delgadas sin expansiones foliáceas: Alydidae",
+                "Perfil recto, sin declive, y patas largas y delgadas sin expansiones foliáceas: Alydidae (fitófago)",
               ],
               explanation:
                 "Dentro de Coreoidea, Alydidae tiene la cabeza casi del ancho del cuerpo, que es muy deprimido, de perfil recto y con patas largas y delgadas, sin expansiones foliáceas. Se asocia al arroz (Leptocorisa spp.), a diferencia de Coreidae, que ataca la granadilla.",
@@ -3567,7 +3567,7 @@ const COURSE = {
                 "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
                 "Más de 8 venas en la membrana: se revisan los ocelos",
                 "Ocelos ausentes: Pyrrhocoroidea",
-                "Cuerpo aplanado, ojos normales, pronoto con borde lateral marcado y sexto esterno abdominal visible: Pyrrhocoridae",
+                "Cuerpo aplanado, ojos normales, pronoto con borde lateral marcado y sexto esterno abdominal visible: Pyrrhocoridae (fitófago)",
               ],
               explanation:
                 "Primero se cuentan las venas de la membrana y luego se revisan los ocelos: ausentes indican Pyrrhocoroidea. Pyrrhocoridae suele tener una banda blanca tipo collar. Incluye al manchador del algodón (Dysdercus spp.).",
@@ -3604,7 +3604,7 @@ const COURSE = {
                 "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
                 "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
                 "Muesca cuneal en el ala anterior, que delimita un cúneo",
-                "1 o 2 celdas cerradas en la membrana y ocelos ausentes: Miridae",
+                "1 o 2 celdas cerradas en la membrana y ocelos ausentes: Miridae (fitófago)",
               ],
               explanation:
                 "El cúneo marcado por la muesca cuneal es inequívoco de Miridae. Los ocelos solo están presentes en la subfamilia Isometopinae. Monalonion spp. ataca las mazorcas de cacao, y Collaria spp. es plaga de pastos.",
@@ -3621,7 +3621,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
                 "Cúneo presente",
-                "Labio de 3 segmentos, ocelos presentes y sin celdas en la membrana: Anthocoridae",
+                "Labio de 3 segmentos, ocelos presentes y sin celdas en la membrana: Anthocoridae (depredador)",
               ],
               explanation:
                 "Anthocoridae también tiene cúneo, pero se separa de Miridae porque su labio tiene 3 segmentos, tiene ocelos y no tiene celdas en la membrana. Orius sp. es una chinche depredadora pequeña.",
@@ -3637,7 +3637,7 @@ const COURSE = {
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
-                "Chinche depredadora clave en el control biológico, como Nabis sp.: Nabidae",
+                "Chinche depredadora clave en el control biológico, como Nabis sp.: Nabidae (depredador)",
               ],
               explanation:
                 "El material del curso no da caracteres morfológicos propios de Nabidae. Solo destaca su hábito depredador: Nabis sp. regula de forma natural a Collaria spp. en las pasturas.",
@@ -3654,7 +3654,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
                 "Fórmula 4–4: antena de 4 y probóscide de 4 segmentos",
-                "Esculturación reticulada, con aspecto de encaje, en pronoto, cabeza y hemiélitros: Tingidae",
+                "Esculturación reticulada, con aspecto de encaje, en pronoto, cabeza y hemiélitros: Tingidae (fitófago polífago)",
               ],
               explanation:
                 "La esculturación reticulada, como un encaje, identifica a Tingidae. Dejan circulitos negros de excremento, parte de su fenotipo extendido. Incluye Corythucha gossypii, Leptopharsa gibbicarina (palma), Dyctila monotropidia (nogal cafetero) y Gargaphia spp. (Fabaceae).",
@@ -3678,7 +3678,7 @@ const COURSE = {
                 "Sin arolio, segundo antenómero más largo y artejo apical más fino: Cimicomorpha",
                 "Fórmula 4–3: antena de 4 y probóscide de 3 segmentos",
                 "Cabeza en forma de diamante, separada del pronoto por una constricción estrecha",
-                "Prosterno con sulco: Reduviidae",
+                "Prosterno con sulco: Reduviidae (depredador o hematófago)",
               ],
               explanation:
                 "La fórmula 4–3 (probóscide de solo 3 segmentos) orienta hacia Reduviidae. Se confirma por la cabeza en diamante con su «cuellito» y el sulco prosternal. Incluye depredadores benéficos (Zelus spp.) y hematófagos que transmiten Trypanosoma, causante del mal de Chagas (Rhodnius prolixus y Triatoma spp.).",
@@ -3744,7 +3744,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
                 "Tamaño mayor que Corixidae y nada de espaldas",
-                "Notum claro y esternón oscuro: Notonectidae",
+                "Notum claro y esternón oscuro: Notonectidae (depredador)",
               ],
               explanation:
                 "Notonectidae es más grande que Corixidae y nada de espaldas. Su notum es claro y su esternón oscuro, al contrario de Corixidae.",
@@ -3761,7 +3761,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
                 "Tamaño más pequeño que Notonectidae",
-                "Patas anteriores en forma de cuchara, notum oscuro y esternón claro: Corixidae",
+                "Patas anteriores en forma de cuchara, notum oscuro y esternón claro: Corixidae (depredador)",
               ],
               explanation:
                 "Corixidae y Notonectidae son Nepomorpha. Corixidae es más pequeña y tiene las patas anteriores en forma de cuchara, el notum oscuro y el esternón claro.",
@@ -3777,7 +3777,7 @@ const COURSE = {
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
-                "Sifón respiratorio caudal: Nepidae",
+                "Sifón respiratorio caudal: Nepidae (depredador)",
               ],
               explanation:
                 "Dentro de Nepomorpha, el sifón respiratorio caudal identifica a Nepidae. Naucoridae, que comparte los caracteres generales del infraorden, no lo tiene en la lámina de la presentación.",
@@ -3794,7 +3794,7 @@ const COURSE = {
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
                 "Cucarachas de agua de 10 a 15 cm, que capturan vertebrados pequeños",
-                "Cargan los huevos sobre el dorso: Belostomatidae",
+                "Cargan los huevos sobre el dorso: Belostomatidae (depredador, incluso de alevinos)",
               ],
               explanation:
                 "Belostomatidae son las «cucarachas de agua», de 10 a 15 cm. Capturan vertebrados pequeños y cargan los huevos sobre el dorso.",
@@ -3810,7 +3810,7 @@ const COURSE = {
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Antenas cortas y ocultas detrás de los ojos, patas medias y posteriores nadadoras: Nepomorpha",
-                "Aspecto de rana, saltadoras y con ojos muy protuberantes: Gelastocoridae",
+                "Aspecto de rana, saltadoras y con ojos muy protuberantes: Gelastocoridae (depredador)",
               ],
               explanation:
                 "Gelastocoridae se reconoce por su aspecto de rana, su salto y sus ojos muy protuberantes.",
@@ -3826,10 +3826,317 @@ const COURSE = {
               items: [
                 "Hemiélitros, pico picador-chupador y puente hipostomal: Heteroptera",
                 "Pretarso con arolio ventral y dorsal, que se desplaza sobre el agua por la tensión superficial: Gerromorpha",
-                "Patinadores de patas largas: Gerridae",
+                "Patinadores de patas largas: Gerridae (depredador)",
               ],
               explanation:
                 "Gerromorpha se reconoce por el arolio ventral y dorsal y por desplazarse sobre el agua. Los Gerridae son los patinadores de patas largas. Veliidae y Macroveliidae también pertenecen al grupo.",
+            },
+          ],
+        },
+        {
+          id: "het-habitos",
+          title: "Hábitos y daño",
+          icon: "🌿",
+          exercises: [
+            {
+              type: "info",
+              title: "Pentatomomorpha: hábito y daño (1 de 2)",
+              bullets: [
+                "Cydnidae: fitófago y rizófago (Cyrtomenus bergi). Ataca espárragos y la raíz de la yuca. No se describe otra lesión mecánica.",
+                "Thyreocoridae: las fuentes no mencionan su hábito, ni daño ni cultivo asociado.",
+                "Scutelleridae: las fuentes no mencionan su hábito, ni daño ni cultivo asociado.",
+                "Pentatomidae: hábito mixto. La subfamilia Asopinae es depredadora: pica a otro insecto con su aparato bucal y succiona su contenido interno. Antiteuchus tripterus, A. nigricans y A. mixtus son fitófagos, registrados en cacao y diversos frutales.",
+                "Blissidae: fitófago (Blissus leucopterus). Es plaga de pastos, sorgo, maíz y arroz.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su hábito o su daño.",
+              pairs: [
+                {
+                  left: "Cydnidae",
+                  right: "Fitófago rizófago: espárragos y raíz de la yuca",
+                },
+                {
+                  left: "Pentatomidae",
+                  right: "Mixto: Asopinae depredadora y Antiteuchus fitófago",
+                },
+                {
+                  left: "Blissidae",
+                  right: "Fitófago: plaga de pastos, sorgo, maíz y arroz",
+                },
+                {
+                  left: "Thyreocoridae",
+                  right: "Las fuentes no mencionan hábito ni daño",
+                },
+              ],
+              explanation:
+                "Cydnidae ataca raíces, Pentatomidae reúne depredadores y fitófagos, y Blissidae es plaga de gramíneas. De Thyreocoridae solo se comparan caracteres morfológicos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué hace la subfamilia Asopinae (Pentatomidae) con su aparato bucal?",
+              options: [
+                "Pica a otro insecto y succiona su contenido interno",
+                "Perfora el fruto de la granadilla",
+                "Succiona la savia de las raíces de yuca",
+                "Succiona sangre de vertebrados",
+              ],
+              answer: 0,
+              explanation:
+                "Asopinae es depredadora, a diferencia de los Antiteuchus de la misma familia, que son fitófagos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué cultivos ataca Cyrtomenus bergi, el Cydnidae rizófago?",
+              options: [
+                "Espárragos y la raíz de la yuca",
+                "Algodón y sorgo",
+                "Cacao y frutales",
+                "Arroz y pastos",
+              ],
+              answer: 0,
+              explanation:
+                "Cyrtomenus bergi es una plaga subterránea que ataca las raíces de espárragos y yuca.",
+            },
+            {
+              type: "info",
+              title: "Pentatomomorpha: hábito y daño (2 de 2)",
+              bullets: [
+                "Geocoridae: depredador (Geocoris spp.). Actúa como enemigo natural en campo y no causa daño.",
+                "Lygaeidae: fitófago, según la clase. Es importante en la agricultura, sin cultivo ni daño especificados.",
+                "Coreidae: fitófago y carpófago. Anisosceles gradadia se alimenta del fruto de la granadilla.",
+                "Alydidae: fitófago (Leptocorisa spp.). Se alimenta de arroz; no se describe el tipo de daño.",
+                "Pyrrhocoridae: fitófago (Dysdercus spp.). Ataca el algodón, por lo que se les llama «manchadores de fibra del algodonero».",
+                "Largidae: las fuentes no mencionan hábito, daño ni cultivo asociado.",
+              ],
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué hábito tiene Geocoridae (Geocoris spp.)?",
+              options: [
+                "Depredador: es enemigo natural en campo",
+                "Fitófago: plaga del arroz",
+                "Fitófago: plaga del algodón",
+                "Hematófago: se alimenta de sangre",
+              ],
+              answer: 0,
+              explanation:
+                "Geocoridae es depredadora y no causa daño agrícola.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué familia de Coreoidea ataca con fuerza el cultivo de granadilla?",
+              options: ["Coreidae", "Alydidae", "Pyrrhocoridae", "Geocoridae"],
+              answer: 0,
+              explanation:
+                "Coreidae, con Anisosceles gradadia, se alimenta del fruto de la granadilla. Alydidae se asocia al arroz.",
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia con su cultivo o su hábito.",
+              pairs: [
+                {
+                  left: "Coreidae",
+                  right: "Fruto de la granadilla (Anisosceles gradadia)",
+                },
+                { left: "Alydidae", right: "Arroz (Leptocorisa spp.)" },
+                {
+                  left: "Pyrrhocoridae",
+                  right: "Algodón, «manchadores de fibra» (Dysdercus spp.)",
+                },
+                {
+                  left: "Geocoridae",
+                  right: "Depredador, enemigo natural en campo (Geocoris spp.)",
+                },
+              ],
+              explanation:
+                "Tres de estas familias son fitófagas, cada una con su cultivo, y Geocoridae es depredadora.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "A los Dysdercus se les llama «manchadores de fibra del ___».",
+              answer: "algodonero",
+              accepted: ["algodonero", "algodón", "algodon"],
+              explanation:
+                "Dysdercus spp. (Pyrrhocoridae) ataca el algodón y mancha su fibra.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué dicen las fuentes del hábito y el daño de Largidae?",
+              options: [
+                "No mencionan hábito ni daño; solo distinguen pronoto, ojos y urosternito",
+                "Es un depredador que controla a Collaria",
+                "Es plaga del arroz",
+                "Es hematófago y transmite el mal de Chagas",
+              ],
+              answer: 0,
+              explanation:
+                "Para Largidae solo se detallan caracteres morfológicos.",
+            },
+            {
+              type: "info",
+              title: "Cimicomorpha: hábito y daño",
+              bullets: [
+                "Miridae: fitófago, carpófago en Monalonion sobre cacao. Es una de las familias más importantes en la agricultura: Collaria spp. ataca pastos, y Monalonion spp., aguacate, guayaba, cacao y café, sobre todo las mazorcas de cacao.",
+                "Anthocoridae: depredador de artrópodos (Orius sp.), relevante en el control biológico.",
+                "Nabidae: depredador (Nabis sp.), controlador biológico importante de Collaria spp.",
+                "Tingidae: fitófago polífago. Corythucha gossypii ataca diversos cultivos; Leptopharsa gibbicarina, la palma; Dyctila monotropidia, el nogal cafetero; y Gargaphia spp., las Fabaceae. Como huella de su fenotipo extendido dejan excrementos en forma de circulitos negros alrededor del área afectada.",
+                "Reduviidae: depredador (Zelus spp., usado en control biológico) y, en algunas especies, hematófago. Rhodnius prolixus y Triatoma spp. se alimentan de sangre y transmiten Trypanosoma spp., que producen el mal de Chagas en humanos.",
+                "Cimicidae: las fuentes no desarrollan su hábito. Solo figuran la fotografía y su nombre común, chinche de la cama (Cimex lectularius).",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de Cimicomorpha con su hábito o su daño.",
+              pairs: [
+                {
+                  left: "Miridae",
+                  right:
+                    "Fitófago: pastos (Collaria) y cacao, aguacate, guayaba y café (Monalonion)",
+                },
+                {
+                  left: "Anthocoridae",
+                  right:
+                    "Depredador de artrópodos (Orius), útil en el control biológico",
+                },
+                {
+                  left: "Nabidae",
+                  right: "Depredador que controla a Collaria spp.",
+                },
+                {
+                  left: "Tingidae",
+                  right:
+                    "Fitófago polífago que deja circulitos negros de excremento",
+                },
+                {
+                  left: "Reduviidae",
+                  right: "Depredador (Zelus) y hematófago (Rhodnius, Triatoma)",
+                },
+              ],
+              explanation:
+                "Miridae y Tingidae son fitófagos, Anthocoridae y Nabidae son depredadores de control biológico, y Reduviidae reúne depredadores y hematófagos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué dejan los Tingidae como huella de su fenotipo extendido?",
+              options: [
+                "Excrementos en forma de circulitos negros",
+                "Agallas en las hojas",
+                "Minas en serpentina",
+                "Galerías en el fruto",
+              ],
+              answer: 0,
+              explanation:
+                "Los circulitos negros de excremento alrededor del área afectada son la huella de los Tingidae.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "En el cacao, Monalonion spp. (Miridae) ataca sobre todo:",
+              options: [
+                "Las mazorcas",
+                "Las raíces",
+                "Las flores",
+                "Las hojas jóvenes",
+              ],
+              answer: 0,
+              explanation:
+                "Monalonion es carpófago: destaca su ataque sobre las mazorcas de cacao.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿A qué plaga de pastos regula de forma natural Nabis sp.?",
+              options: [
+                "Collaria spp.",
+                "Dysdercus spp.",
+                "Blissus leucopterus",
+                "Leptocorisa spp.",
+              ],
+              answer: 0,
+              explanation:
+                "Nabis sp. es un controlador biológico importante de Collaria spp., un Miridae.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "Rhodnius prolixus y Triatoma spp. transmiten Trypanosoma spp., causantes del mal de ___.",
+              answer: "Chagas",
+              accepted: ["Chagas", "chagas"],
+              explanation:
+                "Los Reduviidae hematófagos son vectores de Trypanosoma, que produce el mal de Chagas en humanos.",
+            },
+            {
+              type: "info",
+              title: "Ribera, hojarasca y acuáticos: hábito y daño",
+              bullets: [
+                "Leptopodomorpha: la clase indica que Saldidae es un depredador típico de zonas húmedas, sin importancia agrícola. De Leptopodidae no se menciona hábito ni daño.",
+                "Dipsocoromorpha y Enicocephalomorpha (Ceratocombidae, Dipsocoridae, Schizopteridae y Enicocephalidae): no se menciona hábito alimentario ni daño.",
+                "Nepomorpha: en general, las chinches acuáticas vistas son depredadoras. Belostomatidae, además de insectos, depreda alevinos (peces pequeños) y pequeños vertebrados, y carga sus huevos en el dorso. De Notonectidae, Corixidae, Nepidae, Naucoridae y Gelastocoridae no se reporta daño agrícola.",
+                "Gerromorpha: Gerridae es del bloque acuático y semiacuático depredador que camina sobre el agua por la tensión superficial. De Veliidae y Macroveliidae (Macrovelia horni) no se describe hábito ni daño.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada grupo con lo que dicen las fuentes de su hábito.",
+              pairs: [
+                {
+                  left: "Saldidae",
+                  right:
+                    "Depredador típico de zonas húmedas, sin importancia agrícola",
+                },
+                {
+                  left: "Belostomatidae",
+                  right: "Depreda alevinos y pequeños vertebrados",
+                },
+                {
+                  left: "Gerridae",
+                  right:
+                    "Depredador que camina sobre el agua por la tensión superficial",
+                },
+                {
+                  left: "Dipsocoromorpha",
+                  right: "No se menciona hábito ni daño",
+                },
+              ],
+              explanation:
+                "Los grupos de ribera y acuáticos son depredadores sin importancia agrícola. De Dipsocoromorpha no hay datos de hábito.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué hábito alimentario tienen, en general, las chinches acuáticas vistas en clase (Nepomorpha)?",
+              options: [
+                "Depredador",
+                "Fitófago",
+                "Saprófago",
+                "Hematófago de mamíferos",
+              ],
+              answer: 0,
+              explanation:
+                "La clase las presenta como depredadoras. No se reporta daño agrícola.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "Además de insectos, ¿qué depreda Belostomatidae?",
+              options: [
+                "Alevinos (peces pequeños) y pequeños vertebrados",
+                "Frutos de la granadilla",
+                "Raíces de yuca",
+                "Semillas de arroz",
+              ],
+              answer: 0,
+              explanation:
+                "Las «cucarachas de agua» capturan alevinos y pequeños vertebrados, y cargan sus huevos en el dorso.",
             },
           ],
         },

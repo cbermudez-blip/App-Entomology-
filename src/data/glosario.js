@@ -1848,6 +1848,13 @@
       ["rodadero"],
     ],
     [
+      "Alevinos",
+      C.HET,
+      "Peces pequeños. Belostomatidae, además de insectos, los depreda junto con otros pequeños vertebrados.",
+      [],
+      ["alevino"],
+    ],
+    [
       "Pentatomomorpha",
       C.HET,
       "Infraorden de Heteroptera sin arolio en el pretarso y con tricobotrias abdominales. Su proporción antenal típica es: primer artejo largo y más grueso que el 2° y el 3°, y 4° mayor o igual al 3°. Incluye los bloques de fórmula 5–4 y 4–4.",
@@ -2138,8 +2145,12 @@
     [
       "Dysdercus",
       C.HTF,
-      "Género de Pyrrhocoridae, el manchador del algodón.",
-      ["Dysdercus spp."],
+      "Género de Pyrrhocoridae. Son los «manchadores de fibra del algodonero», porque atacan el algodón.",
+      [
+        "Dysdercus spp.",
+        "manchadores de fibra del algodonero",
+        "manchador del algodón",
+      ],
       ["dysdercus"],
     ],
     [

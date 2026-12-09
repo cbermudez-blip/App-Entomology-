@@ -93,7 +93,9 @@ del 17 de noviembre de 2026. Tiene una lección de **Identificación**: tres tar
 caracteres del suborden, sus cuatro grupos y el método de identificación, una tarjeta que
 compara Coreidae con Alydidae, y 25 ejercicios
 de ordenar los filtros (infraorden, fórmula antena–probóscide, superfamilia y familia)
-que llevan a cada familia o infraorden.
+que llevan a cada familia o infraorden. Una segunda lección, **Hábitos y daño**, repasa el
+hábito alimentario, el cultivo y el daño de cada familia, con tarjetas, ejercicios de emparejar y
+preguntas.
 
 Una quinta sección, **Hymenoptera**, se basa en las clases 39 y 41. Tiene una lección de
 **Identificación**: tres tarjetas (caracteres del orden, grupos y método) y 18 ejercicios de

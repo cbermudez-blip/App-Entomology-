@@ -30,7 +30,8 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   Una cuarta sección, _Heteroptera_, tiene una lección de Identificación, basada en
   `Presentación_Hemiptera.pdf` y en la clase del 17 de noviembre de 2026: ordenar los
   filtros (infraorden, fórmula antena–probóscide, superfamilia y familia) que llevan a
-  cada familia o infraorden.
+  cada familia o infraorden. Otra lección, _Hábitos y daño_, repasa el hábito alimentario,
+  el cultivo y el daño de cada familia, con tarjetas, emparejar y preguntas.
   Una quinta sección, _Hymenoptera_, tiene otra lección de Identificación, basada en las
   clases 39 y 41: ordenar los filtros (suborden, infraorden, grupo y familia) que llevan
   a cada una de las 18 familias vistas.

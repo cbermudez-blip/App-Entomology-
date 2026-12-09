@@ -410,6 +410,33 @@ _4 tarjetas de repaso y 25 preguntas._
 | 28 | Ordenar | Ordena los filtros que llevan a Gelastocoridae, del primero al último. | `Gelastocoridae.jpg` |  |  |  | ✅ |
 | 29 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. | `Gerridae.png` |  |  |  | ✅ |
 
+### Hábitos y daño
+
+_4 tarjetas de repaso y 16 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Pentatomomorpha: hábito y daño (1 de 2) |  |  |  | — |  |
+| 2 | Emparejar | Empareja cada familia con su hábito o su daño. |  |  |  |  |  |
+| 3 | Opción múltiple | ¿Qué hace la subfamilia Asopinae (Pentatomidae) con su aparato bucal? |  |  |  |  |  |
+| 4 | Opción múltiple | ¿Qué cultivos ataca Cyrtomenus bergi, el Cydnidae rizófago? |  |  |  |  |  |
+| 5 | Tarjeta | Pentatomomorpha: hábito y daño (2 de 2) |  |  |  | — |  |
+| 6 | Opción múltiple | ¿Qué hábito tiene Geocoridae (Geocoris spp.)? |  |  |  |  |  |
+| 7 | Opción múltiple | ¿Qué familia de Coreoidea ataca con fuerza el cultivo de granadilla? |  |  |  |  |  |
+| 8 | Emparejar | Empareja cada familia con su cultivo o su hábito. |  |  |  |  |  |
+| 9 | Completar | A los Dysdercus se les llama «manchadores de fibra del […]». |  |  |  |  |  |
+| 10 | Opción múltiple | ¿Qué dicen las fuentes del hábito y el daño de Largidae? |  |  |  |  |  |
+| 11 | Tarjeta | Cimicomorpha: hábito y daño |  |  |  | — |  |
+| 12 | Emparejar | Empareja cada familia de Cimicomorpha con su hábito o su daño. |  |  |  |  |  |
+| 13 | Opción múltiple | ¿Qué dejan los Tingidae como huella de su fenotipo extendido? |  |  |  |  |  |
+| 14 | Opción múltiple | En el cacao, Monalonion spp. (Miridae) ataca sobre todo: |  |  |  |  |  |
+| 15 | Opción múltiple | ¿A qué plaga de pastos regula de forma natural Nabis sp.? |  |  |  |  |  |
+| 16 | Completar | Rhodnius prolixus y Triatoma spp. transmiten Trypanosoma spp., causantes del mal de […]. |  |  |  |  |  |
+| 17 | Tarjeta | Ribera, hojarasca y acuáticos: hábito y daño |  |  |  | — |  |
+| 18 | Emparejar | Empareja cada grupo con lo que dicen las fuentes de su hábito. |  |  |  |  |  |
+| 19 | Opción múltiple | ¿Qué hábito alimentario tienen, en general, las chinches acuáticas vistas en clase (Nepomorpha)? |  |  |  |  |  |
+| 20 | Opción múltiple | Además de insectos, ¿qué depreda Belostomatidae? |  |  |  |  |  |
+
 ## Hymenoptera
 
 ### Identificación
