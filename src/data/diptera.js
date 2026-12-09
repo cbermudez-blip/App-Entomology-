@@ -1912,7 +1912,7 @@ const COURSE = {
               bullets: [
                 "Stratiomyidae: antenas estiladas; ala con una celda discal poligonal redondeada, con muchos ángulos, en el centro del ala; fenestras abdominales transparentes. Larvas saprófagas que procesan residuos orgánicos (la «mosca soldado», rica en proteína para nutrición animal).",
                 "Tabanidae: aparato bucal cortador-lameador exclusivo (mandíbulas y maxilas laminares cortan la piel y el labio lame la sangre); alas infuscadas, con patrones y manchas oscuras; calípteros opacos desarrollados. Hembras con ojos dicópticos (separados por la frente) y machos con ojos holópticos (contiguos). Hematófagas de ganado y de humanos.",
-                "Syrphidae: mimetismo batesiano estrecho con abejas y avispas (coloración amarilla, naranja, negra o metalizada y vuelo suspendido); cara o fascia prolongada hacia adelante; la vena spuria, que cruza la transversal r-m sin alcanzar el margen, es el diagnóstico infalsificable. Adultos polinizadores y larvas depredadoras de áfidos.",
+                "Syrphidae: mimetismo batesiano estrecho con abejas y avispas (coloración amarilla, naranja, negra o metalizada y vuelo suspendido); cara o fascia prolongada hacia adelante; la vena spuria, que cruza la transversal r-m sin alcanzar el margen, es el diagnóstico determinante. Adultos polinizadores y larvas depredadoras de áfidos.",
               ],
             },
             {
