@@ -3881,6 +3881,16 @@ const COURSE = {
               ],
             },
             {
+              images: [
+                {
+                  src: "./images/Argidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Argidae.",
+                },
+                {
+                  src: "./images/Argidae1.png",
+                  alt: "Fotografía 2 de 2 de la familia Argidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Argidae, del primero al último.",
@@ -3894,6 +3904,10 @@ const COURSE = {
                 "Dentro de Symphyta, Argidae se reconoce por sus 3 antenómeros y por las celdas discal y anal del ala posterior. Es filófaga: sus larvas son gregarias y esqueletizan hojas.",
             },
             {
+              image: {
+                src: "./images/Pergidae.jpg",
+                alt: "Fotografía de la familia Pergidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Pergidae, del primero al último.",
@@ -3907,6 +3921,16 @@ const COURSE = {
                 "Pergidae tiene de 6 a 9 antenómeros y le faltan la celda costal y la celda anal en el ala posterior. Es fitófaga (filófaga).",
             },
             {
+              images: [
+                {
+                  src: "./images/Tenthredinidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Tenthredinidae.",
+                },
+                {
+                  src: "./images/Tenthredinidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Tenthredinidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tenthredinidae, del primero al último.",
@@ -3920,6 +3944,10 @@ const COURSE = {
                 "Como Argidae, tiene celda discal y celda anal en el ala posterior, pero se separa por sus 9 a 12 antenómeros. Es filófaga: esqueletiza hojas de manzana, pera e Hibiscus.",
             },
             {
+              image: {
+                src: "./images/Siricidae.png",
+                alt: "Fotografía de la familia Siricidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Siricidae, del primero al último.",
@@ -3933,6 +3961,16 @@ const COURSE = {
                 "Siricidae se reconoce por el «cuerno» en el ápice posterior del abdomen, presente en larva y adulto, y por el ovipositor muy esclerotizado. Es xilófaga, endófita en madera (Urocerus gigas).",
             },
             {
+              images: [
+                {
+                  src: "./images/Vespidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Vespidae.",
+                },
+                {
+                  src: "./images/Vespidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Vespidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Vespidae (avispas pergamino), del primero al último.",
@@ -3947,6 +3985,16 @@ const COURSE = {
                 "La celda discal larga y triangular ocupa de la mitad a 2/3 del ala anterior. Al morir enrollan las alas longitudinalmente, como pergaminos. Son depredadoras y muchas son eusociales (Polistes).",
             },
             {
+              images: [
+                {
+                  src: "./images/Pompilidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Pompilidae.",
+                },
+                {
+                  src: "./images/Pompilidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Pompilidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Pompilidae, del primero al último.",
@@ -3961,6 +4009,16 @@ const COURSE = {
                 "Las patas largas y la sutura transversa de la mesopleura identifican a Pompilidae. Cazan arañas y tarántulas (Pepsis), las paralizan con veneno y las entierran para alimentar a la larva. Los adultos son nectarívoros.",
             },
             {
+              images: [
+                {
+                  src: "./images/Scoliidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Scoliidae.",
+                },
+                {
+                  src: "./images/Scoliidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Scoliidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Scoliidae, del primero al último.",
@@ -3975,6 +4033,10 @@ const COURSE = {
                 "Scoliidae es robusta y de pelos gruesos, con ojos reniformes y pseudovenas en las alas. Es endoparasitoide de larvas de Melolonthidae («chizas»).",
             },
             {
+              image: {
+                src: "./images/Formicidae.jpg",
+                alt: "Fotografía de la familia Formicidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Formicidae (hormigas), del primero al último.",
@@ -3989,6 +4051,16 @@ const COURSE = {
                 "Formicidae tiene glándula metapleural y de uno a dos peciolos (peciolo y postpeciolo) antes del gáster. Las antenas son geniculadas en obreras y ginas, y filiformes en machos. Son eusociales y haplodiploides. Atta y Acromyrmex son hormigas arrieras defoliadoras que cultivan hongos.",
             },
             {
+              images: [
+                {
+                  src: "./images/Sphecidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Sphecidae.",
+                },
+                {
+                  src: "./images/Sphecidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Sphecidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Sphecidae, del primero al último.",
@@ -4003,6 +4075,10 @@ const COURSE = {
                 "Los ojos ovalados y el lóbulo pronotal en forma de orejita, en lugar del pronoto arqueado en «U» de Vespidae, caracterizan a Sphecidae. Son avispas pecioladas y depredadoras.",
             },
             {
+              image: {
+                src: "./images/Crabronidae.png",
+                alt: "Fotografía de la familia Crabronidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Crabronidae, del primero al último.",
@@ -4017,6 +4093,16 @@ const COURSE = {
                 "Crabronidae es muy robusta, de ojos no reniformes, y se separa de Sphecidae por ser pedunculada, con una sola constricción y sin peciolo largo. Es depredadora.",
             },
             {
+              images: [
+                {
+                  src: "./images/Apidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Apidae.",
+                },
+                {
+                  src: "./images/Apidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Apidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Apidae, del primero al último.",
@@ -4032,6 +4118,16 @@ const COURSE = {
                 "La corbícula («cucharita») es una metatibia ensanchada y cóncava. Apidae incluye Apis mellifera, Euglossini, Bombus y Xylocopa (polinización por zumbido) y Meliponini (Trigona, Scaptotrigona).",
             },
             {
+              images: [
+                {
+                  src: "./images/Megachilidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Megachilidae.",
+                },
+                {
+                  src: "./images/Megachilidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Megachilidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último.",
@@ -4047,6 +4143,16 @@ const COURSE = {
                 "Megachilidae carga el polen en pelos ramificados de la cara ventral del metasoma y tiene 2 celdas submarginales. Hace cortes circulares casi perfectos en hojas para envolver los nidos larvales.",
             },
             {
+              images: [
+                {
+                  src: "./images/Halictidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Halictidae.",
+                },
+                {
+                  src: "./images/Halictidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Halictidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Halictidae, del primero al último.",
@@ -4062,6 +4168,16 @@ const COURSE = {
                 "La vena M (medial) fuertemente curveada es el diagnóstico definitivo de Halictidae, que con frecuencia es de color verde metálico brillante.",
             },
             {
+              images: [
+                {
+                  src: "./images/Colletidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Colletidae.",
+                },
+                {
+                  src: "./images/Colletidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Colletidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Colletidae, del primero al último.",
@@ -4077,6 +4193,16 @@ const COURSE = {
                 "Colletidae tiene la glosa muy corta y una sola sutura subantenal bajo cada antena. Andrenidae tiene dos.",
             },
             {
+              images: [
+                {
+                  src: "./images/Andrenidae.png",
+                  alt: "Fotografía 1 de 2 de la familia Andrenidae.",
+                },
+                {
+                  src: "./images/Andrenidae1.png",
+                  alt: "Fotografía 2 de 2 de la familia Andrenidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Andrenidae, del primero al último.",
@@ -4092,6 +4218,16 @@ const COURSE = {
                 "Andrenidae tiene la glosa corta y dos suturas subantenales bajo cada antena. Colletidae tiene una.",
             },
             {
+              images: [
+                {
+                  src: "./images/Ichneumonidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Ichneumonidae.",
+                },
+                {
+                  src: "./images/Ichneumonidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Ichneumonidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Ichneumonidae, del primero al último.",
@@ -4106,6 +4242,16 @@ const COURSE = {
                 "Ichneumonidae tiene la vena recurrente 2m-cu, que cierra la celda discal 3, y por eso presenta 3 celdas discales. Con frecuencia las celdas forman una «cabeza de caballo» y hay una pequeña areola. El metasoma suele estar comprimido, y el ovipositor es largo.",
             },
             {
+              images: [
+                {
+                  src: "./images/Braconidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Braconidae.",
+                },
+                {
+                  src: "./images/Braconidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Braconidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Braconidae, del primero al último.",
@@ -4120,6 +4266,10 @@ const COURSE = {
                 "Braconidae no tiene la vena recurrente 2m-cu, así que carece de la celda discal 3. Puede tener areola, por lo que esta no sirve como carácter exclusivo de Ichneumonidae.",
             },
             {
+              image: {
+                src: "./images/Agaonidae.jpg",
+                alt: "Fotografía de la familia Agaonidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Agaonidae, del primero al último.",
