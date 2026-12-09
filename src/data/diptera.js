@@ -2445,7 +2445,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Insectos de tamaño diminuto",
-                "Agallas foliares o florales por hiperplasia e hipertrofia: Cecidomyiidae",
+                "Agallas foliares o florales por hiperplasia e hipertrofia: Cecidomyiidae (fitófago cecidógeno; daño: agallas en hojas y flores)",
               ],
               explanation:
                 "Primero se confirma Nematocera por la antena y la pupa. Luego se nota el tamaño diminuto y, al final, el rasgo propio: las agallas que inducen en hojas y flores.",
@@ -2462,7 +2462,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Jejenes diminutos",
-                "Piezas bucales adaptadas a flores tubulares pequeñas (polinizador del cacao): Ceratopogonidae",
+                "Piezas bucales adaptadas a flores tubulares pequeñas: Ceratopogonidae (polinizador del cacao; larvas saprófagas)",
               ],
               explanation:
                 "Tras confirmar Nematocera se reconoce el tamaño de jején y, al final, las piezas bucales para flores tubulares, que hacen de Forcipomyia el polinizador del cacao.",
@@ -2479,7 +2479,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Cuerpo y alas totalmente negros",
-                "Ojos redondeados que abarcan casi toda la cabeza: Bibionidae",
+                "Ojos redondeados que abarcan casi toda la cabeza: Bibionidae (larvas saprófagas; adultos polinizadores)",
               ],
               explanation:
                 "El color negro reúne a Bibionidae y Sciaridae. Lo que decide es el ojo: redondeado y muy grande en Bibionidae, reniforme en Sciaridae.",
@@ -2496,7 +2496,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Moscas negras de antenas largas y delgadas",
-                "Ojos reniformes casi unidos por arriba, con puente ocular: Sciaridae",
+                "Ojos reniformes casi unidos por arriba, con puente ocular: Sciaridae (micófago y saprófago; daño: plaga en cultivos de hongos)",
               ],
               explanation:
                 "Como Bibionidae, es una mosca negra. Se separa porque sus ojos reniformes casi se tocan por arriba y forman el puente ocular.",
@@ -2513,7 +2513,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Zancudos gigantescos de patas muy largas y quebradizas",
-                "Sutura transversal en forma de 'V' en el mesonoto: Tipulidae",
+                "Sutura transversal en forma de 'V' en el mesonoto: Tipulidae (larvas saprófagas; a veces dañan raíces de plántulas y pastos)",
               ],
               explanation:
                 "Primero el bloque, luego el aspecto general (patas larguísimas y quebradizas) y al final la sutura en 'V' del mesonoto.",
@@ -2529,7 +2529,7 @@ const COURSE = {
               items: [
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
-                "Zancudos con probóscide alargada, adaptada a la punción y la succión: Culicidae",
+                "Zancudos con probóscide alargada, adaptada a la punción y la succión: Culicidae (hematófago; vector de enfermedades)",
               ],
               explanation:
                 "Una vez confirmado Nematocera, la probóscide alargada de punción y succión identifica a Culicidae.",
@@ -2546,7 +2546,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Mosquitas muy pequeñas y vellosas",
-                "Asociadas a la alta humedad, las «moscas del baño»: Psychodidae",
+                "Asociadas a la alta humedad, las «moscas del baño»: Psychodidae (saprófago)",
               ],
               explanation:
                 "Tras confirmar Nematocera se reconoce la mosquita pequeña y vellosa y, al final, su asociación con la alta humedad.",
@@ -2563,7 +2563,7 @@ const COURSE = {
                 "Antenas cortas con arista o estilo: Brachycera",
                 "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
                 "Caracteres especiales: subgrupo A de los Brachycera basales",
-                "Celda discal poligonal redondeada y fenestras abdominales transparentes: Stratiomyidae",
+                "Celda discal poligonal redondeada y fenestras abdominales transparentes: Stratiomyidae (larvas saprófagas; plaga secundaria ocasional en banano)",
               ],
               explanation:
                 "Antena corta, luego el grupo basal y su subgrupo A. La familia se reconoce por la celda discal poligonal del ala y por las fenestras transparentes del abdomen.",
@@ -2580,7 +2580,7 @@ const COURSE = {
                 "Antenas cortas con arista o estilo: Brachycera",
                 "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
                 "Caracteres especiales: subgrupo A de los Brachycera basales",
-                "Alas infuscadas, calípteros desarrollados y aparato bucal cortador-lameador: Tabanidae",
+                "Alas infuscadas, calípteros desarrollados y aparato bucal cortador-lameador: Tabanidae (hematófago; daño: estrés en el ganado)",
               ],
               explanation:
                 "Dentro del subgrupo A, el aparato bucal cortador-lameador es exclusivo de Tabanidae, junto con las alas infuscadas y los calípteros opacos.",
@@ -2598,7 +2598,7 @@ const COURSE = {
                 "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
                 "Caracteres especiales: subgrupo A de los Brachycera basales",
                 "Mimetismo con abejas y avispas, vuelo suspendido y cara prolongada",
-                "Vena spuria que cruza la transversal r-m sin alcanzar el margen: Syrphidae",
+                "Vena spuria que cruza la transversal r-m sin alcanzar el margen: Syrphidae (adulto polinizador; larva depredadora de áfidos)",
               ],
               explanation:
                 "El mimetismo con abejas y avispas orienta, pero el diagnóstico determinante es la vena spuria.",
@@ -2615,7 +2615,7 @@ const COURSE = {
                 "Antenas cortas con arista o estilo: Brachycera",
                 "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
                 "Vértex profundamente hendido: subgrupo B de los Brachycera basales",
-                "Ocelos sobre una elevación y «bigote» de cerdas rígidas en la cara, el místico: Asilidae",
+                "Ocelos sobre una elevación y «bigote» de cerdas rígidas en la cara, el místico: Asilidae (depredador)",
               ],
               explanation:
                 "En el subgrupo B (vértex hendido), Asilidae se reconoce por los ocelos prominentes y el místico. También tiene el pretarso con empodio setiforme.",
@@ -2633,7 +2633,7 @@ const COURSE = {
                 "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
                 "Vértex profundamente hendido: subgrupo B de los Brachycera basales",
                 "Moscas pequeñas verdes o bronce metálico, de patas largas y esbeltas",
-                "Alas manchadas y engrosamiento en la unión de la vena r-m: Dolichopodidae",
+                "Alas manchadas y engrosamiento en la unión de la vena r-m: Dolichopodidae (depredador)",
               ],
               explanation:
                 "También tiene el vértex hendido, pero se separa de Asilidae por el color metálico, las patas largas y el engrosamiento en la vena r-m.",
@@ -2651,7 +2651,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas carpófagas de oviscapto alargado: Tephritoidea",
-                "Alas infuscadas con bandas y vena Sc doblada a 90° hacia la costa: Tephritidae",
+                "Alas infuscadas con bandas y vena Sc doblada a 90° hacia la costa: Tephritidae (fitófago carpófago; daño: pudrición y caída del fruto)",
               ],
               explanation:
                 "Tras ubicar a Tephritoidea por el oviscapto alargado, Tephritidae se distingue de Lonchaeidae por sus alas infuscadas con bandas y su vena Sc acodada.",
@@ -2669,7 +2669,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas carpófagas de oviscapto alargado: Tephritoidea",
-                "Alas hialinas, cuerpo oscuro metalizado y un par de setas laterales en el primer urómero: Lonchaeidae",
+                "Alas hialinas, cuerpo oscuro metalizado y un par de setas laterales en el primer urómero: Lonchaeidae (carpófago; daño: botones florales y frutos)",
               ],
               explanation:
                 "A diferencia de Tephritidae, tiene las alas hialinas y un par de setas laterales en el primer segmento abdominal (urómero I).",
@@ -2687,7 +2687,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas carpófagas de oviscapto alargado: Tephritoidea",
-                "Carpófaga asociada a flores y frutos de piña: Richardiidae",
+                "Carpófaga asociada a flores y frutos de piña: Richardiidae (carpófago; daño: frutos de piña)",
               ],
               explanation:
                 "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña.",
@@ -2705,7 +2705,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas pequeñas: subgrupo B de los Acalyptratae",
-                "Noto jorobado, pedicelo antenal esférico y fémures posteriores ensanchados: Phoridae",
+                "Noto jorobado, pedicelo antenal esférico y fémures posteriores ensanchados: Phoridae (fitófago y saprófago; parasitoide de arrieras)",
               ],
               explanation:
                 "Entre las moscas pequeñas, Phoridae se reconoce por el noto muy arqueado, el pedicelo antenal esférico que parece un segundo ojo y los fémures posteriores ensanchados.",
@@ -2723,7 +2723,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas pequeñas: subgrupo B de los Acalyptratae",
-                "Moscas diminutas con setas postocelares divergentes: Agromyzidae",
+                "Moscas diminutas con setas postocelares divergentes: Agromyzidae (minador de hojas; daño: minaduras que reducen la fotosíntesis)",
               ],
               explanation:
                 "Entre las moscas pequeñas, las setas postocelares divergentes, que se separan hacia afuera, identifican a Agromyzidae.",
@@ -2741,7 +2741,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas pequeñas: subgrupo B de los Acalyptratae",
-                "Setas postocelares convergentes, que se cruzan, y arista plumosa: Drosophilidae",
+                "Setas postocelares convergentes, que se cruzan, y arista plumosa: Drosophilidae (saprófago secundario de fruta fermentada)",
               ],
               explanation:
                 "Sus setas postocelares convergen y se cruzan, al contrario de Agromyzidae, y tiene la arista antenal marcadamente plumosa.",
@@ -2759,7 +2759,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Calípteros opacos sobre los halterios: Calyptratae",
                 "Meron desnudo",
-                "Subescutelo plano y sin microquetas: Muscidae",
+                "Subescutelo plano y sin microquetas: Muscidae (saprófago y coprófago; vector de enfermedades)",
               ],
               explanation:
                 "Con el meron desnudo hay dos opciones. Muscidae tiene el subescutelo plano y sin microquetas.",
@@ -2777,7 +2777,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Calípteros opacos sobre los halterios: Calyptratae",
                 "Meron desnudo",
-                "Subescutelo con microquetas erectas en el borde ventral: Anthomyiidae",
+                "Subescutelo con microquetas erectas en el borde ventral: Anthomyiidae (espermófago; daño: devora semillas recién sembradas)",
               ],
               explanation:
                 "Con el meron desnudo, Anthomyiidae se separa de Muscidae por las microquetas erectas del borde ventral del subescutelo.",
@@ -2796,7 +2796,7 @@ const COURSE = {
                 "Calípteros opacos sobre los halterios: Calyptratae",
                 "Meron con hilera de setas rígidas",
                 "Subescutelo convexo y embombado",
-                "Arista desnuda y cerdas espiniformes: Tachinidae",
+                "Arista desnuda y cerdas espiniformes: Tachinidae (parasitoide benéfico de orugas)",
               ],
               explanation:
                 "Con el meron con setas, el subescutelo embombado como un cojín orienta hacia Tachinidae. Al final se comprueban la arista desnuda y las cerdas espiniformes.",
@@ -2814,7 +2814,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Calípteros opacos sobre los halterios: Calyptratae",
                 "Meron con hilera de setas rígidas",
-                "Subescutelo plano y 4 setas notopleurales: Sarcophagidae",
+                "Subescutelo plano y 4 setas notopleurales: Sarcophagidae (saprófago y necrófago; algunos parasitoides benéficos)",
               ],
               explanation:
                 "Se avanza de lo más general a lo más específico: antena, pupa coarctata y arista, calípteros, meron y, al final, subescutelo y quetotaxia notopleural.",
@@ -2832,7 +2832,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Calípteros opacos sobre los halterios: Calyptratae",
                 "Meron con hilera de setas rígidas",
-                "Subescutelo plano, cuerpo verde o azul metálico y 2 o 3 setas notopleurales: Calliphoridae",
+                "Subescutelo plano, cuerpo verde o azul metálico y 2 o 3 setas notopleurales: Calliphoridae (necrófago; daño: miasis en el ganado)",
               ],
               explanation:
                 "Como Sarcophagidae, tiene el subescutelo plano y el meron con setas. Se separa por el cuerpo verde o azul metálico y por tener 2 o 3 setas notopleurales.",
