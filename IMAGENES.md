@@ -405,3 +405,33 @@ _3 tarjetas de repaso y 25 preguntas._
 | 26 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. |  |  |  |  |  |
 | 27 | Ordenar | Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último. |  |  |  |  |  |
 | 28 | Ordenar | Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último. |  |  |  |  |  |
+
+## Hymenoptera
+
+### Identificación
+
+_3 tarjetas de repaso y 18 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Hymenoptera: caracteres del orden |  |  |  | — |  |
+| 2 | Tarjeta | Los grupos de Hymenoptera |  |  |  | — |  |
+| 3 | Tarjeta | Cómo se identifica una familia de Hymenoptera |  |  |  | — |  |
+| 4 | Ordenar | Ordena los filtros que llevan a Argidae, del primero al último. |  |  |  |  |  |
+| 5 | Ordenar | Ordena los filtros que llevan a Pergidae, del primero al último. |  |  |  |  |  |
+| 6 | Ordenar | Ordena los filtros que llevan a Tenthredinidae, del primero al último. |  |  |  |  |  |
+| 7 | Ordenar | Ordena los filtros que llevan a Siricidae, del primero al último. |  |  |  |  |  |
+| 8 | Ordenar | Ordena los filtros que llevan a Vespidae (avispas pergamino), del primero al último. |  |  |  |  |  |
+| 9 | Ordenar | Ordena los filtros que llevan a Pompilidae, del primero al último. |  |  |  |  |  |
+| 10 | Ordenar | Ordena los filtros que llevan a Scoliidae, del primero al último. |  |  |  |  |  |
+| 11 | Ordenar | Ordena los filtros que llevan a Formicidae (hormigas), del primero al último. |  |  |  |  |  |
+| 12 | Ordenar | Ordena los filtros que llevan a Sphecidae, del primero al último. |  |  |  |  |  |
+| 13 | Ordenar | Ordena los filtros que llevan a Crabronidae, del primero al último. |  |  |  |  |  |
+| 14 | Ordenar | Ordena los filtros que llevan a Apidae, del primero al último. |  |  |  |  |  |
+| 15 | Ordenar | Ordena los filtros que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último. |  |  |  |  |  |
+| 16 | Ordenar | Ordena los filtros que llevan a Halictidae, del primero al último. |  |  |  |  |  |
+| 17 | Ordenar | Ordena los filtros que llevan a Colletidae, del primero al último. |  |  |  |  |  |
+| 18 | Ordenar | Ordena los filtros que llevan a Andrenidae, del primero al último. |  |  |  |  |  |
+| 19 | Ordenar | Ordena los filtros que llevan a Ichneumonidae, del primero al último. |  |  |  |  |  |
+| 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. |  |  |  |  |  |
+| 21 | Ordenar | Ordena los filtros que llevan a Agaonidae, del primero al último. |  |  |  |  |  |

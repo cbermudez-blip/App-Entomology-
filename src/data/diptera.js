@@ -3702,6 +3702,308 @@ const COURSE = {
         },
       ],
     },
+    // =========================================================================
+    // HYMENOPTERA
+    // Fuente: Clase 39 y Clase 41 (hasta Agaonidae).
+    // Una lección de identificación: ordenar los filtros hasta cada familia.
+    // =========================================================================
+    {
+      id: "hymenoptera",
+      title: "Hymenoptera",
+      lessons: [
+        {
+          id: "hym-identificacion",
+          title: "Identificación",
+          icon: "🔎",
+          exercises: [
+            {
+              type: "info",
+              title: "Hymenoptera: caracteres del orden",
+              bullets: [
+                "Según las clases 39 y 41, todo el orden Hymenoptera se reconoce por tener dos pares de alas membranosas.",
+                "Las alas se acoplan por una hilera de ganchitos en el margen anterior del ala posterior, los hámulos («maridaje» alar).",
+                "El aparato bucal es ancestralmente masticador, y en las abejas se modifica a masticador-lamedor.",
+                "El desarrollo es holometábolo, con pupa de tipo exarata (apéndices libres).",
+              ],
+            },
+            {
+              type: "info",
+              title: "Los grupos de Hymenoptera",
+              bullets: [
+                "1. Symphyta: sin cintura de avispa y con ovipositor aserrado. Fitófagas: Argidae, Pergidae y Tenthredinidae. Xilófaga: Siricidae. Sus larvas parecen orugas, pero no tienen ganchillos en las pseudopatas y tienen más pseudopatas.",
+                "2. Apocrita, infraorden Aculeata (ovipositor modificado en aguijón con veneno), avispas y hormigas: Vespidae, Pompilidae, Scoliidae, Formicidae, Sphecidae y Crabronidae.",
+                "3. Apocrita, infraorden Aculeata, abejas (pelos ramificados): Apidae y Megachilidae, de glosa larga; Halictidae, Colletidae y Andrenidae, de glosa corta.",
+                "4. Apocrita, infraorden Parasitica (parasitoides sin aguijón): Ichneumonoidea (Ichneumonidae y Braconidae) y Chalcidoidea (Agaonidae).",
+              ],
+            },
+            {
+              type: "info",
+              title: "Cómo se identifica una familia de Hymenoptera",
+              bullets: [
+                "Se avanza de lo más general a lo más específico: orden, suborden, infraorden, grupo y familia.",
+                "Primero se mira la cintura: sin cintura de avispa es Symphyta; con propodeo fusionado al tórax y cintura de avispa es Apocrita.",
+                "En Apocrita se revisa el ovipositor: con aguijón y veneno es Aculeata; los parasitoides sin aguijón son Parasitica.",
+                "Entre las abejas se separa por la longitud de la glosa. Entre los Parasitica, por la celda costal del ala anterior (Ichneumonoidea no la tiene) y por el tamaño (Chalcidoidea, menores de 1 cm).",
+                "Cada pregunta pide ordenar esos filtros, del primero al último, hasta llegar a una familia.",
+              ],
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Argidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
+                "Antena de 3 antenómeros: escapo, pedicelo y un flagelómero largo",
+                "Celda discal y celda anal en el ala posterior: Argidae",
+              ],
+              explanation:
+                "Dentro de Symphyta, Argidae se reconoce por sus 3 antenómeros y por las celdas discal y anal del ala posterior. Es filófaga: sus larvas son gregarias y esqueletizan hojas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Pergidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
+                "Antena de 6 a 9 antenómeros, a veces pectinada",
+                "Ala posterior sin celda costal ni celda anal: Pergidae",
+              ],
+              explanation:
+                "Pergidae tiene de 6 a 9 antenómeros y le faltan la celda costal y la celda anal en el ala posterior. Es fitófaga (filófaga).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tenthredinidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
+                "Antena de 9 a 12 antenómeros, filiforme o pectinada",
+                "Ala posterior con celda discal y celda anal: Tenthredinidae",
+              ],
+              explanation:
+                "Como Argidae, tiene celda discal y celda anal en el ala posterior, pero se separa por sus 9 a 12 antenómeros. Es filófaga: esqueletiza hojas de manzana, pera e Hibiscus.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Siricidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Sin cintura de avispa y con ovipositor aserrado: Symphyta",
+                "Muchas celdas proximales y distales en el ala",
+                "Cuerno en el ápice del abdomen y ovipositor muy esclerotizado: Siricidae",
+              ],
+              explanation:
+                "Siricidae se reconoce por el «cuerno» en el ápice posterior del abdomen, presente en larva y adulto, y por el ovipositor muy esclerotizado. Es xilófaga, endófita en madera (Urocerus gigas).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Vespidae (avispas pergamino), del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Ojos reniformes y pronoto en forma de «U» extendido hacia la tégula",
+                "Celda discal del ala anterior muy larga y triangular, y alas enrolladas como pergamino al morir: Vespidae",
+              ],
+              explanation:
+                "La celda discal larga y triangular ocupa de la mitad a 2/3 del ala anterior. Al morir enrollan las alas longitudinalmente, como pergaminos. Son depredadoras y muchas son eusociales (Polistes).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Pompilidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Patas medias y posteriores muy largas y esbeltas",
+                "Sutura transversa en la mesopleura y celda discal no triangular: Pompilidae",
+              ],
+              explanation:
+                "Las patas largas y la sutura transversa de la mesopleura identifican a Pompilidae. Cazan arañas y tarántulas (Pepsis), las paralizan con veneno y las entierran para alimentar a la larva. Los adultos son nectarívoros.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Scoliidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Cuerpo muy robusto y densamente cerdoso, con ojos reniformes",
+                "Pseudovenas, o pliegues longitudinales, en la porción apical de las alas: Scoliidae",
+              ],
+              explanation:
+                "Scoliidae es robusta y de pelos gruesos, con ojos reniformes y pseudovenas en las alas. Es endoparasitoide de larvas de Melolonthidae («chizas»).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Formicidae (hormigas), del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Glándula metapleural",
+                "Uno o dos peciolos, por dos constricciones, antes del gáster: Formicidae",
+              ],
+              explanation:
+                "Formicidae tiene glándula metapleural y de uno a dos peciolos (peciolo y postpeciolo) antes del gáster. Las antenas son geniculadas en obreras y ginas, y filiformes en machos. Son eusociales y haplodiploides. Atta y Acromyrmex son hormigas arrieras defoliadoras que cultivan hongos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Sphecidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Ojos ovalados, no reniformes",
+                "Lóbulo pronotal en forma de orejita y avispa peciolada, de peciolo estrecho y alargado: Sphecidae",
+              ],
+              explanation:
+                "Los ojos ovalados y el lóbulo pronotal en forma de orejita, en lugar del pronoto arqueado en «U» de Vespidae, caracterizan a Sphecidae. Son avispas pecioladas y depredadoras.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Crabronidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Cuerpo muy robusto y ojos no reniformes",
+                "Avispa pedunculada, con una sola constricción sin peciolo largo: Crabronidae",
+              ],
+              explanation:
+                "Crabronidae es muy robusta, de ojos no reniformes, y se separa de Sphecidae por ser pedunculada, con una sola constricción y sin peciolo largo. Es depredadora.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Apidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
+                "Glosa larga",
+                "Metatibia con corbícula, aurícula y escopa en el basitarso, y 3 celdas submarginales: Apidae",
+              ],
+              explanation:
+                "La corbícula («cucharita») es una metatibia ensanchada y cóncava. Apidae incluye Apis mellifera, Euglossini, Bombus y Xylocopa (polinización por zumbido) y Meliponini (Trigona, Scaptotrigona).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
+                "Glosa larga",
+                "Escopa ventral en el metasoma y 2 celdas submarginales: Megachilidae",
+              ],
+              explanation:
+                "Megachilidae carga el polen en pelos ramificados de la cara ventral del metasoma y tiene 2 celdas submarginales. Hace cortes circulares casi perfectos en hojas para envolver los nidos larvales.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Halictidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
+                "Glosa corta",
+                "Vena M fuertemente curveada en el ala anterior y 3 celdas submarginales: Halictidae",
+              ],
+              explanation:
+                "La vena M (medial) fuertemente curveada es el diagnóstico definitivo de Halictidae, que con frecuencia es de color verde metálico brillante.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Colletidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
+                "Glosa corta",
+                "Una sutura subantenal bajo cada antena: Colletidae",
+              ],
+              explanation:
+                "Colletidae tiene la glosa muy corta y una sola sutura subantenal bajo cada antena. Andrenidae tiene dos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Andrenidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Ovipositor modificado en aguijón con veneno: Aculeata",
+                "Pelos ramificados y aparato bucal masticador-lamedor: abejas",
+                "Glosa corta",
+                "Dos suturas subantenales bajo cada antena: Andrenidae",
+              ],
+              explanation:
+                "Andrenidae tiene la glosa corta y dos suturas subantenales bajo cada antena. Colletidae tiene una.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Ichneumonidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Sin celda costal en el ala anterior: Ichneumonoidea",
+                "Vena recurrente 2m-cu que cierra la celda discal 3: Ichneumonidae",
+              ],
+              explanation:
+                "Ichneumonidae tiene la vena recurrente 2m-cu, que cierra la celda discal 3, y por eso presenta 3 celdas discales. Con frecuencia las celdas forman una «cabeza de caballo» y hay una pequeña areola. El metasoma suele estar comprimido, y el ovipositor es largo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Braconidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Sin celda costal en el ala anterior: Ichneumonoidea",
+                "Sin vena recurrente 2m-cu, por lo que solo tiene 2 celdas discales: Braconidae",
+              ],
+              explanation:
+                "Braconidae no tiene la vena recurrente 2m-cu, así que carece de la celda discal 3. Puede tener areola, por lo que esta no sirve como carácter exclusivo de Ichneumonidae.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Agaonidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación muy reducida: Chalcidoidea",
+                "Polinizadores y agallícolas de higos, con hembras aladas de cabeza aplanada y machos ápteros: Agaonidae",
+              ],
+              explanation:
+                "Agaonidae está dentro de Chalcidoidea. Poliniza y forma agallas en los higos y las brevas (sicono de Ficus). Las hembras son aladas, de cabeza aplanada y ovipositor largo. Los machos son ápteros y fecundan a las hembras todavía en estado de pupa.",
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
 
