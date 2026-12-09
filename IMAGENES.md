@@ -319,6 +319,34 @@ _1 tarjeta de repaso y 23 preguntas._
 | 23 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. | `Sarcophagidae.JPG` |  |  |  | ✅ |
 | 24 | Ordenar | Ordena los filtros que llevan a Calliphoridae, del primero al último. | `Calliphoridae.jpg` |  |  |  | ✅ |
 
+### Hábitos y daño
+
+_4 tarjetas de repaso y 17 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Nematocera: hábito y daño |  |  |  | — |  |
+| 2 | Emparejar | Empareja cada familia de Nematocera con su hábito o su daño. |  |  |  |  |  |
+| 3 | Opción múltiple | ¿Quién fabrica la agalla de las Cecidomyiidae? |  |  |  |  |  |
+| 4 | Opción múltiple | Un agricultor ve larvas de Tipulidae en raíces dañadas. ¿Qué enfatiza el docente? |  |  |  |  |  |
+| 5 | Opción múltiple | ¿Qué papel cumple Forcipomyia (Ceratopogonidae) en el cacao? |  |  |  |  |  |
+| 6 | Completar | Por su hábito micófago, Sciara es una plaga importante en cultivos de […]. |  |  |  |  |  |
+| 7 | Tarjeta | Brachycera basal: hábito y daño |  |  |  | — |  |
+| 8 | Emparejar | Empareja cada familia de Brachycera basal con su hábito. |  |  |  |  |  |
+| 9 | Opción múltiple | ¿Por qué las hembras de Tabanidae necesitan sangre? |  |  |  |  |  |
+| 10 | Opción múltiple | ¿Qué doble rol benéfico cumple Syrphidae? |  |  |  |  |  |
+| 11 | Opción múltiple | ¿Qué capturan al vuelo las Asilidae? |  |  |  |  |  |
+| 12 | Tarjeta | Acalyptratae: hábito y daño |  |  |  | — |  |
+| 13 | Emparejar | Empareja cada familia de Acalyptratae con su hábito o su daño. |  |  |  |  |  |
+| 14 | Opción múltiple | ¿Qué deja la hembra de Tephritidae en un fruto verde? |  |  |  |  |  |
+| 15 | Opción múltiple | ¿Por qué las Drosophilidae no son verdaderas moscas de la fruta? |  |  |  |  |  |
+| 16 | Opción múltiple | ¿Qué géneros son clave en Tephritidae? |  |  |  |  |  |
+| 17 | Completar | Las larvas de Agromyzidae causan […] en las hojas al alimentarse del mesófilo. |  |  |  |  |  |
+| 18 | Tarjeta | Calyptratae: hábito y daño |  |  |  | — |  |
+| 19 | Emparejar | Empareja cada familia de Calyptratae con su hábito. |  |  |  |  |  |
+| 20 | Opción múltiple | ¿Qué aclara el docente sobre los Tachinidae? |  |  |  |  |  |
+| 21 | Opción múltiple | ¿Qué barrenador controlan los Tachinidae en la caña de azúcar del Valle del Cauca? |  |  |  |  |  |
+
 ### Agro · Plagas fitófagas
 
 _4 tarjetas de repaso y 11 preguntas._

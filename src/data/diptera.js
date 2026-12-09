@@ -2513,7 +2513,7 @@ const COURSE = {
                 "Antenas con más de 6 a 7 segmentos: Nematocera",
                 "Pupa obtecta y larva eucéfala: se confirma Nematocera",
                 "Zancudos gigantescos de patas muy largas y quebradizas",
-                "Sutura transversal en forma de 'V' en el mesonoto: Tipulidae (larvas saprófagas; a veces dañan raíces de plántulas y pastos)",
+                "Sutura transversal en forma de 'V' en el mesonoto: Tipulidae (saprófago; no crea la herida de la raíz)",
               ],
               explanation:
                 "Primero el bloque, luego el aspecto general (patas larguísimas y quebradizas) y al final la sutura en 'V' del mesonoto.",
@@ -2563,7 +2563,7 @@ const COURSE = {
                 "Antenas cortas con arista o estilo: Brachycera",
                 "Antena con espina o estilo y larvas con ganchos bucales: Brachycera basal",
                 "Caracteres especiales: subgrupo A de los Brachycera basales",
-                "Celda discal poligonal redondeada y fenestras abdominales transparentes: Stratiomyidae (larvas saprófagas; plaga secundaria ocasional en banano)",
+                "Celda discal poligonal redondeada y fenestras abdominales transparentes: Stratiomyidae (saprófago; registrada en banano)",
               ],
               explanation:
                 "Antena corta, luego el grupo basal y su subgrupo A. La familia se reconoce por la celda discal poligonal del ala y por las fenestras transparentes del abdomen.",
@@ -2651,7 +2651,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas carpófagas de oviscapto alargado: Tephritoidea",
-                "Alas infuscadas con bandas y vena Sc doblada a 90° hacia la costa: Tephritidae (fitófago carpófago; daño: pudrición y caída del fruto)",
+                "Alas infuscadas con bandas y vena Sc doblada a 90° hacia la costa: Tephritidae (fitófago carpófago; daño: galerías en el fruto, pudrición y caída)",
               ],
               explanation:
                 "Tras ubicar a Tephritoidea por el oviscapto alargado, Tephritidae se distingue de Lonchaeidae por sus alas infuscadas con bandas y su vena Sc acodada.",
@@ -2687,10 +2687,10 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas carpófagas de oviscapto alargado: Tephritoidea",
-                "Carpófaga asociada a flores y frutos de piña: Richardiidae (carpófago; daño: frutos de piña)",
+                "Asociada a la piña, dentro de Tephritoidea: Richardiidae (suele ser saprófaga; daño mínimo)",
               ],
               explanation:
-                "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña.",
+                "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña. La grabación aclara que suele ser saprófaga y que no hace mucho daño.",
             },
             {
               image: {
@@ -2741,7 +2741,7 @@ const COURSE = {
                 "Pupa coarctata y arista: Cyclorrhapha",
                 "Halterios libres, sin calípteros opacos: Acalyptratae",
                 "Moscas pequeñas: subgrupo B de los Acalyptratae",
-                "Setas postocelares convergentes, que se cruzan, y arista plumosa: Drosophilidae (saprófago secundario de fruta fermentada)",
+                "Setas postocelares convergentes, que se cruzan, y arista plumosa: Drosophilidae (saprófago oportunista; no es plaga primaria)",
               ],
               explanation:
                 "Sus setas postocelares convergen y se cruzan, al contrario de Agromyzidae, y tiene la arista antenal marcadamente plumosa.",
@@ -2836,6 +2836,334 @@ const COURSE = {
               ],
               explanation:
                 "Como Sarcophagidae, tiene el subescutelo plano y el meron con setas. Se separa por el cuerpo verde o azul metálico y por tener 2 o 3 setas notopleurales.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
+        // 5c. Hábitos y daño, según la grabación de la clase.
+        // ----------------------------------------------------------------
+        {
+          id: "fam-habitos",
+          title: "Hábitos y daño",
+          icon: "🌿",
+          exercises: [
+            {
+              type: "info",
+              title: "Nematocera: hábito y daño",
+              bullets: [
+                "El orden Diptera tiene una diversidad extrema de hábitos alimentarios: parasitoides, saprófagos, xilófagos, sarcófagos, depredadores, hematófagos, fitosaprófagos y antófagos, entre otros.",
+                "Cecidomyiidae: cecidófagos o agallícolas, endófitos en flores, inflorescencias y granos. La larva perfora y consume flores y granos de trigo, y son muy importantes en floricultura, tomate, hortalizas y sorgo. La agalla no la fabrica el insecto sino la planta, como reacción defensiva, por hiperplasia e hipertrofia celular.",
+                "Ceratopogonidae (Forcipomyia): adultos polinizadores y larvas saprófagas en la hojarasca del suelo. No se menciona daño: Forcipomyia es el polinizador especializado e indispensable de las flores diminutas del cacao, y penetra su estructura tubular hasta el estilo.",
+                "Bibionidae: saprófagos. Los adultos son polinizadores y consumen néctar floral. No se menciona daño agrícola: polinizan orquídeas de vainilla (Dilophus).",
+                "Sciaridae: saprófagos, algunos coprófagos y micófagos. Por su hábito micófago, Sciara es una plaga importante en cultivos de hongos.",
+                "Tipulidae: saprófagos en ambientes muy húmedos o semiacuáticos. No causan daño primario: aunque algunos agricultores se alarman al verlas en raíces, no crean la herida. Se alimentan solo de la parte muerta o en descomposición, tras una lesión previa.",
+                "Culicidae: hematófagos. El daño es médico, no agrícola: pican a humanos y otros animales y transmiten enfermedades importantes para la salud humana.",
+                "Psychodidae: asociadas a lugares muy húmedos («moscas del baño»). No se detalla un término trófico ni se menciona daño agrícola ni médico.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de Nematocera con su hábito o su daño.",
+              pairs: [
+                {
+                  left: "Cecidomyiidae",
+                  right:
+                    "Cecidófago: agallas en flores y granos de trigo, tomate y sorgo",
+                },
+                {
+                  left: "Ceratopogonidae",
+                  right: "Adultos polinizadores del cacao; larvas saprófagas",
+                },
+                {
+                  left: "Sciaridae",
+                  right: "Micófago: plaga en cultivos de hongos (Sciara)",
+                },
+                {
+                  left: "Tipulidae",
+                  right: "Saprófago: no crea la herida de la raíz",
+                },
+                {
+                  left: "Culicidae",
+                  right: "Hematófago: transmite enfermedades",
+                },
+              ],
+              explanation:
+                "Cada familia tiene un hábito propio. Solo Cecidomyiidae y Sciaridae se señalan como plaga, y Culicidae tiene un impacto médico.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Quién fabrica la agalla de las Cecidomyiidae?",
+              options: [
+                "La planta, como reacción defensiva por hiperplasia e hipertrofia celular",
+                "La larva, con una secreción propia",
+                "La hembra, con su ovipositor",
+                "Un hongo asociado a la larva",
+              ],
+              answer: 0,
+              explanation:
+                "El insecto induce la reacción, pero la protuberancia es una respuesta de la planta.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "Un agricultor ve larvas de Tipulidae en raíces dañadas. ¿Qué enfatiza el docente?",
+              options: [
+                "No crean la herida: se alimentan de la parte muerta o en descomposición tras una lesión previa",
+                "Perforan raíces sanas y son plaga primaria",
+                "Inducen agallas en la raíz",
+                "Succionan la savia de la raíz",
+              ],
+              answer: 0,
+              explanation: "Las Tipulidae no causan daño primario.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué papel cumple Forcipomyia (Ceratopogonidae) en el cacao?",
+              options: [
+                "Es el polinizador especializado e indispensable de sus flores diminutas",
+                "Perfora las mazorcas",
+                "Forma agallas en las flores",
+                "Es una plaga de las raíces",
+              ],
+              answer: 0,
+              explanation:
+                "Forcipomyia penetra la estructura tubular de la flor hasta el estilo.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "Por su hábito micófago, Sciara es una plaga importante en cultivos de ___.",
+              answer: "hongos",
+              accepted: ["hongos", "hongo"],
+              explanation:
+                "Sciaridae es micófaga: su larva se alimenta de hongos.",
+            },
+            {
+              type: "info",
+              title: "Brachycera basal: hábito y daño",
+              bullets: [
+                "Stratiomyidae: saprófagas, degradadoras de residuos orgánicos. Las «moscas soldado» se crían para alimento animal por su alto porcentaje proteico. Solo se menciona un registro en banano, sin describir un daño mecánico específico.",
+                "Tabanidae: hematófagas, sobre todo las hembras, que necesitan sangre para producir huevos y ovipositar. Su aparato bucal es cortador-lameador. El impacto es pecuario y humano, no vegetal: cortan la piel de mamíferos (ganado y humanos) para lamer sangre.",
+                "Syrphidae: los adultos son polinizadores y las larvas son depredadoras de áfidos y otros insectos pequeños. No se menciona daño: cumplen un doble rol benéfico, en la polinización y en el control biológico.",
+                "Asilidae («moscas ladronas»): depredadoras. Capturan presas al vuelo, incluso insectos mucho más grandes que ellas. No se menciona daño.",
+                "Dolichopodidae: depredadoras de ácaros, áfidos, trips y moscas pequeñas. No se menciona daño.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de Brachycera basal con su hábito.",
+              pairs: [
+                {
+                  left: "Stratiomyidae",
+                  right:
+                    "Saprófaga; se cría como alimento animal por su proteína",
+                },
+                {
+                  left: "Tabanidae",
+                  right: "Hembras hematófagas que cortan la piel del ganado",
+                },
+                {
+                  left: "Syrphidae",
+                  right: "Adultos polinizadores; larvas depredadoras de áfidos",
+                },
+                {
+                  left: "Dolichopodidae",
+                  right:
+                    "Depredadora de ácaros, áfidos, trips y moscas pequeñas",
+                },
+              ],
+              explanation:
+                "Los hábitos de estas familias van de saprófago a hematófago, polinizador y depredador.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Por qué las hembras de Tabanidae necesitan sangre?",
+              options: [
+                "Para producir huevos y ovipositar",
+                "Para alimentar a sus larvas con sangre",
+                "Para polinizar flores",
+                "Para defenderse de depredadores",
+              ],
+              answer: 0,
+              explanation:
+                "Con su aparato bucal cortador-lameador cortan la piel y lamen la sangre.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué doble rol benéfico cumple Syrphidae?",
+              options: [
+                "Polinización por los adultos y control biológico por las larvas",
+                "Degradación de residuos y alimento animal",
+                "Control de gusaneras y de zancudos",
+                "Parasitismo de orugas y de áfidos",
+              ],
+              answer: 0,
+              explanation:
+                "Los adultos polinizan y las larvas depredan áfidos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué capturan al vuelo las Asilidae?",
+              options: [
+                "Presas, incluso insectos mucho más grandes que ellas",
+                "Solo mosquitos diminutos",
+                "Polen y néctar",
+                "Semillas del suelo",
+              ],
+              answer: 0,
+              explanation: "Son depredadoras conocidas como «moscas ladronas».",
+            },
+            {
+              type: "info",
+              title: "Acalyptratae: hábito y daño",
+              bullets: [
+                "Tephritidae: carpófagas en estado larval, endófitas dentro de los frutos. Los adultos son ocasionalmente nectarívoros o polinizadores. Es plaga primaria, la verdadera mosca de la fruta. La hembra perfora frutos verdes y deja un orificio externo minúsculo, casi invisible, y la larva excava galerías internas llenas de excrementos. Afecta mango, guayaba, anonas y papaya (curvicauda). Géneros clave: Anastrepha y Ceratitis.",
+                "Lonchaeidae: carpófagas, dentro de Tephritoidea. Se indica su importancia en flores y en piña, sin describir síntomas detallados.",
+                "Richardiidae: la grabación la ubica en Tephritoidea, pero señala que suele ser mayormente saprófaga. Se asocia con piña en la presentación del grupo, pero el docente aclara que, como saprófaga, no hace mucho daño.",
+                "Phoridae: algunas son fitófagas y otras saprófagas. No se menciona daño ni cultivo específico.",
+                "Agromyzidae («moscas minadoras»): endófitas filófagas. La larva consume el mesófilo foliar y causa minaduras en las hojas (Liriomyza y Melanagromyza). No se especifican cultivos.",
+                "Drosophilidae («moscas vinagreras»): oportunistas y saprófagas. No causan daño primario: aunque las llaman «moscas de la fruta», no lo son. Solo invaden fruta que ya está en descomposición.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de Acalyptratae con su hábito o su daño.",
+              pairs: [
+                {
+                  left: "Tephritidae",
+                  right: "Carpófaga: galerías con excrementos en frutos verdes",
+                },
+                {
+                  left: "Agromyzidae",
+                  right: "Minadora: consume el mesófilo de la hoja",
+                },
+                {
+                  left: "Drosophilidae",
+                  right: "Saprófaga de fruta que ya está en descomposición",
+                },
+                {
+                  left: "Richardiidae",
+                  right: "Mayormente saprófaga: no hace mucho daño",
+                },
+                {
+                  left: "Phoridae",
+                  right: "Algunas fitófagas y otras saprófagas",
+                },
+              ],
+              explanation:
+                "Solo Tephritidae es plaga primaria clara. Agromyzidae daña las hojas y Drosophilidae, Richardiidae y Phoridae no causan daño primario.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué deja la hembra de Tephritidae en un fruto verde?",
+              options: [
+                "Un orificio externo minúsculo, casi invisible",
+                "Una agalla visible en la cáscara",
+                "Una mina en serpentina",
+                "Un corte semicircular",
+              ],
+              answer: 0,
+              explanation:
+                "Por dentro, la larva excava galerías llenas de excrementos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Por qué las Drosophilidae no son verdaderas moscas de la fruta?",
+              options: [
+                "Solo invaden fruta que ya está en descomposición",
+                "Porque son depredadoras",
+                "Porque atacan solo frutos verdes",
+                "Porque se alimentan de semillas",
+              ],
+              answer: 0,
+              explanation:
+                "La verdadera mosca de la fruta es Tephritidae, una plaga primaria.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué géneros son clave en Tephritidae?",
+              options: [
+                "Anastrepha y Ceratitis",
+                "Liriomyza y Melanagromyza",
+                "Delia y Sciara",
+                "Forcipomyia y Dilophus",
+              ],
+              answer: 0,
+              explanation:
+                "Liriomyza y Melanagromyza son géneros de Agromyzidae.",
+            },
+            {
+              type: "fill-blank",
+              prompt:
+                "Las larvas de Agromyzidae causan ___ en las hojas al alimentarse del mesófilo.",
+              answer: "minaduras",
+              accepted: ["minaduras", "minaduras en serpentina", "minas"],
+              explanation: "Por eso se les llama moscas minadoras.",
+            },
+            {
+              type: "info",
+              title: "Calyptratae: hábito y daño",
+              bullets: [
+                "Muscidae: saprófagas (moscas caseras que rondan alimentos). No se menciona daño agrícola ni pecuario en la grabación.",
+                "Fanniidae: no se menciona hábito ni daño. Solo se nombra por encima, por su complejidad taxonómica para la práctica.",
+                "Anthomyiidae: larvas espermófagas (Delia). Daño: se alimentan directamente de las semillas que están en el suelo.",
+                "Tachinidae: larvas parasitoides, no depredadoras, de otros insectos, principalmente larvas de Lepidoptera, a las que detienen el desarrollo. No causan daño: son las moscas más importantes en el control biológico, por ejemplo del barrenador Diatraea en caña de azúcar en el Valle del Cauca.",
+                "Sarcophagidae: sarcófagas, asociadas a tejido animal o materia en descomposición. No se menciona daño agrícola ni pecuario.",
+                "Calliphoridae: necrófagas y saprófagas. En esta grabación no se menciona daño, ni miasis.",
+              ],
+            },
+            {
+              type: "match",
+              prompt: "Empareja cada familia de Calyptratae con su hábito.",
+              pairs: [
+                {
+                  left: "Muscidae",
+                  right: "Saprófaga: moscas caseras que rondan alimentos",
+                },
+                {
+                  left: "Anthomyiidae",
+                  right: "Espermófaga: semillas en el suelo (Delia)",
+                },
+                {
+                  left: "Tachinidae",
+                  right:
+                    "Parasitoide de larvas de Lepidoptera; control biológico",
+                },
+                {
+                  left: "Sarcophagidae",
+                  right: "Sarcófaga: tejido animal o materia en descomposición",
+                },
+                { left: "Calliphoridae", right: "Necrófaga y saprófaga" },
+              ],
+              explanation:
+                "Tachinidae es la familia benéfica, Anthomyiidae es la que daña semillas y las demás son saprófagas, sarcófagas o necrófagas.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué aclara el docente sobre los Tachinidae?",
+              options: [
+                "Son parasitoides, no depredadoras",
+                "Son depredadoras de áfidos",
+                "Son saprófagas",
+                "Son hematófagas",
+              ],
+              answer: 0,
+              explanation:
+                "Sus larvas parasitan insectos, principalmente larvas de Lepidoptera, y detienen el desarrollo del hospedante.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué barrenador controlan los Tachinidae en la caña de azúcar del Valle del Cauca?",
+              options: ["Diatraea", "Anastrepha", "Delia", "Liriomyza"],
+              answer: 0,
+              explanation:
+                "Son las moscas más importantes en el control biológico.",
             },
           ],
         },

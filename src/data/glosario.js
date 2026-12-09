@@ -163,7 +163,7 @@
       "Drosophilidae",
       C.FAM,
       "Moscas del vinagre. Tienen arista plumosa o pectada y setas postocelares convergentes.",
-      ["moscas del vinagre"],
+      ["moscas del vinagre", "moscas vinagreras"],
     ],
     [
       "Muscidae",
@@ -1396,6 +1396,12 @@
         "Anastrepha spp.",
       ],
       ["anastrepha", "ceratitis", "rhagoletis"],
+    ],
+    [
+      "Sciara",
+      C.FAM,
+      "Género de Sciaridae. Por su hábito micófago, es una plaga importante en cultivos de hongos.",
+      [],
     ],
     [
       "Delia",

@@ -82,7 +82,8 @@ especiales o vértex hendido), Acalyptratae (halterios libres) y Calyptratae
 presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
 lección con las familias, sus caracteres diagnósticos y sus hábitos. Una lección de
 Identificación pide ordenar los filtros, del primero al último, que llevan a cada una de
-las 23 familias de esos bloques. Tres módulos finales
+las 23 familias de esos bloques. Una lección de **Hábitos y daño**, basada en la grabación
+de la clase, repasa el hábito alimentario y el daño de cada familia. Tres módulos finales
 recorren la **importancia económica** de las familias en el agro, con sus **hábitos
 alimentarios** y géneros representativos: plagas fitófagas, benéficos en el manejo
 integrado de plagas (parasitoides, depredadores y polinizadores) y familias de impacto
