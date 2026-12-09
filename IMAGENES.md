@@ -319,6 +319,37 @@ _1 tarjeta de repaso y 23 preguntas._
 | 23 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. | `Sarcophagidae.JPG` |  |  |  | ✅ |
 | 24 | Ordenar | Ordena los filtros que llevan a Calliphoridae, del primero al último. | `Calliphoridae.jpg` |  |  |  | ✅ |
 
+### Reconocimiento por foto
+
+_1 tarjeta de repaso y 23 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Reconocimiento por foto |  |  |  | — |  |
+| 2 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Cecidomyiidae.JPG` |  |  |  | ✅ |
+| 3 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Ceratopogonidae.JPG` |  |  |  | ✅ |
+| 4 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Bibionidae.JPG` |  |  |  | ✅ |
+| 5 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Sciaridae.JPG` |  |  |  | ✅ |
+| 6 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Tipulidae.JPG` |  |  |  | ✅ |
+| 7 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Culicidae.JPG` |  |  |  | ✅ |
+| 8 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Psychodidae.jpg` |  |  |  | ✅ |
+| 9 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Stratiomyidae.JPG` |  |  |  | ✅ |
+| 10 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Tabanidae.JPG` |  |  |  | ✅ |
+| 11 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Syrphidae2.jpg` |  |  |  | ✅ |
+| 12 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Asilidae2.jpg` |  |  |  | ✅ |
+| 13 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Dolichopodidae2.jpg` |  |  |  | ✅ |
+| 14 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Tephritidae.jpg` |  |  |  | ✅ |
+| 15 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Lonchaeidae.jpg` |  |  |  | ✅ |
+| 16 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Richardiidae.jpg` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Phoridae.jpg` |  |  |  | ✅ |
+| 18 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Agromyzidae.JPG` |  |  |  | ✅ |
+| 19 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Drosophilidae.JPG` |  |  |  | ✅ |
+| 20 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Muscidae.jpg` |  |  |  | ✅ |
+| 21 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Anthomyiidae.JPG` |  |  |  | ✅ |
+| 22 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Tachinidae.jpg` |  |  |  | ✅ |
+| 23 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Sarcophagidae.JPG` |  |  |  | ✅ |
+| 24 | Completar | ¿Qué familia de Diptera es este insecto? Escribe su nombre. | `Calliphoridae.jpg` |  |  |  | ✅ |
+
 ### Hábitos y daño
 
 _4 tarjetas de repaso y 17 preguntas._
@@ -438,6 +469,42 @@ _4 tarjetas de repaso y 25 preguntas._
 | 28 | Ordenar | Ordena los filtros que llevan a Gelastocoridae, del primero al último. | `Gelastocoridae.jpg` |  |  |  | ✅ |
 | 29 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. | `Gerridae.png` |  |  |  | ✅ |
 
+### Reconocimiento por foto
+
+_1 tarjeta de repaso y 25 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Reconocimiento por foto |  |  |  | — |  |
+| 2 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Thyreocoridae.png` |  |  |  | ✅ |
+| 3 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Cydnidae.jpg` |  |  |  | ✅ |
+| 4 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Scutelleridae.jpg` |  |  |  | ✅ |
+| 5 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Pentatomidae.jpg` |  |  |  | ✅ |
+| 6 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Blissidae.jpg` |  |  |  | ✅ |
+| 7 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Geocoridae.png` |  |  |  | ✅ |
+| 8 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Lygaeidae.png` |  |  |  | ✅ |
+| 9 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Coreidae.png` |  |  |  | ✅ |
+| 9 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Coreidae2.png` |  |  |  | ✅ |
+| 10 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Alydidae.png` |  |  |  | ✅ |
+| 11 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Pyrrhocoridae.png` |  |  |  | ✅ |
+| 11 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Pyrrhocoridae1.png` |  |  |  | ✅ |
+| 12 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Largidae.png` |  |  |  | ✅ |
+| 13 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Miridae.png` |  |  |  | ✅ |
+| 14 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Anthocoridae.png` |  |  |  | ✅ |
+| 15 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Nabidae.png` |  |  |  | ✅ |
+| 16 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Tingidae.png` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Reduviidae.png` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Reduviidae2.jpg` |  |  |  | ✅ |
+| 18 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Cimicidae.png` |  |  |  | ✅ |
+| 19 | Completar | ¿A qué infraorden de Heteroptera pertenece este insecto? Escribe su nombre. | `Leptopodomorpha.png` |  |  |  | ✅ |
+| 20 | Completar | ¿A qué infraorden de Heteroptera pertenece este insecto? Escribe su nombre. | `Dipsocoromorpha.png` |  |  |  | ✅ |
+| 21 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Notonectidae.png` |  |  |  | ✅ |
+| 22 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Corixidae.jpg` |  |  |  | ✅ |
+| 23 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Nepidae.png` |  |  |  | ✅ |
+| 24 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Belostomatidae.png` |  |  |  | ✅ |
+| 25 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Gelastocoridae.jpg` |  |  |  | ✅ |
+| 26 | Completar | ¿Qué familia de Heteroptera es este insecto? Escribe su nombre. | `Gerridae.png` |  |  |  | ✅ |
+
 ### Hábitos y daño
 
 _4 tarjetas de repaso y 16 preguntas._
@@ -507,6 +574,45 @@ _3 tarjetas de repaso y 18 preguntas._
 | 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae.jpg` |  |  |  | ✅ |
 | 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae1.jpg` |  |  |  | ✅ |
 | 21 | Ordenar | Ordena los filtros que llevan a Agaonidae, del primero al último. | `Agaonidae.jpg` |  |  |  | ✅ |
+
+### Reconocimiento por foto
+
+_1 tarjeta de repaso y 18 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Reconocimiento por foto |  |  |  | — |  |
+| 2 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Argidae.jpg` |  |  |  | ✅ |
+| 2 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Argidae1.png` |  |  |  | ✅ |
+| 3 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Pergidae.jpg` |  |  |  | ✅ |
+| 4 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Tenthredinidae.jpg` |  |  |  | ✅ |
+| 4 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Tenthredinidae1.jpg` |  |  |  | ✅ |
+| 5 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Siricidae.png` |  |  |  | ✅ |
+| 6 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Vespidae.jpg` |  |  |  | ✅ |
+| 6 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Vespidae1.jpg` |  |  |  | ✅ |
+| 7 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Pompilidae.jpg` |  |  |  | ✅ |
+| 7 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Pompilidae1.jpg` |  |  |  | ✅ |
+| 8 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Scoliidae.jpg` |  |  |  | ✅ |
+| 8 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Scoliidae1.jpg` |  |  |  | ✅ |
+| 9 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Formicidae.jpg` |  |  |  | ✅ |
+| 10 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Sphecidae.jpg` |  |  |  | ✅ |
+| 10 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Sphecidae1.jpg` |  |  |  | ✅ |
+| 11 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Crabronidae.png` |  |  |  | ✅ |
+| 12 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Apidae.jpg` |  |  |  | ✅ |
+| 12 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Apidae1.jpg` |  |  |  | ✅ |
+| 13 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Megachilidae.jpg` |  |  |  | ✅ |
+| 13 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Megachilidae1.jpg` |  |  |  | ✅ |
+| 14 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Halictidae.jpg` |  |  |  | ✅ |
+| 14 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Halictidae1.jpg` |  |  |  | ✅ |
+| 15 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Colletidae.jpg` |  |  |  | ✅ |
+| 15 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Colletidae1.jpg` |  |  |  | ✅ |
+| 16 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Andrenidae.png` |  |  |  | ✅ |
+| 16 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Andrenidae1.png` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Ichneumonidae.jpg` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Ichneumonidae1.jpg` |  |  |  | ✅ |
+| 18 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Braconidae.jpg` |  |  |  | ✅ |
+| 18 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Braconidae1.jpg` |  |  |  | ✅ |
+| 19 | Completar | ¿Qué familia de Hymenoptera es este insecto? Escribe su nombre. | `Agaonidae.jpg` |  |  |  | ✅ |
 
 ### Hábitos y daño
 

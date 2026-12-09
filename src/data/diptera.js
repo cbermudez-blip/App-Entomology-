@@ -2840,6 +2840,324 @@ const COURSE = {
           ],
         },
         // ----------------------------------------------------------------
+        // 5b-bis. Reconocimiento por foto: se muestra el insecto y se escribe el nombre.
+        // ----------------------------------------------------------------
+        {
+          id: "fam-foto",
+          title: "Reconocimiento por foto",
+          icon: "📷",
+          exercises: [
+            {
+              type: "info",
+              title: "Reconocimiento por foto",
+              bullets: [
+                "Verás la foto de un insecto del grupo Diptera. Escribe el nombre de su familia.",
+                "Al responder, verás un breve resumen de sus caracteres diagnósticos.",
+                "Si la foto trae dos imágenes, ambas son del mismo grupo.",
+              ],
+            },
+            {
+              image: {
+                src: "./images/Cecidomyiidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Cecidomyiidae",
+              accepted: ["Cecidomyiidae"],
+              explanation:
+                "Es Cecidomyiidae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; insectos de tamaño diminuto; agallas foliares o florales por hiperplasia e hipertrofia.",
+            },
+            {
+              image: {
+                src: "./images/Ceratopogonidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Ceratopogonidae",
+              accepted: ["Ceratopogonidae"],
+              explanation:
+                "Es Ceratopogonidae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; jejenes diminutos; piezas bucales adaptadas a flores tubulares pequeñas.",
+            },
+            {
+              image: {
+                src: "./images/Bibionidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Bibionidae",
+              accepted: ["Bibionidae"],
+              explanation:
+                "Es Bibionidae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; cuerpo y alas totalmente negros; ojos redondeados que abarcan casi toda la cabeza.",
+            },
+            {
+              image: {
+                src: "./images/Sciaridae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Sciaridae",
+              accepted: ["Sciaridae"],
+              explanation:
+                "Es Sciaridae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; moscas negras de antenas largas y delgadas; ojos reniformes casi unidos por arriba, con puente ocular.",
+            },
+            {
+              image: {
+                src: "./images/Tipulidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Tipulidae",
+              accepted: ["Tipulidae"],
+              explanation:
+                "Es Tipulidae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; zancudos gigantescos de patas muy largas y quebradizas; sutura transversal en forma de 'V' en el mesonoto.",
+            },
+            {
+              image: {
+                src: "./images/Culicidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Culicidae",
+              accepted: ["Culicidae"],
+              explanation:
+                "Es Culicidae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; zancudos con probóscide alargada, adaptada a la punción y la succión.",
+            },
+            {
+              image: {
+                src: "./images/Psychodidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Psychodidae",
+              accepted: ["Psychodidae"],
+              explanation:
+                "Es Psychodidae. Grupo: Nematocera. Caracteres diagnósticos: pupa obtecta y larva eucéfala; mosquitas muy pequeñas y vellosas; asociadas a la alta humedad, las «moscas del baño».",
+            },
+            {
+              image: {
+                src: "./images/Stratiomyidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Stratiomyidae",
+              accepted: ["Stratiomyidae"],
+              explanation:
+                "Es Stratiomyidae. Grupo: Brachycera, Brachycera basal, subgrupo A (caracteres especiales). Caracteres diagnósticos: celda discal poligonal redondeada y fenestras abdominales transparentes.",
+            },
+            {
+              image: {
+                src: "./images/Tabanidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Tabanidae",
+              accepted: ["Tabanidae"],
+              explanation:
+                "Es Tabanidae. Grupo: Brachycera, Brachycera basal, subgrupo A (caracteres especiales). Caracteres diagnósticos: alas infuscadas, calípteros desarrollados y aparato bucal cortador-lameador.",
+            },
+            {
+              image: {
+                src: "./images/Syrphidae2.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Syrphidae",
+              accepted: ["Syrphidae"],
+              explanation:
+                "Es Syrphidae. Grupo: Brachycera, Brachycera basal, subgrupo A (caracteres especiales). Caracteres diagnósticos: mimetismo con abejas y avispas, vuelo suspendido y cara prolongada; vena spuria que cruza la transversal r-m sin alcanzar el margen.",
+            },
+            {
+              image: {
+                src: "./images/Asilidae2.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Asilidae",
+              accepted: ["Asilidae"],
+              explanation:
+                "Es Asilidae. Grupo: Brachycera, Brachycera basal, subgrupo B (vértex hendido). Caracteres diagnósticos: ocelos sobre una elevación y «bigote» de cerdas rígidas en la cara, el místico.",
+            },
+            {
+              image: {
+                src: "./images/Dolichopodidae2.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Dolichopodidae",
+              accepted: ["Dolichopodidae"],
+              explanation:
+                "Es Dolichopodidae. Grupo: Brachycera, Brachycera basal, subgrupo B (vértex hendido). Caracteres diagnósticos: moscas pequeñas verdes o bronce metálico, de patas largas y esbeltas; alas manchadas y engrosamiento en la unión de la vena r-m.",
+            },
+            {
+              image: {
+                src: "./images/Tephritidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Tephritidae",
+              accepted: ["Tephritidae"],
+              explanation:
+                "Es Tephritidae. Grupo: Brachycera, Cyclorrhapha, Acalyptratae, Tephritoidea. Caracteres diagnósticos: alas infuscadas con bandas y vena Sc doblada a 90° hacia la costa.",
+            },
+            {
+              image: {
+                src: "./images/Lonchaeidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Lonchaeidae",
+              accepted: ["Lonchaeidae"],
+              explanation:
+                "Es Lonchaeidae. Grupo: Brachycera, Cyclorrhapha, Acalyptratae, Tephritoidea. Caracteres diagnósticos: alas hialinas, cuerpo oscuro metalizado y un par de setas laterales en el primer urómero.",
+            },
+            {
+              image: {
+                src: "./images/Richardiidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Richardiidae",
+              accepted: ["Richardiidae"],
+              explanation:
+                "Es Richardiidae. Grupo: Brachycera, Cyclorrhapha, Acalyptratae, Tephritoidea. Caracteres diagnósticos: asociada a la piña, dentro de Tephritoidea.",
+            },
+            {
+              image: {
+                src: "./images/Phoridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Phoridae",
+              accepted: ["Phoridae"],
+              explanation:
+                "Es Phoridae. Grupo: Brachycera, Cyclorrhapha, Acalyptratae, moscas pequeñas. Caracteres diagnósticos: noto jorobado, pedicelo antenal esférico y fémures posteriores ensanchados.",
+            },
+            {
+              image: {
+                src: "./images/Agromyzidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Agromyzidae",
+              accepted: ["Agromyzidae"],
+              explanation:
+                "Es Agromyzidae. Grupo: Brachycera, Cyclorrhapha, Acalyptratae, moscas pequeñas. Caracteres diagnósticos: moscas diminutas con setas postocelares divergentes.",
+            },
+            {
+              image: {
+                src: "./images/Drosophilidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Drosophilidae",
+              accepted: ["Drosophilidae"],
+              explanation:
+                "Es Drosophilidae. Grupo: Brachycera, Cyclorrhapha, Acalyptratae, moscas pequeñas. Caracteres diagnósticos: setas postocelares convergentes, que se cruzan, y arista plumosa.",
+            },
+            {
+              image: {
+                src: "./images/Muscidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Muscidae",
+              accepted: ["Muscidae"],
+              explanation:
+                "Es Muscidae. Grupo: Brachycera, Cyclorrhapha, Calyptratae. Caracteres diagnósticos: meron desnudo; subescutelo plano y sin microquetas.",
+            },
+            {
+              image: {
+                src: "./images/Anthomyiidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Anthomyiidae",
+              accepted: ["Anthomyiidae"],
+              explanation:
+                "Es Anthomyiidae. Grupo: Brachycera, Cyclorrhapha, Calyptratae. Caracteres diagnósticos: meron desnudo; subescutelo con microquetas erectas en el borde ventral.",
+            },
+            {
+              image: {
+                src: "./images/Tachinidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Tachinidae",
+              accepted: ["Tachinidae"],
+              explanation:
+                "Es Tachinidae. Grupo: Brachycera, Cyclorrhapha, Calyptratae. Caracteres diagnósticos: meron con hilera de setas rígidas; subescutelo convexo y embombado; arista desnuda y cerdas espiniformes.",
+            },
+            {
+              image: {
+                src: "./images/Sarcophagidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Sarcophagidae",
+              accepted: ["Sarcophagidae"],
+              explanation:
+                "Es Sarcophagidae. Grupo: Brachycera, Cyclorrhapha, Calyptratae. Caracteres diagnósticos: meron con hilera de setas rígidas; subescutelo plano y 4 setas notopleurales.",
+            },
+            {
+              image: {
+                src: "./images/Calliphoridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Diptera es este insecto? Escribe su nombre.",
+              answer: "Calliphoridae",
+              accepted: ["Calliphoridae"],
+              explanation:
+                "Es Calliphoridae. Grupo: Brachycera, Cyclorrhapha, Calyptratae. Caracteres diagnósticos: meron con hilera de setas rígidas; subescutelo plano, cuerpo verde o azul metálico y 2 o 3 setas notopleurales.",
+            },
+          ],
+        },
+        // ----------------------------------------------------------------
         // 5c. Hábitos y daño, según la grabación de la clase.
         // ----------------------------------------------------------------
         {
@@ -4162,6 +4480,365 @@ const COURSE = {
           ],
         },
         {
+          id: "het-foto",
+          title: "Reconocimiento por foto",
+          icon: "📷",
+          exercises: [
+            {
+              type: "info",
+              title: "Reconocimiento por foto",
+              bullets: [
+                "Verás la foto de un insecto del grupo Heteroptera. Escribe el nombre de su familia (o infraorden, según la foto).",
+                "Al responder, verás un breve resumen de sus caracteres diagnósticos.",
+                "Si la foto trae dos imágenes, ambas son del mismo grupo.",
+              ],
+            },
+            {
+              image: {
+                src: "./images/Thyreocoridae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Thyreocoridae",
+              accepted: ["Thyreocoridae"],
+              explanation:
+                "Es Thyreocoridae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 5–4 (antena de 5 y probóscide de 4 segmentos); escutelo muy grande, que cubre casi todo el abdomen y las alas; cuerpo aplanado, negro brillante u opaco, sin espinas tibiales fuertes y menor de 5 a 6 mm.",
+            },
+            {
+              image: {
+                src: "./images/Cydnidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Cydnidae",
+              accepted: ["Cydnidae"],
+              explanation:
+                "Es Cydnidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 5–4 (antena de 5 y probóscide de 4 segmentos); escutelo triangular que llega hasta la base de la membrana alar; coloración oscura y patas con tibias muy espinosas.",
+            },
+            {
+              image: {
+                src: "./images/Scutelleridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Scutelleridae",
+              accepted: ["Scutelleridae"],
+              explanation:
+                "Es Scutelleridae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 5–4 (antena de 5 y probóscide de 4 segmentos); escutelo muy grande, que cubre casi todo el abdomen y las alas; colores variados y manchas, cuerpo distendido y tamaño de 10 mm o más.",
+            },
+            {
+              image: {
+                src: "./images/Pentatomidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Pentatomidae",
+              accepted: ["Pentatomidae"],
+              explanation:
+                "Es Pentatomidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 5–4 (antena de 5 y probóscide de 4 segmentos); escutelo triangular mediano, que no recubre todo el abdomen.",
+            },
+            {
+              image: {
+                src: "./images/Blissidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Blissidae",
+              accepted: ["Blissidae"],
+              explanation:
+                "Es Blissidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); pocas venas en la membrana, de 4 a 5 (Lygaeoidea); alas cortas que no cubren todo el abdomen y tamaño pequeño, de unos 5 mm.",
+            },
+            {
+              image: {
+                src: "./images/Geocoridae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Geocoridae",
+              accepted: ["Geocoridae"],
+              explanation:
+                "Es Geocoridae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); pocas venas en la membrana, de 4 a 5 (Lygaeoidea); cuerpo distendido, pequeño y con ojos pedunculados sobresalientes.",
+            },
+            {
+              image: {
+                src: "./images/Lygaeidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Lygaeidae",
+              accepted: ["Lygaeidae"],
+              explanation:
+                "Es Lygaeidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); pocas venas en la membrana, de 4 a 5 (Lygaeoidea); alas completas y ojos no pedunculados, por descarte; cuerpo robusto de unos 1,5 a 2 cm.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Coreidae.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Coreidae2.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Coreidae",
+              accepted: ["Coreidae"],
+              explanation:
+                "Es Coreidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); 8 o más venas en la membrana, tipo huella dactilar; ocelos presentes (Coreoidea); cabeza mucho más pequeña que el cuerpo, que es distendido; declive pronunciado («rodadero») hacia la cabeza y patas con expansiones foliáceas.",
+            },
+            {
+              image: {
+                src: "./images/Alydidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Alydidae",
+              accepted: ["Alydidae"],
+              explanation:
+                "Es Alydidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); 8 o más venas en la membrana, tipo huella dactilar; ocelos presentes (Coreoidea); cabeza del mismo ancho que el cuerpo, que es muy aplanado; perfil recto, sin declive, y patas largas y delgadas sin expansiones foliáceas.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Pyrrhocoridae.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Pyrrhocoridae1.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Pyrrhocoridae",
+              accepted: ["Pyrrhocoridae"],
+              explanation:
+                "Es Pyrrhocoridae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); más de 8 venas en la membrana; ocelos ausentes (Pyrrhocoroidea); cuerpo aplanado, ojos normales, pronoto con borde lateral marcado y sexto esterno abdominal visible.",
+            },
+            {
+              image: {
+                src: "./images/Largidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Largidae",
+              accepted: ["Largidae"],
+              explanation:
+                "Es Largidae. Grupo: Heteroptera, Pentatomomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); más de 8 venas en la membrana; ocelos ausentes (Pyrrhocoroidea); cuerpo robusto y distendido, ojos protuberantes y pronoto redondeado sin borde lateral.",
+            },
+            {
+              image: {
+                src: "./images/Miridae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Miridae",
+              accepted: ["Miridae"],
+              explanation:
+                "Es Miridae. Grupo: Heteroptera, Cimicomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); muesca cuneal en el ala anterior, que delimita un cúneo; 1 o 2 celdas cerradas en la membrana y ocelos ausentes.",
+            },
+            {
+              image: {
+                src: "./images/Anthocoridae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Anthocoridae",
+              accepted: ["Anthocoridae"],
+              explanation:
+                "Es Anthocoridae. Grupo: Heteroptera, Cimicomorpha. Caracteres diagnósticos: cúneo presente; labio de 3 segmentos, ocelos presentes y sin celdas en la membrana.",
+            },
+            {
+              image: {
+                src: "./images/Nabidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Nabidae",
+              accepted: ["Nabidae"],
+              explanation:
+                "Es Nabidae. Grupo: Heteroptera, Cimicomorpha. Caracteres diagnósticos: chinche depredadora clave en el control biológico, como Nabis sp..",
+            },
+            {
+              image: {
+                src: "./images/Tingidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Tingidae",
+              accepted: ["Tingidae"],
+              explanation:
+                "Es Tingidae. Grupo: Heteroptera, Cimicomorpha. Caracteres diagnósticos: fórmula 4–4 (antena de 4 y probóscide de 4 segmentos); esculturación reticulada, con aspecto de encaje, en pronoto, cabeza y hemiélitros.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Reduviidae.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Reduviidae2.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Reduviidae",
+              accepted: ["Reduviidae"],
+              explanation:
+                "Es Reduviidae. Grupo: Heteroptera, Cimicomorpha. Caracteres diagnósticos: fórmula 4–3 (antena de 4 y probóscide de 3 segmentos); cabeza en forma de diamante, separada del pronoto por una constricción estrecha; prosterno con sulco.",
+            },
+            {
+              image: {
+                src: "./images/Cimicidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Cimicidae",
+              accepted: ["Cimicidae"],
+              explanation:
+                "Es Cimicidae. Grupo: Heteroptera, Cimicomorpha. Caracteres diagnósticos: ectoparásito hematófago, de importancia médica y urbana; alas vestigiales, como la chinche de la cama (Cimex lectularius).",
+            },
+            {
+              image: {
+                src: "./images/Leptopodomorpha.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué infraorden de Heteroptera pertenece este insecto? Escribe su nombre.",
+              answer: "Leptopodomorpha",
+              accepted: ["Leptopodomorpha"],
+              explanation:
+                "Es Leptopodomorpha. Grupo: Heteroptera. Caracteres diagnósticos: chinches de zonas húmedas y riberas; corredoras y de hábito depredador.",
+            },
+            {
+              image: {
+                src: "./images/Dipsocoromorpha.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué infraorden de Heteroptera pertenece este insecto? Escribe su nombre.",
+              answer: "Dipsocoromorpha",
+              accepted: ["Dipsocoromorpha"],
+              explanation:
+                "Es Dipsocoromorpha. Grupo: Heteroptera. Caracteres diagnósticos: chinches de hojarasca y de tamaño diminuto, de 1,5 a 2,5 mm; antena larga en forma de látigo, con vellosidades largas.",
+            },
+            {
+              image: {
+                src: "./images/Notonectidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Notonectidae",
+              accepted: ["Notonectidae"],
+              explanation:
+                "Es Notonectidae. Grupo: Heteroptera, Nepomorpha. Caracteres diagnósticos: tamaño mayor que Corixidae y nada de espaldas; notum claro y esternón oscuro.",
+            },
+            {
+              image: {
+                src: "./images/Corixidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Corixidae",
+              accepted: ["Corixidae"],
+              explanation:
+                "Es Corixidae. Grupo: Heteroptera, Nepomorpha. Caracteres diagnósticos: tamaño más pequeño que Notonectidae; patas anteriores en forma de cuchara, notum oscuro y esternón claro.",
+            },
+            {
+              image: {
+                src: "./images/Nepidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Nepidae",
+              accepted: ["Nepidae"],
+              explanation:
+                "Es Nepidae. Grupo: Heteroptera, Nepomorpha. Caracteres diagnósticos: sifón respiratorio caudal.",
+            },
+            {
+              image: {
+                src: "./images/Belostomatidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Belostomatidae",
+              accepted: ["Belostomatidae"],
+              explanation:
+                "Es Belostomatidae. Grupo: Heteroptera, Nepomorpha. Caracteres diagnósticos: cucarachas de agua de 10 a 15 cm, que capturan vertebrados pequeños; cargan los huevos sobre el dorso.",
+            },
+            {
+              image: {
+                src: "./images/Gelastocoridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Gelastocoridae",
+              accepted: ["Gelastocoridae"],
+              explanation:
+                "Es Gelastocoridae. Grupo: Heteroptera, Nepomorpha. Caracteres diagnósticos: aspecto de rana, saltadoras y con ojos muy protuberantes.",
+            },
+            {
+              image: {
+                src: "./images/Gerridae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Heteroptera es este insecto? Escribe su nombre.",
+              answer: "Gerridae",
+              accepted: ["Gerridae"],
+              explanation:
+                "Es Gerridae. Grupo: Heteroptera, Gerromorpha. Caracteres diagnósticos: patinadores de patas largas.",
+            },
+          ],
+        },
+        {
           id: "het-habitos",
           title: "Hábitos y daño",
           icon: "🌿",
@@ -4917,6 +5594,334 @@ const COURSE = {
               ],
               explanation:
                 "Agaonidae está dentro de Chalcidoidea. Poliniza y forma agallas en los higos y las brevas (sicono de Ficus). Las hembras son aladas, de cabeza aplanada y ovipositor largo. Los machos son ápteros y fecundan a las hembras todavía en estado de pupa.",
+            },
+          ],
+        },
+        {
+          id: "hym-foto",
+          title: "Reconocimiento por foto",
+          icon: "📷",
+          exercises: [
+            {
+              type: "info",
+              title: "Reconocimiento por foto",
+              bullets: [
+                "Verás la foto de un insecto del grupo Hymenoptera. Escribe el nombre de su familia.",
+                "Al responder, verás un breve resumen de sus caracteres diagnósticos.",
+                "Si la foto trae dos imágenes, ambas son del mismo grupo.",
+              ],
+            },
+            {
+              images: [
+                {
+                  src: "./images/Argidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Argidae1.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Argidae",
+              accepted: ["Argidae"],
+              explanation:
+                "Es Argidae. Grupo: Hymenoptera, Symphyta. Caracteres diagnósticos: antena de 3 antenómeros; celda discal y celda anal en el ala posterior.",
+            },
+            {
+              image: {
+                src: "./images/Pergidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Pergidae",
+              accepted: ["Pergidae"],
+              explanation:
+                "Es Pergidae. Grupo: Hymenoptera, Symphyta. Caracteres diagnósticos: antena de 6 a 9 antenómeros, a veces pectinada; ala posterior sin celda costal ni celda anal.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Tenthredinidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Tenthredinidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Tenthredinidae",
+              accepted: ["Tenthredinidae"],
+              explanation:
+                "Es Tenthredinidae. Grupo: Hymenoptera, Symphyta. Caracteres diagnósticos: antena de 9 a 12 antenómeros, filiforme o pectinada; ala posterior con celda discal y celda anal.",
+            },
+            {
+              image: {
+                src: "./images/Siricidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Siricidae",
+              accepted: ["Siricidae"],
+              explanation:
+                "Es Siricidae. Grupo: Hymenoptera, Symphyta. Caracteres diagnósticos: muchas celdas proximales y distales en el ala; cuerno en el ápice del abdomen y ovipositor muy esclerotizado.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Vespidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Vespidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Vespidae",
+              accepted: ["Vespidae"],
+              explanation:
+                "Es Vespidae. Grupo: Hymenoptera, Apocrita, Aculeata. Caracteres diagnósticos: ojos reniformes y pronoto en forma de «U» extendido hacia la tégula; celda discal del ala anterior muy larga y triangular, y alas enrolladas como pergamino al morir.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Pompilidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Pompilidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Pompilidae",
+              accepted: ["Pompilidae"],
+              explanation:
+                "Es Pompilidae. Grupo: Hymenoptera, Apocrita, Aculeata. Caracteres diagnósticos: patas medias y posteriores muy largas y esbeltas; sutura transversa en la mesopleura y celda discal no triangular.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Scoliidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Scoliidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Scoliidae",
+              accepted: ["Scoliidae"],
+              explanation:
+                "Es Scoliidae. Grupo: Hymenoptera, Apocrita, Aculeata. Caracteres diagnósticos: cuerpo muy robusto y densamente cerdoso, con ojos reniformes; pseudovenas, o pliegues longitudinales, en la porción apical de las alas.",
+            },
+            {
+              image: {
+                src: "./images/Formicidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Formicidae",
+              accepted: ["Formicidae"],
+              explanation:
+                "Es Formicidae. Grupo: Hymenoptera, Apocrita, Aculeata. Caracteres diagnósticos: glándula metapleural; uno o dos peciolos, por dos constricciones, antes del gáster.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Sphecidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Sphecidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Sphecidae",
+              accepted: ["Sphecidae"],
+              explanation:
+                "Es Sphecidae. Grupo: Hymenoptera, Apocrita, Aculeata. Caracteres diagnósticos: ojos ovalados, no reniformes; lóbulo pronotal en forma de orejita y avispa peciolada, de peciolo estrecho y alargado.",
+            },
+            {
+              image: {
+                src: "./images/Crabronidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Crabronidae",
+              accepted: ["Crabronidae"],
+              explanation:
+                "Es Crabronidae. Grupo: Hymenoptera, Apocrita, Aculeata. Caracteres diagnósticos: cuerpo muy robusto y ojos no reniformes; avispa pedunculada, con una sola constricción sin peciolo largo.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Apidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Apidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Apidae",
+              accepted: ["Apidae"],
+              explanation:
+                "Es Apidae. Grupo: Hymenoptera, Apocrita, Aculeata, abejas, glosa larga. Caracteres diagnósticos: metatibia con corbícula, aurícula y escopa en el basitarso, y 3 celdas submarginales.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Megachilidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Megachilidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Megachilidae",
+              accepted: ["Megachilidae"],
+              explanation:
+                "Es Megachilidae. Grupo: Hymenoptera, Apocrita, Aculeata, abejas, glosa larga. Caracteres diagnósticos: escopa ventral en el metasoma y 2 celdas submarginales.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Halictidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Halictidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Halictidae",
+              accepted: ["Halictidae"],
+              explanation:
+                "Es Halictidae. Grupo: Hymenoptera, Apocrita, Aculeata, abejas, glosa corta. Caracteres diagnósticos: vena M fuertemente curveada en el ala anterior y 3 celdas submarginales.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Colletidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Colletidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Colletidae",
+              accepted: ["Colletidae"],
+              explanation:
+                "Es Colletidae. Grupo: Hymenoptera, Apocrita, Aculeata, abejas, glosa corta. Caracteres diagnósticos: una sutura subantenal bajo cada antena.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Andrenidae.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Andrenidae1.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Andrenidae",
+              accepted: ["Andrenidae"],
+              explanation:
+                "Es Andrenidae. Grupo: Hymenoptera, Apocrita, Aculeata, abejas, glosa corta. Caracteres diagnósticos: dos suturas subantenales bajo cada antena.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Ichneumonidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Ichneumonidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Ichneumonidae",
+              accepted: ["Ichneumonidae"],
+              explanation:
+                "Es Ichneumonidae. Grupo: Hymenoptera, Apocrita, Parasitica, Ichneumonoidea. Caracteres diagnósticos: vena recurrente 2m-cu que cierra la celda discal 3.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Braconidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Braconidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Braconidae",
+              accepted: ["Braconidae"],
+              explanation:
+                "Es Braconidae. Grupo: Hymenoptera, Apocrita, Parasitica, Ichneumonoidea. Caracteres diagnósticos: sin vena recurrente 2m-cu, por lo que solo tiene 2 celdas discales.",
+            },
+            {
+              image: {
+                src: "./images/Agaonidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Hymenoptera es este insecto? Escribe su nombre.",
+              answer: "Agaonidae",
+              accepted: ["Agaonidae"],
+              explanation:
+                "Es Agaonidae. Grupo: Hymenoptera, Apocrita, Parasitica, Chalcidoidea. Caracteres diagnósticos: polinizadores y agallícolas de higos, con hembras aladas de cabeza aplanada y machos ápteros.",
             },
           ],
         },

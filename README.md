@@ -37,6 +37,9 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   clases 39 y 41: ordenar los filtros (suborden, infraorden, grupo y familia) que llevan
   a cada una de las 18 familias vistas. Otra lección, _Hábitos y daño_, repasa el hábito
   alimentario y el daño de cada familia.
+- **Reconocimiento por foto:** en Diptera, Heteroptera e Hymenoptera, una lección justo
+  después de Identificación muestra la foto del insecto y pide escribir su nombre; al
+  responder, resume sus caracteres diagnósticos.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin
