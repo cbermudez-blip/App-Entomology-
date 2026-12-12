@@ -6263,6 +6263,299 @@ const COURSE = {
         },
       ],
     },
+    // =========================================================================
+    // COLEOPTERA
+    // Una lección de identificación: ordenar los filtros hasta cada familia.
+    // =========================================================================
+    {
+      id: "coleoptera",
+      title: "Coleoptera",
+      lessons: [
+        {
+          id: "col-identificacion",
+          title: "Identificación",
+          icon: "🔎",
+          exercises: [
+            {
+              type: "info",
+              title: "Coleoptera: caracteres del orden",
+              bullets: [
+                "Coleoptera significa «alas en forma de estuche». Las alas anteriores se endurecen y forman los élitros, que se unen en una línea media dorsal.",
+                "Las alas posteriores son membranosas, de dos a tres veces el tamaño del élitro, con venación muy reducida.",
+                "El aparato bucal es masticador y hay gula, o sutura gular en los curculiónidos.",
+                "El abdomen está compactado ventralmente: tiene 5 ventritos visibles frente a 7 u 8 urotergitos dorsales.",
+                "El desarrollo es holometábolo, con pupa exarata.",
+                "Los subórdenes Archostemata (35 especies) y Myxophaga (65 especies) son extremadamente raros en agrosistemas.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Los dos subórdenes de Coleoptera",
+              bullets: [
+                "1. Adephaga: la metacoxa divide el primer ventrito, el metatrocánter tiene forma de «frijolito» y la fórmula tarsomeral es 5-5-5. Todas sus larvas son campodeiformes y depredadoras. Terrestres: Carabidae y Cicindelidae. Acuáticos: Dytiscidae y Gyrinidae.",
+                "2. Polyphaga: el primer ventrito es entero, el metatrocánter es pequeño y la metacoxa es proporcional al cuerpo. Acuático: Hydrophilidae. Antena lamelada: Passalidae, Melolonthidae y Scarabaeidae.",
+                "Polyphaga, otros bloques: heterómeros 5-5-4 (Tenebrionidae); criptopentámeros (Curculionidae, Chrysomelidae y Cerambycidae); criptotetrámeros (Coccinellidae); élitros cortos (Staphylinidae); y homómeros de 5, de cuerpo blando o con salto (Cantharidae, Lampyridae, Lycidae y Elateridae).",
+              ],
+            },
+            {
+              type: "info",
+              title: "Cómo se identifica una familia de Coleoptera",
+              bullets: [
+                "Se avanza de lo más general a lo más específico: orden, suborden, bloque y familia.",
+                "Primero se observa la metapata y el abdomen en vista ventral: si la metacoxa divide el primer ventrito, es Adephaga; si el primer ventrito es entero, es Polyphaga.",
+                "En Polyphaga se mira la antena (lamelada o no), la fórmula tarsomeral (5-5-4, criptopentámera, criptotetrámera u homómera de 5) y el largo de los élitros.",
+                "Al final se revisan los caracteres propios de cada familia, como el rostro, el estrígilo, el canto frontal o el palpo securiforme.",
+                "Cada pregunta pide ordenar esos filtros, del primero al último, hasta llegar a una familia.",
+              ],
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Carabidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Metacoxa que divide el primer ventrito, metatrocánter «frijolito» y fórmula 5-5-5: Adephaga",
+                "Terrestres, de patas corredoras",
+                "Estrígilo en la protibia, mandíbulas triangulares e inserción antenal bajo los ojos: Carabidae",
+              ],
+              explanation:
+                "Carabidae es terrestre y tiene el estrígilo completo en la protibia (hueco, espuela y cepillo de setas), que limpia las antenas. Sus mandíbulas son más triangulares y las antenas se insertan justo encima de las mandíbulas y debajo de los ojos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Cicindelidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Metacoxa que divide el primer ventrito, metatrocánter «frijolito» y fórmula 5-5-5: Adephaga",
+                "Terrestres, de patas corredoras",
+                "Ojos muy grandes, mandíbulas muy pronunciadas e inserción antenal más arriba que en Carabidae: Cicindelidae",
+              ],
+              explanation:
+                "Se separa de Carabidae por los ojos muy grandes («ojones»), las mandíbulas muy pronunciadas y la inserción antenal más arriba. Puede tener borde pronotal, por eso no se debe confiar solo en el estrígilo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Dytiscidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Metacoxa que divide el primer ventrito, metatrocánter «frijolito» y fórmula 5-5-5: Adephaga",
+                "Acuáticos, de patas nadadoras con setas y placa metacoxal gigante",
+                "Dos ojos compuestos grandes y normales, y antenas filiformes alargadas: Dytiscidae",
+              ],
+              explanation:
+                "Dytiscidae tiene dos ojos compuestos grandes y normales, sin división por un canto frontal, y antenas alargadas. Gyrinidae, en cambio, parece tener cuatro ojos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Gyrinidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Metacoxa que divide el primer ventrito, metatrocánter «frijolito» y fórmula 5-5-5: Adephaga",
+                "Acuáticos, de patas nadadoras",
+                "Canto frontal que da la impresión de 4 ojos y antenas cortas y gruesas: Gyrinidae",
+              ],
+              explanation:
+                "El canto frontal, una expansión de la gena que recubre el ojo, da la impresión de cuatro ojos. En el campo giran y brincan en la superficie del agua.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Hydrophilidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Acuático, de patas nadadoras",
+                "Palpos maxilares más largos que la antena corta y espina esternal: Hydrophilidae",
+              ],
+              explanation:
+                "Es el acuático de Polyphaga. Sus palpos maxilares, de 3 segmentos, son más largos que las antenas, que son cortas y claviformes, y con frecuencia tiene una espina esternal entre la propata y la mesopata.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Passalidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Antenas lameladas: Scarabaeoidea",
+                "Cuerpo alargado y deprimido, con una constricción entre el pronoto y los élitros",
+                "Élitros estriados, cuerno pequeño en la cabeza y antena lamelada que no se cierra: Passalidae",
+              ],
+              explanation:
+                "A diferencia de los otros Scarabaeoidea, la antena lamelada no se puede cerrar: tiene lamelas gruesas y separadas, como un peine. Tiene patas cavadoras y estridula cuando se le manipula.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Melolonthidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Antenas lameladas: Scarabaeoidea",
+                "Antena lamelada capaz de cerrarse",
+                "Cuerpo muy corto y ancho, con tórax de proporción similar a la del abdomen en vista ventral: Melolonthidae (larvas rizófagas, «chizas»)",
+              ],
+              explanation:
+                "Según el criterio del curso se separa de Scarabaeidae. Tiene espiráculos visibles en la parte apical bajo los élitros. Sus larvas son escarabeiformes («chizas»): blancas, en forma de C, hipognatas y rizófagas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Scarabaeidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Antenas lameladas: Scarabaeoidea",
+                "Antena lamelada capaz de cerrarse",
+                "Tórax de mayor proporción que el abdomen en vista ventral y clípeo en forma de cucharita: Scarabaeidae",
+              ],
+              explanation:
+                "Comparte la antena lamelada compactable con Melolonthidae, pero en vista ventral su tórax es de mayor proporción que el abdomen y su clípeo tiene forma de cucharita.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tenebrionidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula tarsomeral 5-5-4: heterómeros",
+                "Canto frontal que solapa parcialmente el ojo, como una cachucha: Tenebrionidae (plaga de granos almacenados)",
+              ],
+              explanation:
+                "Los heterómeros tienen 5 tarsómeros en la propata y la mesopata, y 4 en la metapata. Tenebrio molitor es plaga de granos almacenados.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula criptopentámera: 5-5-5 con el 4° tarsómero oculto bajo un 3° en forma de corazón",
+                "Cabeza prolongada en un rostro y sutura gular en lugar de gula",
+                "Antenas geniculadas y clavadas, con el escapo muy largo en un escrobo antenal: Curculionidae",
+              ],
+              explanation:
+                "Tiene rostro, con el aparato bucal en el ápice, y sutura gular en lugar de gula. La larva es curculioniforme: eucéfala, ápoda y no arqueada en C. Incluye Scolytinae (Hypothenemus, la broca del café), Entiminae (Compsus) y gorgojos de rostro largo como Rhynchophorus palmarum, Sitophilus oryzae, Premnotrypes y Elaeidobius kamerunicus, el polinizador.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Chrysomelidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula criptopentámera: 5-5-5 con el 4° tarsómero oculto bajo un 3° en forma de corazón",
+                "Antenas filiformes, sin clava, más cortas que la mitad del cuerpo",
+                "Metafémur usualmente muy ancho: Chrysomelidae (fitófago)",
+              ],
+              explanation:
+                "A diferencia de Cerambycidae, las antenas son cortas. Su hábito es fitófago: filófagos esqueletizadores, perforadores y espermófagos (Diabrotica, Cerotoma, Epitrix).",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Cerambycidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula criptopentámera: 5-5-5 con el 4° tarsómero oculto bajo un 3° en forma de corazón",
+                "Antenas muy largas, generalmente más largas que la mitad del cuerpo",
+                "Ojos escotados o reniformes que rodean la inserción antenal: Cerambycidae",
+              ],
+              explanation:
+                "Comparte la fórmula criptopentámera con Chrysomelidae y Curculionidae, pero se reconoce por las antenas muy largas, con algunas excepciones, y por los ojos escotados alrededor de la fosa antenal.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Coccinellidae (mariquitas), del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula criptotetrámera: 4-4-4 con el 3° tarsómero oculto bajo el 4° en forma de corazón",
+                "Cuerpo en forma de domo y antena corta clavada",
+                "Palpo maxilar securiforme, en forma de hacha: Coccinellidae (mayormente depredador)",
+              ],
+              explanation:
+                "El último palpómero maxilar, muy ensanchado y truncado, tiene forma de hacha. Son mayormente depredadores (Cycloneda sanguinea) y algunas especies son filófagas en solanáceas. Endomychidae y Erotylidae también tienen tarso criptotetrámero y forma de domo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Staphylinidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula tarsomeral homómera de 5, o variable según el grupo",
+                "Élitros cortos que dejan expuestos 2 o 3 segmentos abdominales: Staphylinidae (depredador)",
+              ],
+              explanation:
+                "Se diferencia de Nitidulidae por la cantidad de segmentos abdominales que dejan expuestos los élitros. Su hábito es depredador.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Cantharidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula homómera de 5, de cuerpo blando o con mecanismo de salto",
+                "Pronoto variable, cuadrado o trapezoidal",
+                "Cabeza siempre visible dorsalmente y élitros blandos y lisos: Cantharidae (depredador)",
+              ],
+              explanation:
+                "Comparte con Lampyridae la fórmula homómera de 5, pero en Cantharidae la cabeza siempre se ve desde arriba. Su hábito es depredador.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Lampyridae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula homómera de 5, de cuerpo blando o con mecanismo de salto",
+                "Pronoto semicircular que se extiende sobre la cabeza, que no se ve dorsalmente",
+                "Urómeros fotógenos ventrales y epipleura elitral sobresaliente: Lampyridae",
+              ],
+              explanation:
+                "A diferencia de Cantharidae, el pronoto semicircular tapa la cabeza. Los urómeros fotógenos, ventrales y claros en los últimos segmentos de las hembras, producen la luz.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Lycidae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula homómera de 5, de cuerpo blando o con mecanismo de salto",
+                "Antenas aserradas, de parecido superficial con Chrysomelidae: Lycidae",
+              ],
+              explanation:
+                "El material del curso no da caracteres diagnósticos propios de Lycidae. Solo se advierte su parecido superficial con Chrysomelidae por las antenas aserradas. En la práctica se muestra junto a Lampyridae y Cantharidae.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Elateridae, del primero al último.",
+              items: [
+                "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
+                "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
+                "Fórmula homómera de 5, de cuerpo blando o con mecanismo de salto",
+                "Proyecciones laterales posteriores agudas en el pronoto",
+                "Espina prosternal que encaja en una cavidad mesosternal, para saltar con un «clic»: Elateridae (larvas rizófagas, «gusanos de alambre»)",
+              ],
+              explanation:
+                "El mecanismo de salto es ventral: la espina del prosterno encaja en la cavidad del mesosterno. Algunos, los «cucuyos», tienen órganos fotógenos. Las larvas son elateriformes: esclerotizadas, los «gusanos de alambre».",
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
 

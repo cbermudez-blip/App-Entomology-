@@ -642,3 +642,33 @@ _4 tarjetas de repaso y 18 preguntas._
 | 20 | Opción múltiple | ¿Qué plaga se controla con Ichneumonidae y Braconidae en la caña? |  |  |  |  |  |
 | 21 | Opción múltiple | Además de larvas, ¿qué insectos parasitan los Braconidae? |  |  |  |  |  |
 | 22 | Opción múltiple | ¿Por qué Agaonidae no se considera una plaga, aunque forme agallas? |  |  |  |  |  |
+
+## Coleoptera
+
+### Identificación
+
+_3 tarjetas de repaso y 18 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Coleoptera: caracteres del orden |  |  |  | — |  |
+| 2 | Tarjeta | Los dos subórdenes de Coleoptera |  |  |  | — |  |
+| 3 | Tarjeta | Cómo se identifica una familia de Coleoptera |  |  |  | — |  |
+| 4 | Ordenar | Ordena los filtros que llevan a Carabidae, del primero al último. |  |  |  |  |  |
+| 5 | Ordenar | Ordena los filtros que llevan a Cicindelidae, del primero al último. |  |  |  |  |  |
+| 6 | Ordenar | Ordena los filtros que llevan a Dytiscidae, del primero al último. |  |  |  |  |  |
+| 7 | Ordenar | Ordena los filtros que llevan a Gyrinidae, del primero al último. |  |  |  |  |  |
+| 8 | Ordenar | Ordena los filtros que llevan a Hydrophilidae, del primero al último. |  |  |  |  |  |
+| 9 | Ordenar | Ordena los filtros que llevan a Passalidae, del primero al último. |  |  |  |  |  |
+| 10 | Ordenar | Ordena los filtros que llevan a Melolonthidae, del primero al último. |  |  |  |  |  |
+| 11 | Ordenar | Ordena los filtros que llevan a Scarabaeidae, del primero al último. |  |  |  |  |  |
+| 12 | Ordenar | Ordena los filtros que llevan a Tenebrionidae, del primero al último. |  |  |  |  |  |
+| 13 | Ordenar | Ordena los filtros que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último. |  |  |  |  |  |
+| 14 | Ordenar | Ordena los filtros que llevan a Chrysomelidae, del primero al último. |  |  |  |  |  |
+| 15 | Ordenar | Ordena los filtros que llevan a Cerambycidae, del primero al último. |  |  |  |  |  |
+| 16 | Ordenar | Ordena los filtros que llevan a Coccinellidae (mariquitas), del primero al último. |  |  |  |  |  |
+| 17 | Ordenar | Ordena los filtros que llevan a Staphylinidae, del primero al último. |  |  |  |  |  |
+| 18 | Ordenar | Ordena los filtros que llevan a Cantharidae, del primero al último. |  |  |  |  |  |
+| 19 | Ordenar | Ordena los filtros que llevan a Lampyridae, del primero al último. |  |  |  |  |  |
+| 20 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. |  |  |  |  |  |
+| 21 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. |  |  |  |  |  |
