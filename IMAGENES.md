@@ -654,21 +654,24 @@ _3 tarjetas de repaso y 18 preguntas._
 | 1 | Tarjeta | Coleoptera: caracteres del orden |  |  |  | — |  |
 | 2 | Tarjeta | Los dos subórdenes de Coleoptera |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica una familia de Coleoptera |  |  |  | — |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Carabidae, del primero al último. |  |  |  |  |  |
-| 5 | Ordenar | Ordena los filtros que llevan a Cicindelidae, del primero al último. |  |  |  |  |  |
-| 6 | Ordenar | Ordena los filtros que llevan a Dytiscidae, del primero al último. |  |  |  |  |  |
-| 7 | Ordenar | Ordena los filtros que llevan a Gyrinidae, del primero al último. |  |  |  |  |  |
-| 8 | Ordenar | Ordena los filtros que llevan a Hydrophilidae, del primero al último. |  |  |  |  |  |
-| 9 | Ordenar | Ordena los filtros que llevan a Passalidae, del primero al último. |  |  |  |  |  |
-| 10 | Ordenar | Ordena los filtros que llevan a Melolonthidae, del primero al último. |  |  |  |  |  |
-| 11 | Ordenar | Ordena los filtros que llevan a Scarabaeidae, del primero al último. |  |  |  |  |  |
-| 12 | Ordenar | Ordena los filtros que llevan a Tenebrionidae, del primero al último. |  |  |  |  |  |
-| 13 | Ordenar | Ordena los filtros que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último. |  |  |  |  |  |
-| 14 | Ordenar | Ordena los filtros que llevan a Chrysomelidae, del primero al último. |  |  |  |  |  |
-| 15 | Ordenar | Ordena los filtros que llevan a Cerambycidae, del primero al último. |  |  |  |  |  |
-| 16 | Ordenar | Ordena los filtros que llevan a Coccinellidae (mariquitas), del primero al último. |  |  |  |  |  |
-| 17 | Ordenar | Ordena los filtros que llevan a Staphylinidae, del primero al último. |  |  |  |  |  |
-| 18 | Ordenar | Ordena los filtros que llevan a Cantharidae, del primero al último. |  |  |  |  |  |
-| 19 | Ordenar | Ordena los filtros que llevan a Lampyridae, del primero al último. |  |  |  |  |  |
-| 20 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. |  |  |  |  |  |
-| 21 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. |  |  |  |  |  |
+| 4 | Ordenar | Ordena los filtros que llevan a Carabidae, del primero al último. | `Carabidae.png` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los filtros que llevan a Carabidae, del primero al último. | `Carabidae1.jpg` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los filtros que llevan a Cicindelidae, del primero al último. | `Cicindelidae.jpg` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los filtros que llevan a Cicindelidae, del primero al último. | `Cicindelidae1.jpg` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los filtros que llevan a Dytiscidae, del primero al último. | `Dytiscidae.png` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los filtros que llevan a Gyrinidae, del primero al último. | `Gyrinidae.png` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los filtros que llevan a Hydrophilidae, del primero al último. | `Hydrophilidae.jpg` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los filtros que llevan a Hydrophilidae, del primero al último. | `Hydrophilidae1.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los filtros que llevan a Passalidae, del primero al último. | `Passalidae.png` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los filtros que llevan a Melolonthidae, del primero al último. | `Melolonthidae.png` |  |  |  | ✅ |
+| 11 | Ordenar | Ordena los filtros que llevan a Scarabaeidae, del primero al último. | `Scarabaeidae.jpg` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los filtros que llevan a Tenebrionidae, del primero al último. | `Tenebrionidae.jpg` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los filtros que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último. | `Curculionidae.JPG` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los filtros que llevan a Chrysomelidae, del primero al último. | `Chrysomelidae.png` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los filtros que llevan a Cerambycidae, del primero al último. | `Cerambycidae.jpg` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los filtros que llevan a Coccinellidae (mariquitas), del primero al último. | `Coccinellidae.JPG` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los filtros que llevan a Staphylinidae, del primero al último. | `Staphylinidae.JPG` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los filtros que llevan a Cantharidae, del primero al último. | `Cantharidae.JPG` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los filtros que llevan a Lampyridae, del primero al último. | `Lampyridae.jpg` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |

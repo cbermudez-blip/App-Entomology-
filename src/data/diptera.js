@@ -6309,6 +6309,16 @@ const COURSE = {
               ],
             },
             {
+              images: [
+                {
+                  src: "./images/Carabidae.png",
+                  alt: "Fotografía 1 de 2 de la familia Carabidae.",
+                },
+                {
+                  src: "./images/Carabidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Carabidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Carabidae, del primero al último.",
@@ -6322,6 +6332,16 @@ const COURSE = {
                 "Carabidae es terrestre y tiene el estrígilo completo en la protibia (hueco, espuela y cepillo de setas), que limpia las antenas. Sus mandíbulas son más triangulares y las antenas se insertan justo encima de las mandíbulas y debajo de los ojos.",
             },
             {
+              images: [
+                {
+                  src: "./images/Cicindelidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Cicindelidae.",
+                },
+                {
+                  src: "./images/Cicindelidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Cicindelidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Cicindelidae, del primero al último.",
@@ -6335,6 +6355,10 @@ const COURSE = {
                 "Se separa de Carabidae por los ojos muy grandes («ojones»), las mandíbulas muy pronunciadas y la inserción antenal más arriba. Puede tener borde pronotal, por eso no se debe confiar solo en el estrígilo.",
             },
             {
+              image: {
+                src: "./images/Dytiscidae.png",
+                alt: "Fotografía de la familia Dytiscidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Dytiscidae, del primero al último.",
@@ -6348,6 +6372,10 @@ const COURSE = {
                 "Dytiscidae tiene dos ojos compuestos grandes y normales, sin división por un canto frontal, y antenas alargadas. Gyrinidae, en cambio, parece tener cuatro ojos.",
             },
             {
+              image: {
+                src: "./images/Gyrinidae.png",
+                alt: "Fotografía de la familia Gyrinidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Gyrinidae, del primero al último.",
@@ -6361,6 +6389,16 @@ const COURSE = {
                 "El canto frontal, una expansión de la gena que recubre el ojo, da la impresión de cuatro ojos. En el campo giran y brincan en la superficie del agua.",
             },
             {
+              images: [
+                {
+                  src: "./images/Hydrophilidae.jpg",
+                  alt: "Fotografía 1 de 2 de la familia Hydrophilidae.",
+                },
+                {
+                  src: "./images/Hydrophilidae1.jpg",
+                  alt: "Fotografía 2 de 2 de la familia Hydrophilidae.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Hydrophilidae, del primero al último.",
@@ -6374,6 +6412,10 @@ const COURSE = {
                 "Es el acuático de Polyphaga. Sus palpos maxilares, de 3 segmentos, son más largos que las antenas, que son cortas y claviformes, y con frecuencia tiene una espina esternal entre la propata y la mesopata.",
             },
             {
+              image: {
+                src: "./images/Passalidae.png",
+                alt: "Fotografía de la familia Passalidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Passalidae, del primero al último.",
@@ -6388,6 +6430,10 @@ const COURSE = {
                 "A diferencia de los otros Scarabaeoidea, la antena lamelada no se puede cerrar: tiene lamelas gruesas y separadas, como un peine. Tiene patas cavadoras y estridula cuando se le manipula.",
             },
             {
+              image: {
+                src: "./images/Melolonthidae.png",
+                alt: "Fotografía de la familia Melolonthidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Melolonthidae, del primero al último.",
@@ -6402,6 +6448,10 @@ const COURSE = {
                 "Según el criterio del curso se separa de Scarabaeidae. Tiene espiráculos visibles en la parte apical bajo los élitros. Sus larvas son escarabeiformes («chizas»): blancas, en forma de C, hipognatas y rizófagas.",
             },
             {
+              image: {
+                src: "./images/Scarabaeidae.jpg",
+                alt: "Fotografía de la familia Scarabaeidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Scarabaeidae, del primero al último.",
@@ -6416,6 +6466,10 @@ const COURSE = {
                 "Comparte la antena lamelada compactable con Melolonthidae, pero en vista ventral su tórax es de mayor proporción que el abdomen y su clípeo tiene forma de cucharita.",
             },
             {
+              image: {
+                src: "./images/Tenebrionidae.jpg",
+                alt: "Fotografía de la familia Tenebrionidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Tenebrionidae, del primero al último.",
@@ -6429,6 +6483,10 @@ const COURSE = {
                 "Los heterómeros tienen 5 tarsómeros en la propata y la mesopata, y 4 en la metapata. Tenebrio molitor es plaga de granos almacenados.",
             },
             {
+              image: {
+                src: "./images/Curculionidae.JPG",
+                alt: "Fotografía de la familia Curculionidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último.",
@@ -6443,6 +6501,10 @@ const COURSE = {
                 "Tiene rostro, con el aparato bucal en el ápice, y sutura gular en lugar de gula. La larva es curculioniforme: eucéfala, ápoda y no arqueada en C. Incluye Scolytinae (Hypothenemus, la broca del café), Entiminae (Compsus) y gorgojos de rostro largo como Rhynchophorus palmarum, Sitophilus oryzae, Premnotrypes y Elaeidobius kamerunicus, el polinizador.",
             },
             {
+              image: {
+                src: "./images/Chrysomelidae.png",
+                alt: "Fotografía de la familia Chrysomelidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Chrysomelidae, del primero al último.",
@@ -6457,6 +6519,10 @@ const COURSE = {
                 "A diferencia de Cerambycidae, las antenas son cortas. Su hábito es fitófago: filófagos esqueletizadores, perforadores y espermófagos (Diabrotica, Cerotoma, Epitrix).",
             },
             {
+              image: {
+                src: "./images/Cerambycidae.jpg",
+                alt: "Fotografía de la familia Cerambycidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Cerambycidae, del primero al último.",
@@ -6471,6 +6537,10 @@ const COURSE = {
                 "Comparte la fórmula criptopentámera con Chrysomelidae y Curculionidae, pero se reconoce por las antenas muy largas, con algunas excepciones, y por los ojos escotados alrededor de la fosa antenal.",
             },
             {
+              image: {
+                src: "./images/Coccinellidae.JPG",
+                alt: "Fotografía de la familia Coccinellidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Coccinellidae (mariquitas), del primero al último.",
@@ -6485,6 +6555,10 @@ const COURSE = {
                 "El último palpómero maxilar, muy ensanchado y truncado, tiene forma de hacha. Son mayormente depredadores (Cycloneda sanguinea) y algunas especies son filófagas en solanáceas. Endomychidae y Erotylidae también tienen tarso criptotetrámero y forma de domo.",
             },
             {
+              image: {
+                src: "./images/Staphylinidae.JPG",
+                alt: "Fotografía de la familia Staphylinidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Staphylinidae, del primero al último.",
@@ -6498,6 +6572,10 @@ const COURSE = {
                 "Se diferencia de Nitidulidae por la cantidad de segmentos abdominales que dejan expuestos los élitros. Su hábito es depredador.",
             },
             {
+              image: {
+                src: "./images/Cantharidae.JPG",
+                alt: "Fotografía de la familia Cantharidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Cantharidae, del primero al último.",
@@ -6512,6 +6590,10 @@ const COURSE = {
                 "Comparte con Lampyridae la fórmula homómera de 5, pero en Cantharidae la cabeza siempre se ve desde arriba. Su hábito es depredador.",
             },
             {
+              image: {
+                src: "./images/Lampyridae.jpg",
+                alt: "Fotografía de la familia Lampyridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Lampyridae, del primero al último.",
@@ -6526,6 +6608,10 @@ const COURSE = {
                 "A diferencia de Cantharidae, el pronoto semicircular tapa la cabeza. Los urómeros fotógenos, ventrales y claros en los últimos segmentos de las hembras, producen la luz.",
             },
             {
+              image: {
+                src: "./images/Lycidae.jpg",
+                alt: "Fotografía de la familia Lycidae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Lycidae, del primero al último.",
@@ -6539,6 +6625,10 @@ const COURSE = {
                 "El material del curso no da caracteres diagnósticos propios de Lycidae. Solo se advierte su parecido superficial con Chrysomelidae por las antenas aserradas. En la práctica se muestra junto a Lampyridae y Cantharidae.",
             },
             {
+              image: {
+                src: "./images/Elateridae.jpg",
+                alt: "Fotografía de la familia Elateridae.",
+              },
               type: "order",
               prompt:
                 "Ordena los filtros que llevan a Elateridae, del primero al último.",
