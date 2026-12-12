@@ -1591,7 +1591,7 @@ const COURSE = {
     // =========================================================================
     // FAMILIAS - DIPTERA
     // Premisa: ¿cómo agrupar las familias vistas en Diptera usando caracteres
-    // diagnósticos? Fuente: grabación de la clase (cuatro bloques diagnósticos).
+    // diagnósticos? Fuente: material de clase (cuatro bloques diagnósticos).
     // =========================================================================
     {
       id: "familias",
@@ -2690,7 +2690,7 @@ const COURSE = {
                 "Asociada a la piña, dentro de Tephritoidea: Richardiidae (suele ser saprófaga; daño mínimo)",
               ],
               explanation:
-                "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña. La grabación aclara que suele ser saprófaga y que no hace mucho daño.",
+                "El material del curso no da caracteres morfológicos propios de Richardiidae. Solo la ubica en Tephritoidea y la asocia con flores y frutos de piña. El material de clase aclara que suele ser saprófaga y que no hace mucho daño.",
             },
             {
               image: {
@@ -3158,7 +3158,7 @@ const COURSE = {
           ],
         },
         // ----------------------------------------------------------------
-        // 5c. Hábitos y daño, según la grabación de la clase.
+        // 5c. Hábitos y daño, según el material de clase.
         // ----------------------------------------------------------------
         {
           id: "fam-habitos",
@@ -3340,7 +3340,7 @@ const COURSE = {
               bullets: [
                 "Tephritidae: carpófagas en estado larval, endófitas dentro de los frutos. Los adultos son ocasionalmente nectarívoros o polinizadores. Es plaga primaria, la verdadera mosca de la fruta. La hembra perfora frutos verdes y deja un orificio externo minúsculo, casi invisible, y la larva excava galerías internas llenas de excrementos. Afecta mango, guayaba, anonas y papaya (curvicauda). Géneros clave: Anastrepha y Ceratitis.",
                 "Lonchaeidae: carpófagas, dentro de Tephritoidea. Se indica su importancia en flores y en piña, sin describir síntomas detallados.",
-                "Richardiidae: la grabación la ubica en Tephritoidea, pero señala que suele ser mayormente saprófaga. Se asocia con piña en la presentación del grupo, pero el docente aclara que, como saprófaga, no hace mucho daño.",
+                "Richardiidae: el material de clase la ubica en Tephritoidea, pero señala que suele ser mayormente saprófaga. Se asocia con piña en la presentación del grupo, pero el docente aclara que, como saprófaga, no hace mucho daño.",
                 "Phoridae: algunas son fitófagas y otras saprófagas. No se menciona daño ni cultivo específico.",
                 "Agromyzidae («moscas minadoras»): endófitas filófagas. La larva consume el mesófilo foliar y causa minaduras en las hojas (Liriomyza y Melanagromyza). No se especifican cultivos.",
                 "Drosophilidae («moscas vinagreras»): oportunistas y saprófagas. No causan daño primario: aunque las llaman «moscas de la fruta», no lo son. Solo invaden fruta que ya está en descomposición.",
@@ -3427,12 +3427,12 @@ const COURSE = {
               type: "info",
               title: "Calyptratae: hábito y daño",
               bullets: [
-                "Muscidae: saprófagas (moscas caseras que rondan alimentos). No se menciona daño agrícola ni pecuario en la grabación.",
+                "Muscidae: saprófagas (moscas caseras que rondan alimentos). No se menciona daño agrícola ni pecuario en el material de clase.",
                 "Fanniidae: no se menciona hábito ni daño. Solo se nombra por encima, por su complejidad taxonómica para la práctica.",
                 "Anthomyiidae: larvas espermófagas (Delia). Daño: se alimentan directamente de las semillas que están en el suelo.",
                 "Tachinidae: larvas parasitoides, no depredadoras, de otros insectos, principalmente larvas de Lepidoptera, a las que detienen el desarrollo. No causan daño: son las moscas más importantes en el control biológico, por ejemplo del barrenador Diatraea en caña de azúcar en el Valle del Cauca.",
                 "Sarcophagidae: sarcófagas, asociadas a tejido animal o materia en descomposición. No se menciona daño agrícola ni pecuario.",
-                "Calliphoridae: necrófagas y saprófagas. En esta grabación no se menciona daño, ni miasis.",
+                "Calliphoridae: necrófagas y saprófagas. En el material de clase no se menciona daño, ni miasis.",
               ],
             },
             {
@@ -5939,7 +5939,7 @@ const COURSE = {
                 "Pergidae: fitófago (filófago). Comparte la oviposición en el envés y la esqueletización foliar de las larvas. No se cita un cultivo ni otro daño.",
                 "Tenthredinidae: fitófago (filófago). Las larvas esqueletizan las hojas y levantan el abdomen mientras se alimentan, para dar paso a otras larvas. Son plagas importantes en manzana, pera e Hibiscus.",
                 "Siricidae: xilófago endófito. La hembra inserta los huevos dentro de la madera con un ovipositor fuertemente esclerotizado, y la larva consume el tejido leñoso interno (Urocerus gigas).",
-                "En la grabación se menciona, sin nombrar la familia, que un grupo hermano de Apocrita dentro de Symphyta tiene hábitos parasitoides.",
+                "En el material de clase se menciona, sin nombrar la familia, que un grupo hermano de Apocrita dentro de Symphyta tiene hábitos parasitoides.",
               ],
             },
             {

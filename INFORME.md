@@ -12,7 +12,7 @@ Aprender a identificar y clasificar insectos no es sencillo. El Orden Diptera
 (las moscas y zancudos verdaderos) reúne decenas de familias, cada una con
 caracteres diagnósticos propios, hábitos distintos e importancia agrícola,
 médica o ecológica. Estudiar todo eso solo con presentaciones, un libro de
-referencia y las grabaciones de clase funciona, pero exige mucho esfuerzo de
+referencia y el material de clase funciona, pero exige mucho esfuerzo de
 memorización y ofrece poca práctica activa.
 
 La idea de este proyecto nació de una pregunta simple: **¿y si estudiar
@@ -75,15 +75,15 @@ que producen en las plantas.
 
 Una tercera sección, **Familias - Diptera**, parte de una pregunta: _¿cómo se pueden
 agrupar las familias de Diptera vistas en el curso usando caracteres diagnósticos?_
-La respuesta, tomada de la grabación de la clase, son **cuatro bloques**:
+La respuesta, tomada del material de clase, son **cuatro bloques**:
 Nematocera (antenas largas), Brachycera basal (antenas cortas, con caracteres
 especiales o vértex hendido), Acalyptratae (halterios libres) y Calyptratae
 (calípteros opacos, que se separan por el meron y el subescutelo). Una lección
 presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
 lección con las familias, sus caracteres diagnósticos y sus hábitos. Una lección de
 Identificación pide ordenar los filtros, del primero al último, que llevan a cada una de
-las 23 familias de esos bloques. Una lección de **Hábitos y daño**, basada en la grabación
-de la clase, repasa el hábito alimentario y el daño de cada familia. Tres módulos finales
+las 23 familias de esos bloques. Una lección de **Hábitos y daño**, basada en el material
+de clase, repasa el hábito alimentario y el daño de cada familia. Tres módulos finales
 recorren la **importancia económica** de las familias en el agro, con sus **hábitos
 alimentarios** y géneros representativos: plagas fitófagas, benéficos en el manejo
 integrado de plagas (parasitoides, depredadores y polinizadores) y familias de impacto
@@ -247,7 +247,7 @@ herramienta:
   familias en cuatro bloques diagnósticos. Falta ampliar el número de familias por
   bloque, por ejemplo las de Nematocera como Chironomidae y Simuliidae, y las de
   Acalyptratae como Ephydridae y Chloropidae.
-- **Integrar las grabaciones de audio** de clase como complemento: fragmentos
+- **Integrar audios del material de clase** como complemento: fragmentos
   cortos que amplíen una explicación o aclaren un concepto difícil.
 - **Añadir imágenes reales** de los insectos y de sus caracteres diagnósticos.
   Esto abre un tipo de ejercicio muy valioso para la identificación:

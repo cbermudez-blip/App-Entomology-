@@ -25,7 +25,7 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   las familias con caracteres diagnósticos: una lección con los cuatro bloques
   (Nematocera, Brachycera basal, Acalyptratae y Calyptratae), una lección por bloque,
   una lección de Identificación (ordenar los filtros que llevan a cada una de las 23 familias),
-  una lección de Hábitos y daño basada en la grabación de la clase
+  una lección de Hábitos y daño basada en el material de clase
   y tres módulos sobre la importancia económica y los hábitos alimentarios de las
   familias en el agro (plagas fitófagas, benéficos y familias pecuarias o sanitarias).
   Una cuarta sección, _Heteroptera_, tiene una lección de Identificación, basada en
