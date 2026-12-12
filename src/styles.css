@@ -201,11 +201,21 @@ button {
   transition: width 0.3s ease;
 }
 .close-btn {
-  border: none;
-  background: transparent;
-  font-size: 1.4rem;
-  color: var(--muted);
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: 1.2rem;
+  color: var(--ink);
   line-height: 1;
+}
+.close-btn:hover {
+  background: var(--surface-hover);
 }
 
 .question {
@@ -339,9 +349,22 @@ button {
   background: var(--green-light);
 }
 .match-item.matched {
+  /* El color de cada pareja lo pone el componente (borde y fondo en línea). */
   border-color: var(--amber);
   background: var(--amber-light);
-  opacity: 0.8;
+}
+.pair-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  border-radius: 50%;
+  color: #111;
+  font-size: 0.8rem;
+  font-weight: 800;
+  vertical-align: middle;
 }
 .match-item:disabled {
   cursor: default;
@@ -632,15 +655,17 @@ button {
 }
 .gl-clear {
   position: absolute;
-  right: 6px;
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   border: none;
-  background: transparent;
-  color: var(--muted);
-  font-size: 1.1rem;
+  border-radius: 50%;
+  background: var(--surface-hover);
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1;
 }
 .gl-chips {
   display: flex;
@@ -649,6 +674,19 @@ button {
   padding-bottom: 8px;
   margin-bottom: 4px;
   -webkit-overflow-scrolling: touch;
+  /* Barra de desplazamiento fina y discreta */
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+.gl-chips::-webkit-scrollbar {
+  height: 6px;
+}
+.gl-chips::-webkit-scrollbar-track {
+  background: transparent;
+}
+.gl-chips::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
 }
 .chip {
   flex: 0 0 auto;
@@ -755,4 +793,48 @@ button {
   font-size: 0.72rem;
   font-style: italic;
   margin-bottom: 2px;
+}
+
+/* ---- Lightbox: imagen ampliada dentro de la app ---- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 56px 12px 16px;
+  background: rgba(0, 0, 0, 0.92);
+  overflow: auto;
+}
+.lightbox img {
+  max-width: 100%;
+  max-height: calc(100vh - 120px);
+  object-fit: contain;
+  background: #f2f2f2;
+  border-radius: 8px;
+  touch-action: pinch-zoom;
+}
+.lightbox-cap {
+  margin: 0;
+  max-width: 720px;
+  color: var(--ink);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.lightbox-close {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
 }

@@ -82,9 +82,34 @@
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "");
 
+    // Distancia de Levenshtein: cuántas letras hay que cambiar, añadir o quitar
+    // para pasar de una palabra a otra.
+    function distance(a, b) {
+      let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+      for (let i = 1; i <= a.length; i++) {
+        const cur = [i];
+        for (let j = 1; j <= b.length; j++) {
+          cur[j] = Math.min(
+            prev[j] + 1,
+            cur[j - 1] + 1,
+            prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1),
+          );
+        }
+        prev = cur;
+      }
+      return prev[b.length];
+    }
+
     useEffect(() => {
       const accepted = (exercise.accepted || [exercise.answer]).map(normalize);
-      registerGrader(() => accepted.includes(normalize(value)));
+      // Tolera 1 letra de diferencia en respuestas largas (7 letras o más), como
+      // los nombres de familias: un descuido al escribir no cuesta un corazón.
+      registerGrader(() => {
+        const v = normalize(value);
+        return accepted.some(
+          (a) => a === v || (a.length >= 7 && distance(a, v) <= 1),
+        );
+      });
       onReady(value.trim().length > 0);
     }, [value]);
 
@@ -120,6 +145,31 @@
     }, [links]);
 
     const chosenRights = Object.values(links);
+    // Cada elemento de la izquierda tiene su color y su número; al unirlo, el
+    // elemento de la derecha toma el mismo color y número.
+    const PALETTE = [
+      "#4fc3f7",
+      "#ffb74d",
+      "#ba68c8",
+      "#81c784",
+      "#f06292",
+      "#fff176",
+      "#90a4ae",
+    ];
+    const leftIndex = (l) => lefts.indexOf(l);
+    const leftOfRight = (r) => Object.keys(links).find((k) => links[k] === r);
+    const pairStyle = (idx) => ({
+      borderColor: PALETTE[idx % PALETTE.length],
+      background: PALETTE[idx % PALETTE.length] + "26",
+    });
+    const badge = (idx) => (
+      <span
+        className="pair-badge"
+        style={{ background: PALETTE[idx % PALETTE.length] }}
+      >
+        {idx + 1}
+      </span>
+    );
 
     function pickLeft(l) {
       if (locked) return;
@@ -166,11 +216,12 @@
               <button
                 key={l}
                 className={cls}
+                style={links[l] ? pairStyle(leftIndex(l)) : undefined}
                 disabled={locked}
                 onClick={() => pickLeft(l)}
               >
+                {links[l] && badge(leftIndex(l))}
                 {l}
-                {links[l] && <span style={{ color: "#c17d00" }}> ✔</span>}
               </button>
             );
           })}
@@ -178,14 +229,17 @@
         <div className="match-col">
           {rights.map((r) => {
             let cls = "match-item";
-            if (chosenRights.includes(r)) cls += " matched";
+            const owner = chosenRights.includes(r) ? leftOfRight(r) : null;
+            if (owner) cls += " matched";
             return (
               <button
                 key={r}
                 className={cls}
+                style={owner ? pairStyle(leftIndex(owner)) : undefined}
                 disabled={locked}
                 onClick={() => pickRight(r)}
               >
+                {owner && badge(leftIndex(owner))}
                 {r}
               </button>
             );

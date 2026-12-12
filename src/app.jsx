@@ -177,6 +177,24 @@
     return a;
   }
 
+  // Icono ✕ dibujado en SVG: algunos sistemas no tienen el glifo en su fuente.
+  function CloseIcon() {
+    return (
+      <svg
+        width="22"
+        height="22"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+        aria-hidden="true"
+      >
+        <path d="M5 5l14 14M19 5L5 19" />
+      </svg>
+    );
+  }
+
   // ----------------------------------------------------------------- Imagen
   // Figura de una lección. `image` = { src, alt, caption, reveal, credit, link }.
   //  - caption: texto siempre visible.
@@ -184,6 +202,23 @@
   //             en ejercicios de identificación).
   function LessonImage({ image, revealed }) {
     const [failed, setFailed] = useState(false);
+    const [zoom, setZoom] = useState(false);
+
+    // Lightbox: cierra con Escape y bloquea el scroll de la página de fondo.
+    useEffect(() => {
+      if (!zoom) return;
+      const onKey = (e) => {
+        if (e.key === "Escape") setZoom(false);
+      };
+      const prev = document.body.style.overflow;
+      document.body.style.overflow = "hidden";
+      window.addEventListener("keydown", onKey);
+      return () => {
+        window.removeEventListener("keydown", onKey);
+        document.body.style.overflow = prev;
+      };
+    }, [zoom]);
+
     if (!image) return null;
     return (
       <figure className="lesson-figure">
@@ -195,9 +230,12 @@
           <a
             className="img-link"
             href={image.src}
-            target="_blank"
-            rel="noopener noreferrer"
             title="Toca para ampliar"
+            onClick={(e) => {
+              // La ampliación ocurre dentro de la app, sin salir de la lección.
+              e.preventDefault();
+              setZoom(true);
+            }}
           >
             <img
               src={image.src}
@@ -207,6 +245,36 @@
               onError={() => setFailed(true)}
             />
           </a>
+        )}
+        {zoom && (
+          <div
+            className="lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Imagen ampliada"
+            onClick={() => setZoom(false)}
+          >
+            <button
+              className="lightbox-close"
+              onClick={() => setZoom(false)}
+              aria-label="Cerrar imagen"
+              title="Cerrar"
+            >
+              <CloseIcon />
+            </button>
+            <img
+              src={image.src}
+              alt={image.alt || ""}
+              referrerPolicy="no-referrer"
+              onClick={(e) => e.stopPropagation()}
+            />
+            {(image.caption || image.reveal) && (
+              <p className="lightbox-cap" onClick={(e) => e.stopPropagation()}>
+                {image.caption}
+                {revealed && image.reveal ? " " + image.reveal : ""}
+              </p>
+            )}
+          </div>
         )}
         <figcaption>
           {image.caption && <span className="cap">{image.caption}</span>}
@@ -335,14 +403,24 @@
       }
     }, [hearts, locked]);
 
+    // Cada paso empieza arriba: así se ven la barra de progreso y la imagen.
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, [step]);
+
     const progressPct = (step / total) * 100;
     const fbOk = atFrontier ? lastCorrect : results[step];
 
     return (
       <div className="lesson">
         <div className="progress-wrap">
-          <button className="close-btn" onClick={onQuit} title="Salir">
-            ✕
+          <button
+            className="close-btn"
+            onClick={onQuit}
+            title="Salir de la lección"
+            aria-label="Salir de la lección"
+          >
+            <CloseIcon />
           </button>
           <button
             className="close-btn"
@@ -358,7 +436,6 @@
               style={{ width: progressPct + "%" }}
             />
           </div>
-          <span className="stat hearts">{"❤️".repeat(hearts) || "💔"}</span>
         </div>
 
         <div className="exercise-kind">{window.KIND_LABEL[exercise.type]}</div>
@@ -540,6 +617,9 @@
             aria-label="Buscar un concepto"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Escape") setQuery("");
+            }}
           />
           {query && (
             <button
@@ -623,6 +703,23 @@
     const [hearts, setHearts] = useState(MAX_HEARTS);
     const [summary, setSummary] = useState(null);
     const [glossaryOpen, setGlossaryOpen] = useState(false);
+    // Posición del scroll antes de abrir el glosario, para volver al mismo punto.
+    const savedScroll = useRef(0);
+
+    // Al cambiar de pantalla (mapa, lección, resultado) se vuelve al inicio.
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, [screen, lessonIndex]);
+
+    function openGlossary() {
+      savedScroll.current = window.scrollY;
+      setGlossaryOpen(true);
+    }
+    function closeGlossary() {
+      setGlossaryOpen(false);
+      const y = savedScroll.current;
+      setTimeout(() => window.scrollTo(0, y), 0);
+    }
 
     function startLesson(i) {
       setLessonIndex(i);
@@ -648,7 +745,7 @@
             <Home
               progress={state}
               onStart={startLesson}
-              onGlossary={() => setGlossaryOpen(true)}
+              onGlossary={openGlossary}
             />
           )}
           {screen === "lesson" && (
@@ -658,7 +755,7 @@
               setHearts={setHearts}
               onFinish={finishLesson}
               onQuit={() => setScreen("home")}
-              onGlossary={() => setGlossaryOpen(true)}
+              onGlossary={openGlossary}
             />
           )}
           {screen === "result" && (
@@ -667,7 +764,7 @@
         </div>
         {glossaryOpen && (
           <Glossary
-            onClose={() => setGlossaryOpen(false)}
+            onClose={closeGlossary}
             backLabel={
               screen === "lesson" ? "← Volver a la lección" : "← Volver"
             }

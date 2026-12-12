@@ -126,8 +126,38 @@
     }
     return a;
   }
+  function CloseIcon() {
+    return /* @__PURE__ */ React.createElement("svg", {
+      width: "22",
+      height: "22",
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth: "3",
+      strokeLinecap: "round",
+      "aria-hidden": "true"
+    }, /* @__PURE__ */ React.createElement("path", {
+      d: "M5 5l14 14M19 5L5 19"
+    }));
+  }
   function LessonImage({ image, revealed }) {
     const [failed, setFailed] = useState(false);
+    const [zoom, setZoom] = useState(false);
+    useEffect(() => {
+      if (!zoom)
+        return;
+      const onKey = (e) => {
+        if (e.key === "Escape")
+          setZoom(false);
+      };
+      const prev = document.body.style.overflow;
+      document.body.style.overflow = "hidden";
+      window.addEventListener("keydown", onKey);
+      return () => {
+        window.removeEventListener("keydown", onKey);
+        document.body.style.overflow = prev;
+      };
+    }, [zoom]);
     if (!image)
       return null;
     return /* @__PURE__ */ React.createElement("figure", {
@@ -137,16 +167,37 @@
     }, "No se pudo cargar la imagen. Revisa tu conexión.") : /* @__PURE__ */ React.createElement("a", {
       className: "img-link",
       href: image.src,
-      target: "_blank",
-      rel: "noopener noreferrer",
-      title: "Toca para ampliar"
+      title: "Toca para ampliar",
+      onClick: (e) => {
+        e.preventDefault();
+        setZoom(true);
+      }
     }, /* @__PURE__ */ React.createElement("img", {
       src: image.src,
       alt: image.alt || "",
       loading: "lazy",
       referrerPolicy: "no-referrer",
       onError: () => setFailed(true)
-    })), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
+    })), zoom && /* @__PURE__ */ React.createElement("div", {
+      className: "lightbox",
+      role: "dialog",
+      "aria-modal": "true",
+      "aria-label": "Imagen ampliada",
+      onClick: () => setZoom(false)
+    }, /* @__PURE__ */ React.createElement("button", {
+      className: "lightbox-close",
+      onClick: () => setZoom(false),
+      "aria-label": "Cerrar imagen",
+      title: "Cerrar"
+    }, /* @__PURE__ */ React.createElement(CloseIcon, null)), /* @__PURE__ */ React.createElement("img", {
+      src: image.src,
+      alt: image.alt || "",
+      referrerPolicy: "no-referrer",
+      onClick: (e) => e.stopPropagation()
+    }), (image.caption || image.reveal) && /* @__PURE__ */ React.createElement("p", {
+      className: "lightbox-cap",
+      onClick: (e) => e.stopPropagation()
+    }, image.caption, revealed && image.reveal ? " " + image.reveal : "")), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
     }, image.caption), revealed && image.reveal && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
@@ -232,6 +283,9 @@
         return () => clearTimeout(t);
       }
     }, [hearts, locked]);
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, [step]);
     const progressPct = step / total * 100;
     const fbOk = atFrontier ? lastCorrect : results[step];
     return /* @__PURE__ */ React.createElement("div", {
@@ -241,8 +295,9 @@
     }, /* @__PURE__ */ React.createElement("button", {
       className: "close-btn",
       onClick: onQuit,
-      title: "Salir"
-    }, "✕"), /* @__PURE__ */ React.createElement("button", {
+      title: "Salir de la lección",
+      "aria-label": "Salir de la lección"
+    }, /* @__PURE__ */ React.createElement(CloseIcon, null)), /* @__PURE__ */ React.createElement("button", {
       className: "close-btn",
       onClick: onGlossary,
       title: "Abrir el glosario",
@@ -252,9 +307,7 @@
     }, /* @__PURE__ */ React.createElement("div", {
       className: "progress-fill",
       style: { width: progressPct + "%" }
-    })), /* @__PURE__ */ React.createElement("span", {
-      className: "stat hearts"
-    }, "❤️".repeat(hearts) || "\uD83D\uDC94")), /* @__PURE__ */ React.createElement("div", {
+    }))), /* @__PURE__ */ React.createElement("div", {
       className: "exercise-kind"
     }, window.KIND_LABEL[exercise.type]), /* @__PURE__ */ React.createElement("div", {
       className: "question"
@@ -386,7 +439,11 @@
       placeholder: "Buscar un concepto…",
       "aria-label": "Buscar un concepto",
       value: query,
-      onChange: (e) => setQuery(e.target.value)
+      onChange: (e) => setQuery(e.target.value),
+      onKeyDown: (e) => {
+        if (e.key === "Escape")
+          setQuery("");
+      }
     }), query && /* @__PURE__ */ React.createElement("button", {
       className: "gl-clear",
       onClick: () => setQuery(""),
@@ -434,6 +491,19 @@
     const [hearts, setHearts] = useState(MAX_HEARTS);
     const [summary, setSummary] = useState(null);
     const [glossaryOpen, setGlossaryOpen] = useState(false);
+    const savedScroll = useRef(0);
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, [screen, lessonIndex]);
+    function openGlossary() {
+      savedScroll.current = window.scrollY;
+      setGlossaryOpen(true);
+    }
+    function closeGlossary() {
+      setGlossaryOpen(false);
+      const y = savedScroll.current;
+      setTimeout(() => window.scrollTo(0, y), 0);
+    }
     function startLesson(i) {
       setLessonIndex(i);
       setHearts(MAX_HEARTS);
@@ -457,19 +527,19 @@
     }, screen === "home" && /* @__PURE__ */ React.createElement(Home, {
       progress: state,
       onStart: startLesson,
-      onGlossary: () => setGlossaryOpen(true)
+      onGlossary: openGlossary
     }), screen === "lesson" && /* @__PURE__ */ React.createElement(Lesson, {
       lessonIndex,
       hearts,
       setHearts,
       onFinish: finishLesson,
       onQuit: () => setScreen("home"),
-      onGlossary: () => setGlossaryOpen(true)
+      onGlossary: openGlossary
     }), screen === "result" && /* @__PURE__ */ React.createElement(Result, {
       summary,
       onHome: () => setScreen("home")
     })), glossaryOpen && /* @__PURE__ */ React.createElement(Glossary, {
-      onClose: () => setGlossaryOpen(false),
+      onClose: closeGlossary,
       backLabel: screen === "lesson" ? "← Volver a la lección" : "← Volver",
       onOpenLesson: screen === "lesson" ? null : (i) => {
         setGlossaryOpen(false);

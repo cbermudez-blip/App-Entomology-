@@ -46,9 +46,23 @@
   function FillBlank({ exercise, locked, review, onReady, registerGrader }) {
     const [value, setValue] = useState(review ? exercise.answer : "");
     const normalize = (s) => s.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    function distance(a, b) {
+      let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+      for (let i = 1;i <= a.length; i++) {
+        const cur = [i];
+        for (let j = 1;j <= b.length; j++) {
+          cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        }
+        prev = cur;
+      }
+      return prev[b.length];
+    }
     useEffect(() => {
       const accepted = (exercise.accepted || [exercise.answer]).map(normalize);
-      registerGrader(() => accepted.includes(normalize(value)));
+      registerGrader(() => {
+        const v = normalize(value);
+        return accepted.some((a) => a === v || a.length >= 7 && distance(a, v) <= 1);
+      });
       onReady(value.trim().length > 0);
     }, [value]);
     return /* @__PURE__ */ React.createElement("input", {
@@ -73,6 +87,25 @@
       onReady(Object.keys(links).length === exercise.pairs.length);
     }, [links]);
     const chosenRights = Object.values(links);
+    const PALETTE = [
+      "#4fc3f7",
+      "#ffb74d",
+      "#ba68c8",
+      "#81c784",
+      "#f06292",
+      "#fff176",
+      "#90a4ae"
+    ];
+    const leftIndex = (l) => lefts.indexOf(l);
+    const leftOfRight = (r) => Object.keys(links).find((k) => links[k] === r);
+    const pairStyle = (idx) => ({
+      borderColor: PALETTE[idx % PALETTE.length],
+      background: PALETTE[idx % PALETTE.length] + "26"
+    });
+    const badge = (idx) => /* @__PURE__ */ React.createElement("span", {
+      className: "pair-badge",
+      style: { background: PALETTE[idx % PALETTE.length] }
+    }, idx + 1);
     function pickLeft(l) {
       if (locked)
         return;
@@ -116,23 +149,24 @@
       return /* @__PURE__ */ React.createElement("button", {
         key: l,
         className: cls,
+        style: links[l] ? pairStyle(leftIndex(l)) : undefined,
         disabled: locked,
         onClick: () => pickLeft(l)
-      }, l, links[l] && /* @__PURE__ */ React.createElement("span", {
-        style: { color: "#c17d00" }
-      }, " ✔"));
+      }, links[l] && badge(leftIndex(l)), l);
     })), /* @__PURE__ */ React.createElement("div", {
       className: "match-col"
     }, rights.map((r) => {
       let cls = "match-item";
-      if (chosenRights.includes(r))
+      const owner = chosenRights.includes(r) ? leftOfRight(r) : null;
+      if (owner)
         cls += " matched";
       return /* @__PURE__ */ React.createElement("button", {
         key: r,
         className: cls,
+        style: owner ? pairStyle(leftIndex(owner)) : undefined,
         disabled: locked,
         onClick: () => pickRight(r)
-      }, r);
+      }, owner && badge(leftIndex(owner)), r);
     })));
   }
   function OrderExercise({
