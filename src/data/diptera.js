@@ -6516,7 +6516,7 @@ const COURSE = {
                 "Metafémur usualmente muy ancho: Chrysomelidae (fitófago)",
               ],
               explanation:
-                "A diferencia de Cerambycidae, las antenas son cortas. Su hábito es fitófago: filófagos esqueletizadores, perforadores y espermófagos (Diabrotica, Cerotoma, Epitrix).",
+                "A diferencia de Cerambycidae, las antenas son cortas. Su hábito es fitófago: filófagos esqueletizadores, perforadores y espermófagos (Diabrotica, Cerotoma, Epitrix). Lycidae puede parecérsele por las antenas aserradas, pero es homómera de 5 y de élitros blandos y reticulados.",
             },
             {
               image: {
@@ -6587,7 +6587,7 @@ const COURSE = {
                 "Cabeza siempre visible dorsalmente y élitros blandos y lisos: Cantharidae (depredador)",
               ],
               explanation:
-                "Comparte con Lampyridae la fórmula homómera de 5, pero en Cantharidae la cabeza siempre se ve desde arriba. Su hábito es depredador.",
+                "Comparte con Lampyridae la fórmula homómera de 5, pero en Cantharidae la cabeza siempre se ve desde arriba. Su hábito es depredador. Se separa de Lycidae porque sus mesocoxas son contiguas o casi contiguas y sus élitros no son reticulados.",
             },
             {
               image: {
@@ -6605,7 +6605,19 @@ const COURSE = {
                 "Urómeros fotógenos ventrales y epipleura elitral sobresaliente: Lampyridae",
               ],
               explanation:
-                "A diferencia de Cantharidae, el pronoto semicircular tapa la cabeza. Los urómeros fotógenos, ventrales y claros en los últimos segmentos de las hembras, producen la luz.",
+                "A diferencia de Cantharidae, el pronoto semicircular tapa la cabeza. Los urómeros fotógenos, ventrales y claros en los últimos segmentos de las hembras, producen la luz. Se separa de Lycidae porque sus mesocoxas son contiguas o casi contiguas y sus élitros no son reticulados.",
+            },
+            {
+              type: "info",
+              title: "Lycidae: élitros reticulados y cómo no confundirla",
+              bullets: [
+                "Élitros: tienen una red peculiar de líneas elevadas (esculturación reticulada), con las crestas longitudinales más marcadas que las transversales (Calopteron terminale). Donde la red es menos evidente, los élitros son al menos débilmente costados.",
+                "Forma y consistencia: son escarabajos alargados, de élitros blandos, de 5 a 18 mm. En algunas especies los élitros se ensanchan ligeramente hacia atrás.",
+                "Color y aposematismo: la mayoría son negruzcos, pero muchas especies son rojas, negras o amarillas, como Calopteron reticulatum, de élitros amarillos con la mitad posterior y una banda transversal anterior negras. Parecen desagradables para los depredadores y su patrón es imitado por ciertos Cerambycidae y algunas polillas Arctiidae.",
+                "Frente a Lampyridae y Cantharidae: Lycidae tiene las mesocoxas claramente separadas, los élitros reticulados o costados, el fémur o la tibia comprimidos y el pronoto con una carina, un surco o una celda media longitudinal bien definida. Lampyridae y Cantharidae tienen las mesocoxas contiguas o casi contiguas, los élitros no reticulados, el fémur y la tibia rara vez comprimidos y el pronoto rara vez con carina, surco o celda media.",
+                "Frente a Chrysomelidae: puede parecerse por las antenas aserradas, pero la fórmula tarsomeral de Lycidae es homómera de 5 (5-5-5), no criptopentámera, y sus élitros son blandos y reticulados, no de cutícula endurecida.",
+                "Hábito: los adultos viven sobre el follaje y los troncos, usualmente en zonas boscosas, y se alimentan de jugos de materia vegetal en descomposición y ocasionalmente de otros insectos. Las larvas son depredadoras.",
+              ],
             },
             {
               image: {
@@ -6619,10 +6631,11 @@ const COURSE = {
                 "Élitros con línea media, alas posteriores membranosas y aparato bucal masticador: Coleoptera",
                 "Primer ventrito entero, metatrocánter pequeño y metacoxa proporcional: Polyphaga",
                 "Fórmula homómera de 5, de cuerpo blando o con mecanismo de salto",
-                "Antenas aserradas, de parecido superficial con Chrysomelidae: Lycidae",
+                "Escarabajos alargados de élitros blandos, de 5 a 18 mm",
+                "Élitros reticulados o costados, mesocoxas separadas y pronoto con carina, surco o celda media longitudinal: Lycidae (larvas depredadoras)",
               ],
               explanation:
-                "El material del curso no da caracteres diagnósticos propios de Lycidae. Solo se advierte su parecido superficial con Chrysomelidae por las antenas aserradas. En la práctica se muestra junto a Lampyridae y Cantharidae.",
+                "Lycidae se separa de Lampyridae y Cantharidae porque sus mesocoxas están claramente separadas, sus élitros son reticulados o costados y el pronoto tiene una carina, un surco o una celda media longitudinal. Los adultos viven sobre el follaje y los troncos, y se alimentan de jugos de materia vegetal en descomposición y, ocasionalmente, de otros insectos. Las larvas son depredadoras.",
             },
             {
               image: {

@@ -1347,7 +1347,7 @@
     [
       "Mimetismo batesiano",
       C.GEN,
-      "Imitación del aspecto de un insecto peligroso o desagradable (como abejas y avispas) por parte de otro inofensivo. Ejemplo: Syrphidae.",
+      "Imitación del aspecto de un insecto peligroso o desagradable (como abejas y avispas) por parte de otro inofensivo. Ejemplo: Syrphidae. También imitan el patrón de los Lycidae ciertos Cerambycidae y polillas Arctiidae.",
       ["mimetismo"],
       ["mimetismo"],
     ],
@@ -1762,7 +1762,7 @@
     [
       "Esculturación reticulada",
       C.HET,
-      "Relieve en forma de red, con aspecto de encaje, en el pronoto, la cabeza y los hemiélitros de Tingidae.",
+      "Relieve en forma de red, con aspecto de encaje, en el pronoto, la cabeza y los hemiélitros de Tingidae. En Lycidae, los élitros tienen una red de líneas elevadas con las crestas longitudinales más marcadas que las transversales.",
       ["reticulada"],
       ["reticulad"],
     ],
@@ -2984,7 +2984,7 @@
     [
       "Lycidae",
       C.COF,
-      "Homómero de 5 mencionado en la práctica junto a Lampyridae y Cantharidae. Se advierte su parecido superficial con Chrysomelidae por las antenas aserradas.",
+      "Homómero de 5, de élitros blandos y alargados (5 a 18 mm), reticulados o costados, con mesocoxas claramente separadas y pronoto con una carina, un surco o una celda media longitudinal. Se parece superficialmente a Chrysomelidae por las antenas aserradas. Los adultos viven sobre el follaje y los troncos y se alimentan de jugos de materia vegetal en descomposición; las larvas son depredadoras.",
       [],
     ],
     [
@@ -3045,6 +3045,47 @@
       [],
     ],
     ["Cycloneda sanguinea", C.COF, "Coccinellidae depredador.", []],
+    [
+      "Élitros reticulados o costados",
+      C.COL,
+      "Élitros con una red de líneas elevadas (reticulados), o al menos débilmente costados cuando la red es menos evidente. Son característicos de Lycidae.",
+      ["élitros costados", "costados"],
+      ["costado", "élitros reticulados"],
+    ],
+    [
+      "Mesocoxas separadas o contiguas",
+      C.COL,
+      "Las mesocoxas son las coxas de la pata media. En Lycidae están claramente separadas; en Lampyridae y Cantharidae son contiguas o casi contiguas.",
+      ["mesocoxas"],
+      ["mesocoxa"],
+    ],
+    [
+      "Carina, surco o celda media del pronoto",
+      C.COL,
+      "Línea elevada, surco o celda longitudinal en el centro del pronoto, a veces restringida a la base o al disco. Está bien definida en Lycidae y rara vez en Lampyridae y Cantharidae.",
+      ["carina", "celda media"],
+      ["celda media longitudinal"],
+    ],
+    [
+      "Aposematismo",
+      C.COL,
+      "Coloración brillante, como rojo, negro o amarillo, que advierte a los depredadores de que el insecto es desagradable. En Lycidae, su patrón es imitado por ciertos Cerambycidae y polillas Arctiidae.",
+      [],
+      ["aposematismo"],
+    ],
+    [
+      "Calopteron",
+      C.COF,
+      "Género de Lycidae. Calopteron terminale ejemplifica la red de líneas elevadas de los élitros, y Calopteron reticulatum tiene los élitros amarillos con la mitad posterior y una banda transversal anterior negras.",
+      ["Calopteron terminale", "Calopteron reticulatum"],
+      ["calopteron"],
+    ],
+    [
+      "Arctiidae",
+      C.COF,
+      "Familia de polillas cuyo patrón de alas imita al de los Lycidae.",
+      [],
+    ],
   ];
 
   window.GLOSSARY = ENTRADAS.map(function (e) {

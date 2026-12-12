@@ -104,7 +104,8 @@ ordenar los filtros (suborden, infraorden, grupo y familia) que llevan a cada fa
 segunda lección, **Hábitos y daño**, repasa el hábito alimentario y el daño de cada familia.
 
 Una sexta sección, **Coleoptera**, tiene una lección de **Identificación**: tres tarjetas
-(caracteres del orden, subórdenes y método) y 18 ejercicios de ordenar los filtros
+(caracteres del orden, subórdenes y método), una tarjeta que compara Lycidae con
+Lampyridae, Cantharidae y Chrysomelidae, y 18 ejercicios de ordenar los filtros
 (suborden, bloque tarsomeral y familia) que llevan a cada familia.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada

@@ -647,7 +647,7 @@ _4 tarjetas de repaso y 18 preguntas._
 
 ### Identificación
 
-_3 tarjetas de repaso y 18 preguntas._
+_4 tarjetas de repaso y 18 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
@@ -673,5 +673,6 @@ _3 tarjetas de repaso y 18 preguntas._
 | 17 | Ordenar | Ordena los filtros que llevan a Staphylinidae, del primero al último. | `Staphylinidae.JPG` |  |  |  | ✅ |
 | 18 | Ordenar | Ordena los filtros que llevan a Cantharidae, del primero al último. | `Cantharidae.JPG` |  |  |  | ✅ |
 | 19 | Ordenar | Ordena los filtros que llevan a Lampyridae, del primero al último. | `Lampyridae.jpg` |  |  |  | ✅ |
-| 20 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
-| 21 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |
+| 20 | Tarjeta | Lycidae: élitros reticulados y cómo no confundirla |  |  |  | — |  |
+| 21 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |
