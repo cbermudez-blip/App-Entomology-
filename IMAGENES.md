@@ -676,3 +676,48 @@ _4 tarjetas de repaso y 18 preguntas._
 | 20 | Tarjeta | Lycidae: élitros reticulados y cómo no confundirla |  |  |  | — |  |
 | 21 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
 | 22 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |
+
+## Órdenes menores
+
+### Identificación
+
+_3 tarjetas de repaso y 33 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Órdenes menores: el panorama |  |  |  | — |  |
+| 2 | Tarjeta | Rasgos que separan los bloques |  |  |  | — |  |
+| 3 | Tarjeta | Cómo se identifica un orden menor o su familia |  |  |  | — |  |
+| 4 | Ordenar | Ordena los filtros que llevan a Collembola, del primero al último. |  |  |  |  |  |
+| 5 | Ordenar | Ordena los filtros que llevan a Protura, del primero al último. |  |  |  |  |  |
+| 6 | Ordenar | Ordena los filtros que llevan a Diplura, del primero al último. |  |  |  |  |  |
+| 7 | Ordenar | Ordena los filtros que llevan a Archaeognatha, del primero al último. |  |  |  |  |  |
+| 8 | Ordenar | Ordena los filtros que llevan a Thysanura (pescaditos de plata), del primero al último. |  |  |  |  |  |
+| 9 | Ordenar | Ordena los filtros que llevan a Ephemeroptera, del primero al último. |  |  |  |  |  |
+| 10 | Ordenar | Ordena los filtros que llevan a Aeshnidae, del primero al último. |  |  |  |  |  |
+| 11 | Ordenar | Ordena los filtros que llevan a Gomphidae, del primero al último. |  |  |  |  |  |
+| 12 | Ordenar | Ordena los filtros que llevan a Libellulidae, del primero al último. |  |  |  |  |  |
+| 13 | Ordenar | Ordena los filtros que llevan a Coenagrionidae, del primero al último. |  |  |  |  |  |
+| 14 | Ordenar | Ordena los filtros que llevan a Calopterygidae, del primero al último. |  |  |  |  |  |
+| 15 | Ordenar | Ordena los filtros que llevan a Plecoptera, del primero al último. |  |  |  |  |  |
+| 16 | Ordenar | Ordena los filtros que llevan a Embioptera (Embiidina), del primero al último. |  |  |  |  |  |
+| 17 | Ordenar | Ordena los filtros que llevan a Zoraptera, del primero al último. |  |  |  |  |  |
+| 18 | Ordenar | Ordena los filtros que llevan a Forficulidae, del primero al último. |  |  |  |  |  |
+| 19 | Ordenar | Ordena los filtros que llevan a Labiidae, del primero al último. |  |  |  |  |  |
+| 20 | Ordenar | Ordena los filtros que llevan a Labiduridae, del primero al último. |  |  |  |  |  |
+| 21 | Ordenar | Ordena los filtros que llevan a Tettigoniidae, del primero al último. |  |  |  |  |  |
+| 22 | Ordenar | Ordena los filtros que llevan a Gryllidae (grillos comunes), del primero al último. |  |  |  |  |  |
+| 23 | Ordenar | Ordena los filtros que llevan a Gryllotalpidae (grillos topo), del primero al último. |  |  |  |  |  |
+| 24 | Ordenar | Ordena los filtros que llevan a Acrididae (saltamontes y langostas), del primero al último. |  |  |  |  |  |
+| 25 | Ordenar | Ordena los filtros que llevan a Tetrigidae, del primero al último. |  |  |  |  |  |
+| 26 | Ordenar | Ordena los filtros que llevan a Mantodea, del primero al último. |  |  |  |  |  |
+| 27 | Ordenar | Ordena los filtros que llevan a Phasmatodea (mariapalitos), del primero al último. |  |  |  |  |  |
+| 28 | Ordenar | Ordena los filtros que llevan a Blattodea (cucarachas y termitas), del primero al último. |  |  |  |  |  |
+| 29 | Ordenar | Ordena los filtros que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. |  |  |  |  |  |
+| 30 | Ordenar | Ordena los filtros que llevan a Phthiraptera (piojos parásitos), del primero al último. |  |  |  |  |  |
+| 31 | Ordenar | Ordena los filtros que llevan a Thysanoptera (trips), del primero al último. |  |  |  |  |  |
+| 32 | Ordenar | Ordena los filtros que llevan a Neuroptera, del primero al último. |  |  |  |  |  |
+| 33 | Ordenar | Ordena los filtros que llevan a Megaloptera (matacaballos), del primero al último. |  |  |  |  |  |
+| 34 | Ordenar | Ordena los filtros que llevan a Strepsiptera, del primero al último. |  |  |  |  |  |
+| 35 | Ordenar | Ordena los filtros que llevan a Mecoptera (moscas escorpión), del primero al último. |  |  |  |  |  |
+| 36 | Ordenar | Ordena los filtros que llevan a Siphonaptera (pulgas), del primero al último. |  |  |  |  |  |

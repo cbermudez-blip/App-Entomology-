@@ -6659,6 +6659,534 @@ const COURSE = {
         },
       ],
     },
+    // =========================================================================
+    // ÓRDENES MENORES
+    // Una lección de identificación: ordenar los filtros hasta cada orden o familia.
+    // =========================================================================
+    {
+      id: "menores",
+      title: "Órdenes menores",
+      lessons: [
+        {
+          id: "men-identificacion",
+          title: "Identificación",
+          icon: "🔎",
+          exercises: [
+            {
+              type: "info",
+              title: "Órdenes menores: el panorama",
+              bullets: [
+                "Los hexápodos de los órdenes menores se agrupan en cuatro bloques.",
+                "1. No insectos (Entognatha): aparato bucal interno y mandíbulas monocondílicas, sin acetábulo. Collembola, Protura y Diplura.",
+                "2. Insectos basales, sin alas o paleópteros: ápteros (Archaeognatha y Thysanura) y Palaeoptera, que no pliegan las alas (Ephemeroptera y Odonata, con Anisoptera y Zygoptera).",
+                "3. Neoptera hemimetábolos: Polyneoptera (Plecoptera, Embioptera, Zoraptera, Dermaptera, Orthoptera, Phasmatodea, Mantodea y Blattodea) y Paraneoptera menor (Psocoptera, Phthiraptera y Thysanoptera).",
+                "4. Holometábolos menores, con huevo, larva, pupa y adulto: Neuroptera, Megaloptera, Strepsiptera, Mecoptera y Siphonaptera.",
+                "En Odonata, Dermaptera y Orthoptera la clase desciende hasta caracteres de familia. En los demás órdenes se identifica el orden.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Rasgos que separan los bloques",
+              bullets: [
+                "Entognatha: mandíbulas monocondílicas, insertadas por un solo cóndilo. En el resto de los insectos aparece el acetábulo mandibular y las mandíbulas son dicondílicas.",
+                "Ápteros basales: tres filamentos caudales, dos cercos y un epiprocto alargado.",
+                "Palaeoptera: no pliegan las alas sobre el abdomen por carecer del esclerito correspondiente.",
+                "Polyneoptera: ala anterior tipo tegmina y ala posterior membranosa con la región anal muy desarrollada, en forma de abanico.",
+                "Odonata: depredadores adultos y náyades, estas con el labio modificado en forma de cuchara. Las alas tienen abundantes venas longitudinales y la cópula es «en forma de corazón».",
+                "Orthoptera: Ensifera tiene antenas muy alargadas y tímpano en la protibia. Caelifera tiene antenas cortas y no tiene tímpano en la protibia.",
+              ],
+            },
+            {
+              type: "info",
+              title: "Cómo se identifica un orden menor o su familia",
+              bullets: [
+                "Se avanza de lo más general a lo más específico: hexápodo, bloque, orden, suborden y familia.",
+                "Primero se revisa el aparato bucal y la mandíbula, para separar los no insectos de los insectos verdaderos.",
+                "Después, si hay alas, si se pliegan y si el desarrollo es hemimetábolo u holometábolo.",
+                "En Odonata, Dermaptera y Orthoptera se sigue hasta familia con los caracteres de las alas, los cercos y las antenas.",
+                "Cada pregunta pide ordenar esos filtros, del primero al último, hasta llegar al orden o a la familia.",
+              ],
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Collembola, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Aparato bucal interno y mandíbulas monocondílicas, sin acetábulo: Entognatha (no insectos)",
+                "Fúrcula y retináculo ventrales, para saltos de gran alcance: Collembola (micófago y saprófago)",
+              ],
+              explanation:
+                "Collembola es un hexápodo no insecto, con aparato bucal interno. La fúrcula y el retináculo ventrales le permiten saltar. Son micófagos y saprófagos clave en los suelos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Protura, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Aparato bucal interno y mandíbulas monocondílicas, sin acetábulo: Entognatha (no insectos)",
+                "Sin antenas funcionales: usan las patas delanteras como órganos sensoriales y caminan solo sobre las meso y metapatas",
+                "Más de 11 segmentos abdominales, con un segmento más en cada muda: Protura",
+              ],
+              explanation:
+                "Protura carece de antenas funcionales y usa las patas delanteras como órganos sensoriales. Tiene más de 11 segmentos abdominales y suma uno en cada muda.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Diplura, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Aparato bucal interno y mandíbulas monocondílicas, sin acetábulo: Entognatha (no insectos)",
+                "Sin ojos",
+                "Un par de cercos en la parte posterior del abdomen: Diplura (saprófago)",
+              ],
+              explanation:
+                "Diplura no tiene ojos, es saprófago y lleva un par de cercos en el extremo posterior del abdomen.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Archaeognatha, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Sin alas, con tres filamentos caudales (2 cercos y epiprocto alargado): ápteros basales",
+                "Cuerpo «jorobadito» con cercos laterales divergentes respecto al epiprocto central: Archaeognatha",
+              ],
+              explanation:
+                "Los ápteros basales tienen tres filamentos caudales. En Archaeognatha el cuerpo es «jorobadito» y los cercos laterales divergen del epiprocto.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Thysanura (pescaditos de plata), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Sin alas, con tres filamentos caudales (2 cercos y epiprocto alargado): ápteros basales",
+                "Cuerpo deprimido dorsoventralmente con los tres filamentos caudales rectos y en paralelo: Thysanura",
+              ],
+              explanation:
+                "Thysanura, los «pescaditos de plata», tiene el cuerpo deprimido y los tres filamentos caudales rectos y alineados en paralelo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Ephemeroptera, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que no pueden plegar las alas sobre el abdomen: Palaeoptera",
+                "Adultos de vida efímera, con alas que no se pliegan hacia atrás: Ephemeroptera",
+              ],
+              explanation:
+                "Los Palaeoptera no pliegan las alas sobre el abdomen porque carecen del esclerito correspondiente. Ephemeroptera se reconoce por los adultos de vida efímera.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Aeshnidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que no pueden plegar las alas sobre el abdomen: Palaeoptera",
+                "Depredadores con náyade de labio en cuchara, alas con muchas venas longitudinales y cópula en forma de corazón: Odonata",
+                "Alas extendidas lateralmente en reposo: Anisoptera (libélulas)",
+                "Triángulos alares de ambas alas orientados hacia el mismo lado y ojos holópticos: Aeshnidae (depredador)",
+              ],
+              explanation:
+                "Dentro de Anisoptera, Aeshnidae tiene los triángulos de las alas anterior y posterior hacia el mismo lado y los ojos holópticos, que parecen uno solo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Gomphidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que no pueden plegar las alas sobre el abdomen: Palaeoptera",
+                "Depredadores con náyade de labio en cuchara, alas con muchas venas longitudinales y cópula en forma de corazón: Odonata",
+                "Alas extendidas lateralmente en reposo: Anisoptera (libélulas)",
+                "Triángulos alares orientados hacia el mismo lado y ojos dicópticos, separados: Gomphidae (depredador)",
+              ],
+              explanation:
+                "Comparte con Aeshnidae los triángulos alares hacia el mismo lado, pero sus ojos son dicópticos, es decir, separados.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Libellulidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que no pueden plegar las alas sobre el abdomen: Palaeoptera",
+                "Depredadores con náyade de labio en cuchara, alas con muchas venas longitudinales y cópula en forma de corazón: Odonata",
+                "Alas extendidas lateralmente en reposo: Anisoptera (libélulas)",
+                "Triángulos alares en diferente posición y lazo anal en forma de calcetín en el ala posterior: Libellulidae (depredador)",
+              ],
+              explanation:
+                "A diferencia de Aeshnidae y Gomphidae, los triángulos alares están en diferente posición y el ala posterior tiene un lazo anal en forma de calcetín.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Coenagrionidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que no pueden plegar las alas sobre el abdomen: Palaeoptera",
+                "Depredadores con náyade de labio en cuchara, alas con muchas venas longitudinales y cópula en forma de corazón: Odonata",
+                "Alas juntas sobre el dorso en reposo: Zygoptera (caballitos del diablo)",
+                "Pocas venas (2) antes del nodo costal y alas pedunculadas, con la base más delgada: Coenagrionidae (depredador)",
+              ],
+              explanation:
+                "Dentro de Zygoptera, Coenagrionidae tiene pocas venas antes del nodo costal y alas pedunculadas, con la base más delgada que el resto de la lámina.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Calopterygidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que no pueden plegar las alas sobre el abdomen: Palaeoptera",
+                "Depredadores con náyade de labio en cuchara, alas con muchas venas longitudinales y cópula en forma de corazón: Odonata",
+                "Alas juntas sobre el dorso en reposo: Zygoptera (caballitos del diablo)",
+                "Muchísimas venas antes del nodo costal y alas gruesas uniformemente desde la base: Calopterygidae (depredador)",
+              ],
+              explanation:
+                "A diferencia de Coenagrionidae, tiene muchísimas venas antes del nodo costal y las alas no son pedunculadas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Plecoptera, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Ala posterior mucho más amplia que la anterior, con cercos",
+                "Abanico anal plegado sobre el abdomen, con las alas en unas tres capas: Plecoptera",
+              ],
+              explanation:
+                "En Plecoptera el ala posterior es mucho más amplia que la anterior. Pliegan el abanico anal sobre el abdomen y las alas quedan en unas tres capas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Embioptera (Embiidina), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Seda producida en el basitarso para tejer galerías comunales, donde viven con huevos y ninfas",
+                "Cercos asimétricos: Embioptera",
+              ],
+              explanation:
+                "Embioptera teje galerías comunales con la seda de su basitarso, y sus cercos son asimétricos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Zoraptera, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Raros y de suelo",
+                "Antenas muy cortas y tarsos de 2 tarsómeros: Zoraptera",
+              ],
+              explanation:
+                "Zoraptera es un orden raro, de suelo, con antenas muy cortas y tarsos de solo dos tarsómeros.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Forficulidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Cercos modificados en forma de tijeras o pinzas: Dermaptera (tijeretas)",
+                "Pocos segmentos antenales",
+                "Cercos más gruesos en la base que en el extremo caudal: Forficulidae (saprófago o depredador)",
+              ],
+              explanation:
+                "Las familias de Dermaptera se separan por las antenas y los cercos. Forficulidae tiene pocos segmentos antenales y cercos más gruesos en la base.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Labiidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Cercos modificados en forma de tijeras o pinzas: Dermaptera (tijeretas)",
+                "Cercos rectos y triangulares: Labiidae (saprófago o depredador)",
+              ],
+              explanation:
+                "Labiidae se reconoce por los cercos rectos y triangulares.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Labiduridae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Cercos modificados en forma de tijeras o pinzas: Dermaptera (tijeretas)",
+                "Segmentos antenales demasiado largos y cercos rectos: Labiduridae (saprófago o depredador)",
+              ],
+              explanation:
+                "Labiduridae tiene los segmentos antenales demasiado largos y los cercos rectos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tettigoniidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Grillos y langostas, que se separan en dos subórdenes: Orthoptera",
+                "Antenas muy alargadas y tímpano en la protibia: Ensifera",
+                "Aspecto de hoja y antenas muy largas: Tettigoniidae",
+              ],
+              explanation:
+                "Dentro de Ensifera, Tettigoniidae tiene aspecto de hoja y antenas muy largas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Gryllidae (grillos comunes), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Grillos y langostas, que se separan en dos subórdenes: Orthoptera",
+                "Antenas muy alargadas y tímpano en la protibia: Ensifera",
+                "Grillos comunes: Gryllidae",
+              ],
+              explanation:
+                "El material del curso no da caracteres propios de Gryllidae, solo que son los grillos comunes dentro de Ensifera.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Gryllotalpidae (grillos topo), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Grillos y langostas, que se separan en dos subórdenes: Orthoptera",
+                "Antenas muy alargadas y tímpano en la protibia: Ensifera",
+                "Grillos topo: Gryllotalpidae (fitosaprófago de raíces enfermas)",
+              ],
+              explanation:
+                "Los grillos topo son fitosaprófagos: se alimentan de raíces enfermas o en mal estado en las huertas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Acrididae (saltamontes y langostas), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Grillos y langostas, que se separan en dos subórdenes: Orthoptera",
+                "Antenas cortas y sin tímpano en la protibia: Caelifera",
+                "Saltamontes y langostas, como la «langosta llanera»: Acrididae (plaga de pastos)",
+              ],
+              explanation:
+                "Dentro de Caelifera, Acrididae reúne saltamontes y langostas, plagas importantes en pastos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Tetrigidae, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Grillos y langostas, que se separan en dos subórdenes: Orthoptera",
+                "Antenas cortas y sin tímpano en la protibia: Caelifera",
+                "Pronoto muy alargado hacia atrás sobre el abdomen: Tetrigidae",
+              ],
+              explanation:
+                "Dentro de Caelifera, Tetrigidae tiene el pronoto muy alargado hacia atrás sobre el abdomen.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Mantodea, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Propata raptorial con la procoxa muy alargada y camuflaje con flores u hojas: Mantodea (depredador)",
+              ],
+              explanation:
+                "Todos los Mantodea son depredadores, con la propata raptorial y la procoxa muy alargada. Se camuflan con flores u hojas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Phasmatodea (mariapalitos), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Camuflaje extremo",
+                "Escotadura o desplazamiento basal en las patas anteriores para alojar la cabeza al estirarlas: Phasmatodea",
+              ],
+              explanation:
+                "Phasmatodea tiene un camuflaje extremo. Las patas anteriores tienen una escotadura o un desplazamiento basal para alojar la cabeza cuando se estiran.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Blattodea (cucarachas y termitas), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Ala anterior tipo tegmina y ala posterior con la región anal en abanico: Polyneoptera",
+                "Cucarachas, de patas muy espinosas, o termitas, eusociales con castas: Blattodea (cucarachas saprófagas; termitas xilófagas)",
+              ],
+              explanation:
+                "Las cucarachas tienen las patas muy espinosas, son generalmente saprófagas o plagas domésticas y se dejan a nivel de orden. Las termitas (antes Isoptera) son eusociales, con castas de reproductores alados, obreras y soldados, algunos con proyección nasal, y son xilófagas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Hemimetábolos del grupo Paraneoptera menor: Paraneoptera",
+                "Producen seda sobre cortezas o cultivos: Psocoptera (fitófago, sin daños graves)",
+              ],
+              explanation:
+                "Psocoptera produce seda sobre cortezas o cultivos. Son fitófagos y no causan daños graves.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Phthiraptera (piojos parásitos), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Hemimetábolos del grupo Paraneoptera menor: Paraneoptera",
+                "Piojos parásitos: Anoplura en humanos, e Ischnocera y Amblycera en aves, como las gallinas: Phthiraptera (parásito)",
+              ],
+              explanation:
+                "En Phthiraptera, Anoplura reúne los piojos de humanos, e Ischnocera y Amblycera los piojos avícolas, como los de las gallinas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Thysanoptera (trips), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Alados que pliegan las alas, hemimetábolos: Neoptera",
+                "Hemimetábolos del grupo Paraneoptera menor: Paraneoptera",
+                "Diminutos, con aparato bucal raspador-lamedor",
+                "Alas flecosas: Thysanoptera",
+              ],
+              explanation:
+                "Los trips son diminutos, con aparato bucal raspador-lamedor y alas flecosas. Se dividen por el extremo abdominal en Terebrantia y Tubulifera, este último de abdomen tubular.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Neuroptera, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Metamorfosis completa: huevo, larva, pupa y adulto: Endopterygota",
+                "Antenas largas y muy segmentadas, aunque imiten a mantis o libélulas",
+                "Larvas con la mandíbula y la maxila unidas en un tubito succionador: Neuroptera (depredador)",
+              ],
+              explanation:
+                "Neuroptera incluye las crisopas, depredadores clave en el control biológico, en especial en frutales. Aunque imiten a mantis o libélulas, se separan de ellas por las antenas largas y muy segmentadas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Megaloptera (matacaballos), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Metamorfosis completa: huevo, larva, pupa y adulto: Endopterygota",
+                "Depredadores grandes con mandíbulas muy grandes: Megaloptera (depredador)",
+              ],
+              explanation:
+                "Se les llama «matacaballos», aunque no matan ganado. Son depredadores grandes de mandíbulas muy grandes.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Strepsiptera, del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Metamorfosis completa: huevo, larva, pupa y adulto: Endopterygota",
+                "Halterios en el mesotórax, no en el metatórax como en Diptera: Strepsiptera (parásito de avispas y abejas)",
+              ],
+              explanation:
+                "Strepsiptera tiene los halterios en el mesotórax, a diferencia de Diptera, donde están en el metatórax. Son parásitos de avispas y abejas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Mecoptera (moscas escorpión), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Metamorfosis completa: huevo, larva, pupa y adulto: Endopterygota",
+                "Dos pares de alas",
+                "Metasoma curvado como una cola de escorpión: Mecoptera",
+              ],
+              explanation:
+                "Las «moscas escorpión» tienen dos pares de alas y el metasoma curvado como una cola de escorpión.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Siphonaptera (pulgas), del primero al último.",
+              items: [
+                "Hexápodo de un orden menor",
+                "Mandíbulas dicondílicas, con acetábulo: insectos verdaderos",
+                "Metamorfosis completa: huevo, larva, pupa y adulto: Endopterygota",
+                "Ápteros, con aparato bucal picador: Siphonaptera",
+              ],
+              explanation:
+                "Siphonaptera, las pulgas, es áptero y tiene aparato bucal picador. El texto del curso se interrumpe en este punto, así que no hay más caracteres.",
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
 

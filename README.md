@@ -39,6 +39,9 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   alimentario y el daño de cada familia.
   Una sexta sección, _Coleoptera_, tiene una lección de Identificación: ordenar los filtros
   (suborden, bloque tarsomeral y familia) que llevan a cada una de las 18 familias vistas.
+  Una séptima sección, _Órdenes menores_, tiene una lección de Identificación con los
+  hexápodos de los órdenes menores (no insectos, ápteros, paleópteros, hemimetábolos y
+  holometábolos menores), con familias en Odonata, Dermaptera y Orthoptera.
 - **Reconocimiento por foto:** en Diptera, Heteroptera e Hymenoptera, una lección justo
   después de Identificación muestra la foto del insecto y pide escribir su nombre; al
   responder, resume sus caracteres diagnósticos.

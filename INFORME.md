@@ -48,7 +48,7 @@ avanzar con seguridad y validar la idea sin complicaciones innecesarias.
 Antes de programar nada, lo primero fue decidir **qué se iba a enseñar**. Se tomó
 como columna vertebral la presentación `Diptera.pptx`, porque es la que define
 qué temas entran en el curso y en qué orden. A partir de ahí, el contenido se
-organizó en seis secciones. La sección **Orden Diptera** abre con un módulo
+organizó en siete secciones. La sección **Orden Diptera** abre con un módulo
 de contexto general y continúa con un módulo por cada bloque de caracteres:
 
 1. **Contexto general del orden** — qué es Diptera, un mapa de su clasificación
@@ -107,6 +107,10 @@ Una sexta sección, **Coleoptera**, tiene una lección de **Identificación**: t
 (caracteres del orden, subórdenes y método), una tarjeta que compara Lycidae con
 Lampyridae, Cantharidae y Chrysomelidae, y 18 ejercicios de ordenar los filtros
 (suborden, bloque tarsomeral y familia) que llevan a cada familia.
+
+Una séptima sección, **Órdenes menores**, tiene una lección de **Identificación**: tres
+tarjetas (panorama, rasgos de los bloques y método) y 33 ejercicios de ordenar los filtros
+que llevan a cada orden menor o, en Odonata, Dermaptera y Orthoptera, a cada familia.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada
 ejercicio incluye una explicación breve que refuerza el concepto.
