@@ -736,16 +736,22 @@ _3 tarjetas de repaso y 33 preguntas._
 | 21 | Ordenar | Ordena los caracteres que llevan a Tettigoniidae, del primero al último. | `Tettigoniidae.png` |  |  |  | ✅ |
 | 22 | Ordenar | Ordena los caracteres que llevan a Gryllidae (grillos comunes), del primero al último. | `Gryllidae.png` |  |  |  | ✅ |
 | 23 | Ordenar | Ordena los caracteres que llevan a Gryllotalpidae (grillos topo), del primero al último. | `Gryllotalpidae.png` |  |  |  | ✅ |
-| 24 | Ordenar | Ordena los caracteres que llevan a Acrididae (saltamontes y langostas), del primero al último. |  |  |  |  |  |
-| 25 | Ordenar | Ordena los caracteres que llevan a Tetrigidae, del primero al último. |  |  |  |  |  |
-| 26 | Ordenar | Ordena los caracteres que llevan a Mantodea, del primero al último. |  |  |  |  |  |
-| 27 | Ordenar | Ordena los caracteres que llevan a Phasmatodea (mariapalitos), del primero al último. |  |  |  |  |  |
-| 28 | Ordenar | Ordena los caracteres que llevan a Blattodea (cucarachas y termitas), del primero al último. |  |  |  |  |  |
-| 29 | Ordenar | Ordena los caracteres que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. |  |  |  |  |  |
-| 30 | Ordenar | Ordena los caracteres que llevan a Phthiraptera (piojos parásitos), del primero al último. |  |  |  |  |  |
+| 24 | Ordenar | Ordena los caracteres que llevan a Acrididae (saltamontes y langostas), del primero al último. | `Acrididae.JPG` |  |  |  | ✅ |
+| 25 | Ordenar | Ordena los caracteres que llevan a Tetrigidae, del primero al último. | `Tetrigidae.JPG` |  |  |  | ✅ |
+| 26 | Ordenar | Ordena los caracteres que llevan a Mantodea, del primero al último. | `Mantodea.jpg` |  |  |  | ✅ |
+| 27 | Ordenar | Ordena los caracteres que llevan a Phasmatodea (mariapalitos), del primero al último. | `Phasmatodea.jpg` |  |  |  | ✅ |
+| 28 | Ordenar | Ordena los caracteres que llevan a Blattodea (cucarachas y termitas), del primero al último. | `Blattodea.jpg` |  |  |  | ✅ |
+| 29 | Ordenar | Ordena los caracteres que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. | `Psocoptera.jpg` |  |  |  | ✅ |
+| 29 | Ordenar | Ordena los caracteres que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. | `Psocoptera1.png` |  |  |  | ✅ |
+| 30 | Ordenar | Ordena los caracteres que llevan a Phthiraptera (piojos parásitos), del primero al último. | `Phthiraptera.jpg` |  |  |  | ✅ |
+| 30 | Ordenar | Ordena los caracteres que llevan a Phthiraptera (piojos parásitos), del primero al último. | `Phthiraptera1.jpg` |  |  |  | ✅ |
 | 31 | Ordenar | Ordena los caracteres que llevan a Thysanoptera (trips), del primero al último. |  |  |  |  |  |
-| 32 | Ordenar | Ordena los caracteres que llevan a Neuroptera, del primero al último. |  |  |  |  |  |
-| 33 | Ordenar | Ordena los caracteres que llevan a Megaloptera (matacaballos), del primero al último. |  |  |  |  |  |
-| 34 | Ordenar | Ordena los caracteres que llevan a Strepsiptera, del primero al último. |  |  |  |  |  |
-| 35 | Ordenar | Ordena los caracteres que llevan a Mecoptera (moscas escorpión), del primero al último. |  |  |  |  |  |
-| 36 | Ordenar | Ordena los caracteres que llevan a Siphonaptera (pulgas), del primero al último. |  |  |  |  |  |
+| 32 | Ordenar | Ordena los caracteres que llevan a Neuroptera, del primero al último. | `Neuroptera.png` |  |  |  | ✅ |
+| 32 | Ordenar | Ordena los caracteres que llevan a Neuroptera, del primero al último. | `Neuroptera1.png` |  |  |  | ✅ |
+| 33 | Ordenar | Ordena los caracteres que llevan a Megaloptera (matacaballos), del primero al último. | `Megaloptera.png` |  |  |  | ✅ |
+| 34 | Ordenar | Ordena los caracteres que llevan a Strepsiptera, del primero al último. | `Strepsiptera.jpg` |  |  |  | ✅ |
+| 34 | Ordenar | Ordena los caracteres que llevan a Strepsiptera, del primero al último. | `Strepsiptera1.jpg` |  |  |  | ✅ |
+| 35 | Ordenar | Ordena los caracteres que llevan a Mecoptera (moscas escorpión), del primero al último. | `Mecoptera.jpg` |  |  |  | ✅ |
+| 35 | Ordenar | Ordena los caracteres que llevan a Mecoptera (moscas escorpión), del primero al último. | `Mecoptera1.jpg` |  |  |  | ✅ |
+| 36 | Ordenar | Ordena los caracteres que llevan a Siphonaptera (pulgas), del primero al último. | `Siphonaptera.jpg` |  |  |  | ✅ |
+| 36 | Ordenar | Ordena los caracteres que llevan a Siphonaptera (pulgas), del primero al último. | `Siphonaptera1.jpg` |  |  |  | ✅ |
