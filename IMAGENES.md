@@ -536,7 +536,7 @@ _4 tarjetas de repaso y 16 preguntas._
 
 ### Identificación
 
-_3 tarjetas de repaso y 18 preguntas._
+_4 tarjetas de repaso y 33 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
@@ -574,6 +574,22 @@ _3 tarjetas de repaso y 18 preguntas._
 | 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae.jpg` |  |  |  | ✅ |
 | 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae1.jpg` |  |  |  | ✅ |
 | 21 | Ordenar | Ordena los filtros que llevan a Agaonidae, del primero al último. | `Agaonidae.jpg` |  |  |  | ✅ |
+| 22 | Tarjeta | Microavispas parasitoides: Chalcidoidea y otras familias |  |  |  | — |  |
+| 23 | Ordenar | Ordena los filtros que llevan a Torymidae, del primero al último. |  |  |  |  |  |
+| 24 | Ordenar | Ordena los filtros que llevan a Chalcididae, del primero al último. |  |  |  |  |  |
+| 25 | Ordenar | Ordena los filtros que llevan a Eurytomidae, del primero al último. |  |  |  |  |  |
+| 26 | Ordenar | Ordena los filtros que llevan a Mymaridae, del primero al último. |  |  |  |  |  |
+| 27 | Ordenar | Ordena los filtros que llevan a Eulophidae, del primero al último. |  |  |  |  |  |
+| 28 | Ordenar | Ordena los filtros que llevan a Pteromalidae, del primero al último. |  |  |  |  |  |
+| 29 | Ordenar | Ordena los filtros que llevan a Eucharitidae, del primero al último. |  |  |  |  |  |
+| 30 | Ordenar | Ordena los filtros que llevan a Aphelinidae y Encyrtidae, del primero al último. |  |  |  |  |  |
+| 31 | Ordenar | Ordena los filtros que llevan a Trichogrammatidae, del primero al último. |  |  |  |  |  |
+| 32 | Ordenar | Ordena los filtros que llevan a Evaniidae (avispas bandera), del primero al último. |  |  |  |  |  |
+| 33 | Ordenar | Ordena los filtros que llevan a Cynipidae y Figitidae, del primero al último. |  |  |  |  |  |
+| 34 | Ordenar | Ordena los filtros que llevan a Platygastridae, del primero al último. |  |  |  |  |  |
+| 35 | Ordenar | Ordena los filtros que llevan a Scelionidae, del primero al último. |  |  |  |  |  |
+| 36 | Ordenar | Ordena los filtros que llevan a Megaspilidae (Ceraphronoidea), del primero al último. |  |  |  |  |  |
+| 37 | Ordenar | Ordena los filtros que llevan a Mymarommatidae, del primero al último. |  |  |  |  |  |
 
 ### Reconocimiento por foto
 
@@ -616,7 +632,7 @@ _1 tarjeta de repaso y 18 preguntas._
 
 ### Hábitos y daño
 
-_4 tarjetas de repaso y 18 preguntas._
+_5 tarjetas de repaso y 26 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
@@ -642,6 +658,15 @@ _4 tarjetas de repaso y 18 preguntas._
 | 20 | Opción múltiple | ¿Qué plaga se controla con Ichneumonidae y Braconidae en la caña? |  |  |  |  |  |
 | 21 | Opción múltiple | Además de larvas, ¿qué insectos parasitan los Braconidae? |  |  |  |  |  |
 | 22 | Opción múltiple | ¿Por qué Agaonidae no se considera una plaga, aunque forme agallas? |  |  |  |  |  |
+| 23 | Tarjeta | Chalcidoidea: hábito por familia |  |  |  | — |  |
+| 24 | Emparejar | Empareja cada familia de Chalcidoidea con su hábito o su daño. |  |  |  |  |  |
+| 25 | Emparejar | Empareja cada familia de microavispas con su hospedante o su rol. |  |  |  |  |  |
+| 26 | Opción múltiple | ¿Qué parasitan los Eucharitidae? |  |  |  |  |  |
+| 27 | Opción múltiple | ¿Qué significa que los Trichogrammatidae sean parasitoides idiobiontes de huevos? |  |  |  |  |  |
+| 28 | Opción múltiple | ¿Qué hábito tiene Torymidae? |  |  |  |  |  |
+| 29 | Opción múltiple | ¿En qué cultivo es un carpófago importante Eurytomidae? |  |  |  |  |  |
+| 30 | Opción múltiple | ¿Qué familia de Parasitica es parasitoide de ootecas de cucarachas? |  |  |  |  |  |
+| 31 | Completar | Los Eucharitidae son parasitoides de […]. |  |  |  |  |  |
 
 ## Coleoptera
 

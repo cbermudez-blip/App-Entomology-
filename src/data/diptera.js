@@ -5591,11 +5591,242 @@ const COURSE = {
                 "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
                 "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
                 "Parasitoides sin aguijón: Parasitica",
-                "Microavispas de menos de 1 cm, con prepecto y venación muy reducida: Chalcidoidea",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
                 "Polinizadores y agallícolas de higos, con hembras aladas de cabeza aplanada y machos ápteros: Agaonidae (polinizador y agallícola)",
               ],
               explanation:
-                "Agaonidae está dentro de Chalcidoidea. Poliniza y forma agallas en los higos y las brevas (sicono de Ficus). Las hembras son aladas, de cabeza aplanada y ovipositor largo. Los machos son ápteros y fecundan a las hembras todavía en estado de pupa.",
+                "Agaonidae está dentro de Chalcidoidea. Poliniza y forma agallas en los higos y las brevas (sicono de Ficus). Las hembras son aladas, de cabeza aplanada y ovipositor largo. Los machos son ápteros y fecundan a las hembras todavía en estado de pupa. Está asociada a los frutos en sicono (higo) de la familia Moraceae. Las hembras aladas tienen la cabeza muy aplanada y el ovipositor muy largo.",
+            },
+            {
+              type: "info",
+              title: "Microavispas parasitoides: Chalcidoidea y otras familias",
+              bullets: [
+                "Chalcidoidea es de gran relevancia agrícola. Tiene muy poca venación, reducida a una vena dividida en unas tres partes, y prepecto. La mayoría son parasitoides y algunos son fitófagos.",
+                "Dentro de Chalcidoidea se separan por: metafémur ensanchado y metatibia curva (Torymidae y Chalcididae); cabeza aplanada y sicono de Moraceae (Agaonidae); tegumento repujado (Eurytomidae); ala en raqueta (Mymaridae); fórmula tarsomeral de 4 o de 5 (Eulophidae y Pteromalidae); esquinas del propodeo y antenas flabeladas (Eucharitidae); axilas del mesonoto (Aphelinidae y Encyrtidae); y diminutos parasitoides de huevos (Trichogrammatidae).",
+                "Otros grupos de Parasitica: metasoma en el propodeo (Evaniidae); espina en el escutelo y más venación (Cynipidae y Figitidae); venación aún más reducida, sin vena marginal, y prepecto (Platygastridae); ovipositor muy largo en las hembras (Scelionidae); antenas pectinadas y poca venación (Megaspilidae); y avispitas diminutas (Mymarommatidae).",
+                "El cierre de la clase menciona una última familia, transcrita fonéticamente como «pregida» en el material de clase, de metasoma muy comprimido y cara muy recta. Como no se sabe su nombre, no tiene ejercicio propio.",
+              ],
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Torymidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Metafémur ensanchado y metatibia curva",
+                "Metacoxa con quilla, ovipositor muy largo y color generalmente metalizado: Torymidae (agallícola y parasitoide)",
+              ],
+              explanation:
+                "Torymidae y Chalcididae tienen el metafémur ensanchado y la metatibia curva. Torymidae se separa por la metacoxa con quilla, de aspecto cónico o triangular en corte transversal, el ovipositor muy largo y el color generalmente metalizado.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Chalcididae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Metafémur ensanchado y metatibia curva, a veces espinosa",
+                "Metacoxa cilíndrica, redonda en corte transversal, y colores más opacos (amarillos, naranjas, negros o rojos): Chalcididae (parasitoide)",
+              ],
+              explanation:
+                "A diferencia de Torymidae, la metacoxa es cilíndrica y los colores son más opacos. Es la familia representativa de las microavispas parasitoides de menos de 5 mm.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Eurytomidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Tegumento repujado, con numerosos huequitos en la cabeza y el mesosoma",
+                "Pronoto y mesonoto «cuadraditos» en vista dorsal: Eurytomidae (carpófago importante en guanábana)",
+              ],
+              explanation:
+                "El cuerpo muy repujado y el pronoto y mesonoto cuadrados identifican a Eurytomidae. Es un carpófago importante en guanábana, aunque el grupo también tiene parasitoides y fitófagos.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Mymaridae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "De las avispitas más diminutas",
+                "Ala anterior en forma de raqueta y ala posterior como una laminita muy delgada: Mymaridae (parasitoide, a veces hiperparasitoide)",
+              ],
+              explanation:
+                "Mymaridae es de las avispitas más diminutas. El ala anterior tiene forma de raqueta y la posterior es una laminita muy delgada.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Eulophidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Prepecto presente: se revisa la fórmula tarsomeral",
+                "Fórmula tarsomeral homómera de 4: Eulophidae (parasitoide)",
+              ],
+              explanation:
+                "Eulophidae y Pteromalidae se separan por la fórmula tarsomeral: Eulophidae es homómera de 4.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Pteromalidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Prepecto presente: se revisa la fórmula tarsomeral",
+                "Fórmula tarsomeral homómera de 5: Pteromalidae (parasitoide de pupas coartatas y de Diaphorina citri)",
+              ],
+              explanation:
+                "A diferencia de Eulophidae, es homómera de 5. Es parasitoide de pupas coartatas de moscas y parasitoide clave de Diaphorina citri.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Eucharitidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Esquinas terminales del propodeo y antenas generalmente flabeladas: Eucharitidae (parasitoide de hormigas)",
+              ],
+              explanation:
+                "Eucharitidae se reconoce por las esquinas terminales del propodeo y las antenas generalmente flabeladas. Son los «decapitadores de hormigas»: consumen el interior y emergen por la cabeza.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Aphelinidae y Encyrtidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "Axilas del mesonoto, dos escleritos triangulares en el dorso",
+                "Se separan por la «cinturita» o grado de cercanía de las axilas: Aphelinidae y Encyrtidae (parasitoides; Aphelinidae, clave contra la mosca blanca)",
+              ],
+              explanation:
+                "Se separan observando las axilas del mesonoto y su cercanía o separación. Aphelinidae es un parasitoide clave de la mosca blanca. El grupo es fundamental en el control biológico.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Trichogrammatidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispas de menos de 1 cm, con prepecto y venación reducida a una vena dividida en unas tres partes: Chalcidoidea",
+                "De las avispas más pequeñas de todo el grupo, con propodeo aunque sin cintura visible a simple vista",
+                "Parasitoide diminuto de huevos: Trichogrammatidae (idiobionte, útil en control biológico)",
+              ],
+              explanation:
+                "Son idiobiontes: no permiten que el hospedante siga su desarrollo. Son muy usadas y fáciles de criar en control biológico, por ejemplo sobre polillas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Evaniidae (avispas bandera), del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispa parasitoide con caracteres especiales de venación, metasoma o escutelo",
+                "Metasoma insertado en la parte anterior y dorsal del propodeo, que se mueve arriba y abajo: Evaniidae (parasitoide de ootecas de cucarachas)",
+              ],
+              explanation:
+                "El metasoma insertado en el propodeo les da gran flexibilidad para moverlo arriba y abajo. Son parasitoides de ootecas de cucarachas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Cynipidae y Figitidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispa parasitoide con caracteres especiales de venación, metasoma o escutelo",
+                "Un poco más de venación alar que Chalcidoidea",
+                "Espina en el escutelo: Cynipidae y Figitidae",
+              ],
+              explanation:
+                "Tienen un poco más de venación alar que Chalcidoidea y una espina en el escutelo. El material del curso no da caracteres que separen las dos familias.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Platygastridae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispa parasitoide con caracteres especiales de venación, metasoma o escutelo",
+                "Prepecto presente",
+                "Venación aún más reducida que Chalcidoidea, sin vena marginal visible: Platygastridae",
+              ],
+              explanation:
+                "Platygastridae tiene prepecto y una venación aún más reducida que Chalcidoidea, sin vena marginal visible.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Scelionidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispa parasitoide con caracteres especiales de venación, metasoma o escutelo",
+                "Hembras con ovipositor muy largo: Scelionidae (parasitoide)",
+              ],
+              explanation:
+                "Scelionidae son microavispas parasitoides cuyas hembras tienen el ovipositor muy largo.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Megaspilidae (Ceraphronoidea), del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispa parasitoide con caracteres especiales de venación, metasoma o escutelo",
+                "Venación muy reducida",
+                "Antenas pectinadas: Megaspilidae",
+              ],
+              explanation:
+                "Megaspilidae, de Ceraphronoidea, tiene la venación muy reducida y las antenas pectinadas.",
+            },
+            {
+              type: "order",
+              prompt:
+                "Ordena los filtros que llevan a Mymarommatidae, del primero al último.",
+              items: [
+                "Dos pares de alas membranosas acopladas con hámulos: Hymenoptera",
+                "Propodeo fusionado al tórax y cintura de avispa: Apocrita",
+                "Parasitoides sin aguijón: Parasitica",
+                "Microavispa parasitoide con caracteres especiales de venación, metasoma o escutelo",
+                "Avispita extremadamente pequeña, citada en el cierre de los microhimenópteros: Mymarommatidae",
+              ],
+              explanation:
+                "El material del curso no da caracteres propios de Mymarommatidae, solo que es una avispita extremadamente pequeña. Se cita en el cierre de los microhimenópteros.",
             },
           ],
         },
@@ -6182,7 +6413,7 @@ const COURSE = {
                 "Koinobiontes: mantienen vivo al hospedante durante su desarrollo. Idiobiontes: detienen el desarrollo del hospedante, como los parasitoides de huevos.",
                 "Ichneumonidae: larvas parasitoides de larvas de otros insectos, que censan al hospedante oculto con las antenas y el ovipositor. No causan daño agrícola y se usan mucho en control biológico, por ejemplo del barrenador de la caña, Diatraea saccharalis (Crambidae).",
                 "Braconidae: larvas endoparasitoides de larvas y también de áfidos. No causan daño agrícola y se usan mucho en control biológico contra Diatraea saccharalis y los pulgones.",
-                "Chalcidoidea (familia representativa: Chalcididae): microavispas parasitoides de menos de 1 cm (menos de 5 mm en Chalcididae). No se menciona daño agrícola.",
+                "Chalcidoidea (familia representativa: Chalcididae): microavispas de menos de 1 cm (menos de 5 mm en Chalcididae), de gran relevancia agrícola. La mayoría son parasitoides y algunos son fitófagos. Sus familias se detallan en las tarjetas siguientes.",
                 "Agaonidae: polinizadores y agallícolas (cecidófagos) obligados en las flores internas del higo o la breva (sicono de Ficus). La hembra entra al sicono y deposita huevos en algunas flores, y la larva induce una agalla de la que se alimenta. Los machos ápteros fecundan a las hembras todavía en pupa y abren los orificios de salida. No son plaga: son una asociación mutualista indispensable para polinizar el higo.",
               ],
             },
@@ -6261,6 +6492,140 @@ const COURSE = {
               answer: 0,
               explanation:
                 "Forma agallas en flores individuales del sicono, pero polinizar el higo depende de ella.",
+            },
+            {
+              type: "info",
+              title: "Chalcidoidea: hábito por familia",
+              bullets: [
+                "Torymidae: agallícola, que se alimenta de la agalla, y también registrada como parasitoide.",
+                "Chalcididae: incluida en el bloque general de Chalcidoidea, como parasitoide.",
+                "Agaonidae: asociada a los frutos en sicono (higo) de la familia Moraceae.",
+                "Eurytomidae: importante carpófago en guanábana, aunque el grupo también tiene parasitoides y fitófagos.",
+                "Mymaridae: parasitoides, que pueden actuar como hiperparasitoides.",
+                "Eulophidae: grupo parasitoide. Pteromalidae: parasitoide de pupas coartatas de moscas y parasitoide clave de Diaphorina citri.",
+                "Eucharitidae: parasitoides de hormigas, los «decapitadores de hormigas», que consumen el interior y emergen por la cabeza.",
+                "Aphelinidae: parasitoide clave de la mosca blanca. Aphelinidae y Encyrtidae son fundamentales en el control biológico.",
+                "Trichogrammatidae: parasitoides idiobiontes de huevos, muy usadas y fáciles de criar en control biológico, por ejemplo sobre polillas.",
+              ],
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de Chalcidoidea con su hábito o su daño.",
+              pairs: [
+                {
+                  left: "Torymidae",
+                  right: "Agallícola y también parasitoide",
+                },
+                {
+                  left: "Eurytomidae",
+                  right: "Carpófago importante en guanábana",
+                },
+                {
+                  left: "Pteromalidae",
+                  right: "Parasitoide de pupas coartatas y de Diaphorina citri",
+                },
+                {
+                  left: "Eucharitidae",
+                  right: "Parasitoide de hormigas, los «decapitadores»",
+                },
+              ],
+              explanation:
+                "Cada familia de Chalcidoidea tiene un rol propio. Eurytomidae es la que se alimenta de frutos.",
+            },
+            {
+              type: "match",
+              prompt:
+                "Empareja cada familia de microavispas con su hospedante o su rol.",
+              pairs: [
+                {
+                  left: "Aphelinidae",
+                  right: "Parasitoide clave de la mosca blanca",
+                },
+                {
+                  left: "Trichogrammatidae",
+                  right:
+                    "Parasitoide idiobionte de huevos, útil en control biológico",
+                },
+                {
+                  left: "Mymaridae",
+                  right: "Parasitoide que puede ser hiperparasitoide",
+                },
+                {
+                  left: "Evaniidae",
+                  right: "Parasitoide de ootecas de cucarachas",
+                },
+              ],
+              explanation:
+                "Todas son parasitoides, y cada una con un hospedante o un rol distinto.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué parasitan los Eucharitidae?",
+              options: [
+                "Hormigas, a las que consumen por dentro y emergen por la cabeza",
+                "Ootecas de cucarachas",
+                "Huevos de polillas",
+                "Pupas coartatas de moscas",
+              ],
+              answer: 0,
+              explanation: "Por eso se les llama «decapitadores de hormigas».",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué significa que los Trichogrammatidae sean parasitoides idiobiontes de huevos?",
+              options: [
+                "No permiten que el hospedante siga su desarrollo",
+                "Mantienen vivo al hospedante mientras se desarrollan",
+                "Parasitan a otros parasitoides",
+                "Se alimentan de agallas",
+              ],
+              answer: 0,
+              explanation:
+                "Los parasitoides de huevos son el ejemplo de idiobiontes. Son fáciles de criar y muy usados en control biológico.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿Qué hábito tiene Torymidae?",
+              options: [
+                "Agallícola y también parasitoide",
+                "Solo carpófago en guanábana",
+                "Parasitoide de hormigas",
+                "Parasitoide de ootecas de cucarachas",
+              ],
+              answer: 0,
+              explanation:
+                "Se alimenta de la agalla y también está registrada como parasitoide.",
+            },
+            {
+              type: "multiple-choice",
+              prompt: "¿En qué cultivo es un carpófago importante Eurytomidae?",
+              options: ["Guanábana", "Arroz", "Algodón", "Cacao"],
+              answer: 0,
+              explanation:
+                "Es un carpófago importante en guanábana, aunque el grupo también tiene parasitoides y fitófagos.",
+            },
+            {
+              type: "multiple-choice",
+              prompt:
+                "¿Qué familia de Parasitica es parasitoide de ootecas de cucarachas?",
+              options: [
+                "Evaniidae, las avispas bandera",
+                "Scelionidae",
+                "Platygastridae",
+                "Mymarommatidae",
+              ],
+              answer: 0,
+              explanation:
+                "Evaniidae tiene el metasoma insertado en el propodeo, lo que le da flexibilidad para moverlo.",
+            },
+            {
+              type: "fill-blank",
+              prompt: "Los Eucharitidae son parasitoides de ___.",
+              answer: "hormigas",
+              accepted: ["hormigas", "hormiga"],
+              explanation: "Son los «decapitadores de hormigas».",
             },
           ],
         },

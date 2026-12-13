@@ -98,9 +98,10 @@ que llevan a cada familia o infraorden. Una segunda lección, **Hábitos y daño
 hábito alimentario, el cultivo y el daño de cada familia, con tarjetas, ejercicios de emparejar y
 preguntas.
 
-Una quinta sección, **Hymenoptera**, se basa en las clases 39 y 41. Tiene una lección de
-**Identificación**: tres tarjetas (caracteres del orden, grupos y método) y 18 ejercicios de
-ordenar los filtros (suborden, infraorden, grupo y familia) que llevan a cada familia. Una
+Una quinta sección, **Hymenoptera**, se basa en las clases 39, 41 y 44. Tiene una lección de
+**Identificación**: cuatro tarjetas (caracteres del orden, grupos, método y microavispas) y 33 ejercicios de
+ordenar los filtros (suborden, infraorden, grupo y familia) que llevan a cada familia, incluidas las
+microavispas parasitoides (Chalcidoidea y otras familias). Una
 segunda lección, **Hábitos y daño**, repasa el hábito alimentario y el daño de cada familia.
 
 Una sexta sección, **Coleoptera**, tiene una lección de **Identificación**: tres tarjetas
