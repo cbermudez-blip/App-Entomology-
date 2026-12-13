@@ -702,6 +702,35 @@ _4 tarjetas de repaso y 18 preguntas._
 | 21 | Ordenar | Ordena los caracteres que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
 | 22 | Ordenar | Ordena los caracteres que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |
 
+### Reconocimiento por foto
+
+_1 tarjeta de repaso y 18 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Reconocimiento por foto |  |  |  | — |  |
+| 2 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Carabidae.png` |  |  |  | ✅ |
+| 2 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Carabidae1.jpg` |  |  |  | ✅ |
+| 3 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Cicindelidae.jpg` |  |  |  | ✅ |
+| 3 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Cicindelidae1.jpg` |  |  |  | ✅ |
+| 4 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Dytiscidae.png` |  |  |  | ✅ |
+| 5 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Gyrinidae.png` |  |  |  | ✅ |
+| 6 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Hydrophilidae.jpg` |  |  |  | ✅ |
+| 6 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Hydrophilidae1.jpg` |  |  |  | ✅ |
+| 7 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Passalidae.png` |  |  |  | ✅ |
+| 8 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Melolonthidae.png` |  |  |  | ✅ |
+| 9 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Scarabaeidae.jpg` |  |  |  | ✅ |
+| 10 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Tenebrionidae.jpg` |  |  |  | ✅ |
+| 11 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Curculionidae.JPG` |  |  |  | ✅ |
+| 12 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Chrysomelidae.png` |  |  |  | ✅ |
+| 13 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Cerambycidae.jpg` |  |  |  | ✅ |
+| 14 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Coccinellidae.JPG` |  |  |  | ✅ |
+| 15 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Staphylinidae.JPG` |  |  |  | ✅ |
+| 16 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Cantharidae.JPG` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Lampyridae.jpg` |  |  |  | ✅ |
+| 18 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Lycidae.jpg` |  |  |  | ✅ |
+| 19 | Completar | ¿Qué familia de Coleoptera es este insecto? Escribe su nombre. | `Elateridae.jpg` |  |  |  | ✅ |
+
 ## Órdenes menores
 
 ### Identificación
@@ -756,3 +785,54 @@ _3 tarjetas de repaso y 33 preguntas._
 | 35 | Ordenar | Ordena los caracteres que llevan a Mecoptera (moscas escorpión), del primero al último. | `Mecoptera1.jpg` |  |  |  | ✅ |
 | 36 | Ordenar | Ordena los caracteres que llevan a Siphonaptera (pulgas), del primero al último. | `Siphonaptera.jpg` |  |  |  | ✅ |
 | 36 | Ordenar | Ordena los caracteres que llevan a Siphonaptera (pulgas), del primero al último. | `Siphonaptera1.jpg` |  |  |  | ✅ |
+
+### Reconocimiento por foto
+
+_1 tarjeta de repaso y 33 preguntas._
+
+| Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
+|---:|---|---|---|---|---|---|:---:|
+| 1 | Tarjeta | Reconocimiento por foto |  |  |  | — |  |
+| 2 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Collembola.jpg` |  |  |  | ✅ |
+| 2 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Collembola1.jpg` |  |  |  | ✅ |
+| 3 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Protura.png` |  |  |  | ✅ |
+| 4 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Diplura.jpg` |  |  |  | ✅ |
+| 5 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Archaeognatha.jpg` |  |  |  | ✅ |
+| 6 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Thysanura.jpg` |  |  |  | ✅ |
+| 7 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Ephemeroptera.png` |  |  |  | ✅ |
+| 7 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Ephemeroptera1.jpg` |  |  |  | ✅ |
+| 8 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Aeshnidae.png` |  |  |  | ✅ |
+| 9 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Gomphidae.png` |  |  |  | ✅ |
+| 10 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Libellulidae.png` |  |  |  | ✅ |
+| 11 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Coenagrionidae.png` |  |  |  | ✅ |
+| 12 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Calopterygidae.jpg` |  |  |  | ✅ |
+| 13 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Plecoptera.png` |  |  |  | ✅ |
+| 14 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Embioptera.png` |  |  |  | ✅ |
+| 14 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Embioptera1.jpg` |  |  |  | ✅ |
+| 15 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Zoraptera.jpg` |  |  |  | ✅ |
+| 16 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Forficulidae.jpg` |  |  |  | ✅ |
+| 17 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Labiidae.jpg` |  |  |  | ✅ |
+| 18 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Labiduridae.jpg` |  |  |  | ✅ |
+| 19 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Tettigoniidae.png` |  |  |  | ✅ |
+| 20 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Gryllidae.png` |  |  |  | ✅ |
+| 21 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Gryllotalpidae.png` |  |  |  | ✅ |
+| 22 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Acrididae.JPG` |  |  |  | ✅ |
+| 23 | Completar | ¿Qué familia de hexápodos es este insecto? Escribe su nombre. | `Tetrigidae.JPG` |  |  |  | ✅ |
+| 24 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Mantodea.jpg` |  |  |  | ✅ |
+| 25 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Phasmatodea.jpg` |  |  |  | ✅ |
+| 26 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Blattodea.jpg` |  |  |  | ✅ |
+| 27 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Psocoptera.jpg` |  |  |  | ✅ |
+| 27 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Psocoptera1.png` |  |  |  | ✅ |
+| 28 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Phthiraptera.jpg` |  |  |  | ✅ |
+| 28 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Phthiraptera1.jpg` |  |  |  | ✅ |
+| 29 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Thysanoptera.png` |  |  |  | ✅ |
+| 29 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Thysanoptera1.png` |  |  |  | ✅ |
+| 30 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Neuroptera.png` |  |  |  | ✅ |
+| 30 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Neuroptera1.png` |  |  |  | ✅ |
+| 31 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Megaloptera.png` |  |  |  | ✅ |
+| 32 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Strepsiptera.jpg` |  |  |  | ✅ |
+| 32 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Strepsiptera1.jpg` |  |  |  | ✅ |
+| 33 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Mecoptera.jpg` |  |  |  | ✅ |
+| 33 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Mecoptera1.jpg` |  |  |  | ✅ |
+| 34 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Siphonaptera.jpg` |  |  |  | ✅ |
+| 34 | Completar | ¿A qué orden pertenece este hexápodo? Escribe su nombre. | `Siphonaptera1.jpg` |  |  |  | ✅ |

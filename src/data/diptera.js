@@ -7026,6 +7026,275 @@ const COURSE = {
             },
           ],
         },
+        {
+          id: "col-foto",
+          title: "Reconocimiento por foto",
+          icon: "📷",
+          shuffle: true,
+          exercises: [
+            {
+              type: "info",
+              title: "Reconocimiento por foto",
+              bullets: [
+                "Verás la foto de un insecto de Coleoptera. Escribe el nombre de su familia.",
+                "Al responder, verás un breve resumen de sus caracteres diagnósticos.",
+                "Si la foto trae dos imágenes, ambas son del mismo grupo.",
+              ],
+            },
+            {
+              images: [
+                {
+                  src: "./images/Carabidae.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Carabidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Carabidae",
+              accepted: ["Carabidae"],
+              explanation:
+                "Es Carabidae. Grupo: Coleoptera, Adephaga. Caracteres diagnósticos: terrestres, de patas corredoras; estrígilo en la protibia, mandíbulas triangulares e inserción antenal bajo los ojos.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Cicindelidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Cicindelidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Cicindelidae",
+              accepted: ["Cicindelidae"],
+              explanation:
+                "Es Cicindelidae. Grupo: Coleoptera, Adephaga. Caracteres diagnósticos: terrestres, de patas corredoras; ojos muy grandes, mandíbulas muy pronunciadas e inserción antenal más arriba que en Carabidae.",
+            },
+            {
+              image: {
+                src: "./images/Dytiscidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Dytiscidae",
+              accepted: ["Dytiscidae"],
+              explanation:
+                "Es Dytiscidae. Grupo: Coleoptera, Adephaga. Caracteres diagnósticos: acuáticos, de patas nadadoras con setas y placa metacoxal gigante; dos ojos compuestos grandes y normales, y antenas filiformes alargadas.",
+            },
+            {
+              image: {
+                src: "./images/Gyrinidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Gyrinidae",
+              accepted: ["Gyrinidae"],
+              explanation:
+                "Es Gyrinidae. Grupo: Coleoptera, Adephaga. Caracteres diagnósticos: acuáticos, de patas nadadoras; canto frontal que da la impresión de 4 ojos y antenas cortas y gruesas.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Hydrophilidae.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Hydrophilidae1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Hydrophilidae",
+              accepted: ["Hydrophilidae"],
+              explanation:
+                "Es Hydrophilidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: acuático, de patas nadadoras; palpos maxilares más largos que la antena corta y espina esternal.",
+            },
+            {
+              image: {
+                src: "./images/Passalidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Passalidae",
+              accepted: ["Passalidae"],
+              explanation:
+                "Es Passalidae. Grupo: Coleoptera, Polyphaga, Scarabaeoidea. Caracteres diagnósticos: cuerpo alargado y deprimido, con una constricción entre el pronoto y los élitros; élitros estriados, cuerno pequeño en la cabeza y antena lamelada que no se cierra.",
+            },
+            {
+              image: {
+                src: "./images/Melolonthidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Melolonthidae",
+              accepted: ["Melolonthidae"],
+              explanation:
+                "Es Melolonthidae. Grupo: Coleoptera, Polyphaga, Scarabaeoidea. Caracteres diagnósticos: antena lamelada capaz de cerrarse; cuerpo muy corto y ancho, con tórax de proporción similar a la del abdomen en vista ventral.",
+            },
+            {
+              image: {
+                src: "./images/Scarabaeidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Scarabaeidae",
+              accepted: ["Scarabaeidae"],
+              explanation:
+                "Es Scarabaeidae. Grupo: Coleoptera, Polyphaga, Scarabaeoidea. Caracteres diagnósticos: antena lamelada capaz de cerrarse; tórax de mayor proporción que el abdomen en vista ventral y clípeo en forma de cucharita.",
+            },
+            {
+              image: {
+                src: "./images/Tenebrionidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Tenebrionidae",
+              accepted: ["Tenebrionidae"],
+              explanation:
+                "Es Tenebrionidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula tarsomeral 5-5-4; canto frontal que solapa parcialmente el ojo, como una cachucha.",
+            },
+            {
+              image: {
+                src: "./images/Curculionidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Curculionidae",
+              accepted: ["Curculionidae"],
+              explanation:
+                "Es Curculionidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula criptopentámera; cabeza prolongada en un rostro y sutura gular en lugar de gula; antenas geniculadas y clavadas, con el escapo muy largo en un escrobo antenal.",
+            },
+            {
+              image: {
+                src: "./images/Chrysomelidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Chrysomelidae",
+              accepted: ["Chrysomelidae"],
+              explanation:
+                "Es Chrysomelidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula criptopentámera; antenas filiformes, sin clava, más cortas que la mitad del cuerpo; metafémur usualmente muy ancho.",
+            },
+            {
+              image: {
+                src: "./images/Cerambycidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Cerambycidae",
+              accepted: ["Cerambycidae"],
+              explanation:
+                "Es Cerambycidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula criptopentámera; antenas muy largas, generalmente más largas que la mitad del cuerpo; ojos escotados o reniformes que rodean la inserción antenal.",
+            },
+            {
+              image: {
+                src: "./images/Coccinellidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Coccinellidae",
+              accepted: ["Coccinellidae"],
+              explanation:
+                "Es Coccinellidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula criptotetrámera; cuerpo en forma de domo y antena corta clavada; palpo maxilar securiforme, en forma de hacha.",
+            },
+            {
+              image: {
+                src: "./images/Staphylinidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Staphylinidae",
+              accepted: ["Staphylinidae"],
+              explanation:
+                "Es Staphylinidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula tarsomeral homómera de 5, o variable según el grupo; élitros cortos que dejan expuestos 2 o 3 segmentos abdominales.",
+            },
+            {
+              image: {
+                src: "./images/Cantharidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Cantharidae",
+              accepted: ["Cantharidae"],
+              explanation:
+                "Es Cantharidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula homómera de 5, de cuerpo blando o con mecanismo de salto; pronoto variable, cuadrado o trapezoidal; cabeza siempre visible dorsalmente y élitros blandos y lisos.",
+            },
+            {
+              image: {
+                src: "./images/Lampyridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Lampyridae",
+              accepted: ["Lampyridae"],
+              explanation:
+                "Es Lampyridae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula homómera de 5, de cuerpo blando o con mecanismo de salto; pronoto semicircular que se extiende sobre la cabeza, que no se ve dorsalmente; urómeros fotógenos ventrales y epipleura elitral sobresaliente.",
+            },
+            {
+              image: {
+                src: "./images/Lycidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Lycidae",
+              accepted: ["Lycidae"],
+              explanation:
+                "Es Lycidae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula homómera de 5, de cuerpo blando o con mecanismo de salto; escarabajos alargados de élitros blandos, de 5 a 18 mm; élitros reticulados o costados, mesocoxas separadas y pronoto con carina, surco o celda media longitudinal.",
+            },
+            {
+              image: {
+                src: "./images/Elateridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de Coleoptera es este insecto? Escribe su nombre.",
+              answer: "Elateridae",
+              accepted: ["Elateridae"],
+              explanation:
+                "Es Elateridae. Grupo: Coleoptera, Polyphaga. Caracteres diagnósticos: fórmula homómera de 5, de cuerpo blando o con mecanismo de salto; proyecciones laterales posteriores agudas en el pronoto; espina prosternal que encaja en una cavidad mesosternal, para saltar con un «clic».",
+            },
+          ],
+        },
       ],
     },
     // =========================================================================
@@ -7743,6 +8012,512 @@ const COURSE = {
               ],
               explanation:
                 "Siphonaptera, las pulgas, es áptero y tiene aparato bucal picador. El texto del curso se interrumpe en este punto, así que no hay más caracteres.",
+            },
+          ],
+        },
+        {
+          id: "men-foto",
+          title: "Reconocimiento por foto",
+          icon: "📷",
+          shuffle: true,
+          exercises: [
+            {
+              type: "info",
+              title: "Reconocimiento por foto",
+              bullets: [
+                "Verás la foto de un hexápodo de un orden menor. Escribe el nombre de su orden o, en Odonata, Dermaptera y Orthoptera, de su familia.",
+                "Al responder, verás un breve resumen de sus caracteres diagnósticos.",
+                "Si la foto trae dos imágenes, ambas son del mismo grupo.",
+              ],
+            },
+            {
+              images: [
+                {
+                  src: "./images/Collembola.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Collembola1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Collembola",
+              accepted: ["Collembola"],
+              explanation:
+                "Es Collembola. Grupo: Hexápodos, Entognatha (no insectos). Caracteres diagnósticos: fúrcula y retináculo ventrales, para saltos de gran alcance.",
+            },
+            {
+              image: {
+                src: "./images/Protura.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Protura",
+              accepted: ["Protura"],
+              explanation:
+                "Es Protura. Grupo: Hexápodos, Entognatha (no insectos). Caracteres diagnósticos: sin antenas funcionales; más de 11 segmentos abdominales, con un segmento más en cada muda.",
+            },
+            {
+              image: {
+                src: "./images/Diplura.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Diplura",
+              accepted: ["Diplura"],
+              explanation:
+                "Es Diplura. Grupo: Hexápodos, Entognatha (no insectos). Caracteres diagnósticos: sin ojos; un par de cercos en la parte posterior del abdomen.",
+            },
+            {
+              image: {
+                src: "./images/Archaeognatha.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Archaeognatha",
+              accepted: ["Archaeognatha"],
+              explanation:
+                "Es Archaeognatha. Grupo: Hexápodos, insectos verdaderos, ápteros basales. Caracteres diagnósticos: cuerpo «jorobadito» con cercos laterales divergentes respecto al epiprocto central.",
+            },
+            {
+              image: {
+                src: "./images/Thysanura.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Thysanura",
+              accepted: ["Thysanura"],
+              explanation:
+                "Es Thysanura. Grupo: Hexápodos, insectos verdaderos, ápteros basales. Caracteres diagnósticos: cuerpo deprimido dorsoventralmente con los tres filamentos caudales rectos y en paralelo.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Ephemeroptera.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Ephemeroptera1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Ephemeroptera",
+              accepted: ["Ephemeroptera"],
+              explanation:
+                "Es Ephemeroptera. Grupo: Hexápodos, insectos verdaderos, Palaeoptera. Caracteres diagnósticos: adultos de vida efímera, con alas que no se pliegan hacia atrás.",
+            },
+            {
+              image: {
+                src: "./images/Aeshnidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Aeshnidae",
+              accepted: ["Aeshnidae"],
+              explanation:
+                "Es Aeshnidae. Grupo: Hexápodos, insectos verdaderos, Palaeoptera, Odonata, Anisoptera. Caracteres diagnósticos: triángulos alares de ambas alas orientados hacia el mismo lado y ojos holópticos.",
+            },
+            {
+              image: {
+                src: "./images/Gomphidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Gomphidae",
+              accepted: ["Gomphidae"],
+              explanation:
+                "Es Gomphidae. Grupo: Hexápodos, insectos verdaderos, Palaeoptera, Odonata, Anisoptera. Caracteres diagnósticos: triángulos alares orientados hacia el mismo lado y ojos dicópticos, separados.",
+            },
+            {
+              image: {
+                src: "./images/Libellulidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Libellulidae",
+              accepted: ["Libellulidae"],
+              explanation:
+                "Es Libellulidae. Grupo: Hexápodos, insectos verdaderos, Palaeoptera, Odonata, Anisoptera. Caracteres diagnósticos: triángulos alares en diferente posición y lazo anal en forma de calcetín en el ala posterior.",
+            },
+            {
+              image: {
+                src: "./images/Coenagrionidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Coenagrionidae",
+              accepted: ["Coenagrionidae"],
+              explanation:
+                "Es Coenagrionidae. Grupo: Hexápodos, insectos verdaderos, Palaeoptera, Odonata, Zygoptera. Caracteres diagnósticos: pocas venas (2) antes del nodo costal y alas pedunculadas, con la base más delgada.",
+            },
+            {
+              image: {
+                src: "./images/Calopterygidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Calopterygidae",
+              accepted: ["Calopterygidae"],
+              explanation:
+                "Es Calopterygidae. Grupo: Hexápodos, insectos verdaderos, Palaeoptera, Odonata, Zygoptera. Caracteres diagnósticos: muchísimas venas antes del nodo costal y alas gruesas uniformemente desde la base.",
+            },
+            {
+              image: {
+                src: "./images/Plecoptera.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Plecoptera",
+              accepted: ["Plecoptera"],
+              explanation:
+                "Es Plecoptera. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera. Caracteres diagnósticos: ala posterior mucho más amplia que la anterior, con cercos; abanico anal plegado sobre el abdomen, con las alas en unas tres capas.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Embioptera.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Embioptera1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Embioptera",
+              accepted: ["Embioptera"],
+              explanation:
+                "Es Embioptera. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera. Caracteres diagnósticos: seda producida en el basitarso para tejer galerías comunales, donde viven con huevos y ninfas; cercos asimétricos.",
+            },
+            {
+              image: {
+                src: "./images/Zoraptera.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Zoraptera",
+              accepted: ["Zoraptera"],
+              explanation:
+                "Es Zoraptera. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera. Caracteres diagnósticos: raros y de suelo; antenas muy cortas y tarsos de 2 tarsómeros.",
+            },
+            {
+              image: {
+                src: "./images/Forficulidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Forficulidae",
+              accepted: ["Forficulidae"],
+              explanation:
+                "Es Forficulidae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Dermaptera. Caracteres diagnósticos: pocos segmentos antenales; cercos más gruesos en la base que en el extremo caudal.",
+            },
+            {
+              image: {
+                src: "./images/Labiidae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Labiidae",
+              accepted: ["Labiidae"],
+              explanation:
+                "Es Labiidae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Dermaptera. Caracteres diagnósticos: cercos rectos y triangulares.",
+            },
+            {
+              image: {
+                src: "./images/Labiduridae.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Labiduridae",
+              accepted: ["Labiduridae"],
+              explanation:
+                "Es Labiduridae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Dermaptera. Caracteres diagnósticos: segmentos antenales demasiado largos y cercos rectos.",
+            },
+            {
+              image: {
+                src: "./images/Tettigoniidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Tettigoniidae",
+              accepted: ["Tettigoniidae"],
+              explanation:
+                "Es Tettigoniidae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Orthoptera, Ensifera. Caracteres diagnósticos: aspecto de hoja y antenas muy largas.",
+            },
+            {
+              image: {
+                src: "./images/Gryllidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Gryllidae",
+              accepted: ["Gryllidae"],
+              explanation:
+                "Es Gryllidae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Orthoptera, Ensifera. Caracteres diagnósticos: grillos comunes.",
+            },
+            {
+              image: {
+                src: "./images/Gryllotalpidae.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Gryllotalpidae",
+              accepted: ["Gryllotalpidae"],
+              explanation:
+                "Es Gryllotalpidae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Orthoptera, Ensifera. Caracteres diagnósticos: grillos topo.",
+            },
+            {
+              image: {
+                src: "./images/Acrididae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Acrididae",
+              accepted: ["Acrididae"],
+              explanation:
+                "Es Acrididae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Orthoptera, Caelifera. Caracteres diagnósticos: saltamontes y langostas, como la «langosta llanera».",
+            },
+            {
+              image: {
+                src: "./images/Tetrigidae.JPG",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿Qué familia de hexápodos es este insecto? Escribe su nombre.",
+              answer: "Tetrigidae",
+              accepted: ["Tetrigidae"],
+              explanation:
+                "Es Tetrigidae. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera, Orthoptera, Caelifera. Caracteres diagnósticos: pronoto muy alargado hacia atrás sobre el abdomen.",
+            },
+            {
+              image: {
+                src: "./images/Mantodea.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Mantodea",
+              accepted: ["Mantodea"],
+              explanation:
+                "Es Mantodea. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera. Caracteres diagnósticos: propata raptorial con la procoxa muy alargada y camuflaje con flores u hojas.",
+            },
+            {
+              image: {
+                src: "./images/Phasmatodea.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Phasmatodea",
+              accepted: ["Phasmatodea"],
+              explanation:
+                "Es Phasmatodea. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera. Caracteres diagnósticos: camuflaje extremo; escotadura o desplazamiento basal en las patas anteriores para alojar la cabeza al estirarlas.",
+            },
+            {
+              image: {
+                src: "./images/Blattodea.jpg",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Blattodea",
+              accepted: ["Blattodea"],
+              explanation:
+                "Es Blattodea. Grupo: Hexápodos, insectos verdaderos, Neoptera, Polyneoptera. Caracteres diagnósticos: cucarachas, de patas muy espinosas, o termitas, eusociales con castas.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Psocoptera.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Psocoptera1.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Psocoptera",
+              accepted: ["Psocoptera"],
+              explanation:
+                "Es Psocoptera. Grupo: Hexápodos, insectos verdaderos, Neoptera, Paraneoptera menor. Caracteres diagnósticos: producen seda sobre cortezas o cultivos.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Phthiraptera.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Phthiraptera1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Phthiraptera",
+              accepted: ["Phthiraptera"],
+              explanation:
+                "Es Phthiraptera. Grupo: Hexápodos, insectos verdaderos, Neoptera, Paraneoptera menor. Caracteres diagnósticos: piojos parásitos: Anoplura en humanos, e Ischnocera y Amblycera en aves, como las gallinas.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Thysanoptera.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Thysanoptera1.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Thysanoptera",
+              accepted: ["Thysanoptera"],
+              explanation:
+                "Es Thysanoptera. Grupo: Hexápodos, insectos verdaderos, Neoptera, Paraneoptera menor. Caracteres diagnósticos: diminutos, con aparato bucal raspador-lamedor; alas flecosas.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Neuroptera.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Neuroptera1.png",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Neuroptera",
+              accepted: ["Neuroptera"],
+              explanation:
+                "Es Neuroptera. Grupo: Hexápodos, insectos verdaderos, Endopterygota. Caracteres diagnósticos: antenas largas y muy segmentadas, aunque imiten a mantis o libélulas; larvas con la mandíbula y la maxila unidas en un tubito succionador.",
+            },
+            {
+              image: {
+                src: "./images/Megaloptera.png",
+                alt: "Fotografía del insecto que se debe identificar.",
+              },
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Megaloptera",
+              accepted: ["Megaloptera"],
+              explanation:
+                "Es Megaloptera. Grupo: Hexápodos, insectos verdaderos, Endopterygota. Caracteres diagnósticos: depredadores grandes con mandíbulas muy grandes.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Strepsiptera.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Strepsiptera1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Strepsiptera",
+              accepted: ["Strepsiptera"],
+              explanation:
+                "Es Strepsiptera. Grupo: Hexápodos, insectos verdaderos, Endopterygota. Caracteres diagnósticos: halterios en el mesotórax, no en el metatórax como en Diptera.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Mecoptera.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Mecoptera1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Mecoptera",
+              accepted: ["Mecoptera"],
+              explanation:
+                "Es Mecoptera. Grupo: Hexápodos, insectos verdaderos, Endopterygota. Caracteres diagnósticos: dos pares de alas; metasoma curvado como una cola de escorpión.",
+            },
+            {
+              images: [
+                {
+                  src: "./images/Siphonaptera.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+                {
+                  src: "./images/Siphonaptera1.jpg",
+                  alt: "Fotografía del insecto que se debe identificar.",
+                },
+              ],
+              type: "fill-blank",
+              prompt:
+                "¿A qué orden pertenece este hexápodo? Escribe su nombre.",
+              answer: "Siphonaptera",
+              accepted: ["Siphonaptera"],
+              explanation:
+                "Es Siphonaptera. Grupo: Hexápodos, insectos verdaderos, Endopterygota. Caracteres diagnósticos: ápteros, con aparato bucal picador.",
             },
           ],
         },

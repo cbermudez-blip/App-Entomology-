@@ -42,7 +42,8 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   Una séptima sección, _Órdenes menores_, tiene una lección de Identificación con los
   hexápodos de los órdenes menores (no insectos, ápteros, paleópteros, hemimetábolos y
   holometábolos menores), con familias en Odonata, Dermaptera y Orthoptera.
-- **Reconocimiento por foto:** en Diptera, Heteroptera e Hymenoptera, una lección justo
+- **Reconocimiento por foto:** en Diptera, Heteroptera, Hymenoptera, Coleoptera y Órdenes
+  menores, una lección justo
   después de Identificación muestra la foto del insecto y pide escribir su nombre; al
   responder, resume sus caracteres diagnósticos. Las fotos salen en orden aleatorio en
   cada intento.
