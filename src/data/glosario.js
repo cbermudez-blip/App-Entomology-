@@ -49,7 +49,7 @@
     [
       "Brachycera",
       C.TAX,
-      "Suborden de dípteros de antenas cortas (3 segmentos o menos, hasta 3 a 5 según el grupo). Según el material del curso, sus larvas son acéfalas, con ganchos bucales, y su pupa es coarctata. Incluye los Orthorrhapha basales y los Muscomorpha (Cyclorrhapha).",
+      "Suborden de dípteros de cuerpo generalmente más robusto y antenas cortas (3 segmentos o menos). Incluye dos grandes linajes: los Brachycera basales (pupa libre o cubierta) y los Cyclorrhapha (larvas sin cabeza diferenciada y pupa coarctata, dentro de una cápsula dura).",
       [],
     ],
     [
@@ -205,7 +205,7 @@
     [
       "Antena",
       C.CAB,
-      "Apéndice sensorial de la cabeza. Su longitud y su número de segmentos separan Nematocera (largas, con más de 5 a 7 segmentos flagelares libres) de Brachycera (cortas, con 3 segmentos o menos).",
+      "Par de apéndices sensoriales de la cabeza que perciben olores, vibraciones y tacto; su forma varía mucho entre órdenes (filiforme, clavada, plumosa, aristada). En Diptera separa las antenas largas con muchos segmentos (Nematocera) de las antenas cortas de 3 segmentos o menos (Brachycera).",
       ["antenas", "antenal"],
     ],
     [
@@ -269,7 +269,7 @@
     [
       "Ojo compuesto",
       C.CAB,
-      "Ojo formado por muchas unidades visuales. Los dípteros tienen un par, que a veces muestra coloración rojiza o irisaciones.",
+      "Órgano visual principal de la mayoría de los insectos adultos, formado por decenas o miles de pequeñas facetas llamadas omatidios. Detecta muy bien el movimiento y el color.",
       ["ojos compuestos"],
     ],
     [
@@ -325,7 +325,7 @@
     [
       "Aparato bucal",
       C.CAB,
-      "Conjunto de piezas con las que el adulto se alimenta. En Diptera se distinguen los tipos picador-chupador, cortador-lameador y chupador-lameador.",
+      "Conjunto de piezas con las que se alimentan tanto adultos como inmaduros. Según el grupo puede ser masticador (escarabajos, orugas), picador-chupador (chinches, mosquitos), chupador-lameador (moscas), sifonador (mariposas) o masticador-lamedor (abejas).",
     ],
     [
       "Picador-chupador",
@@ -370,12 +370,12 @@
     [
       "Mesotórax",
       C.TOR,
-      "Segundo segmento del tórax. Está hipertrofiado y ocupa casi todo el tórax, porque aloja los paquetes musculares del vuelo.",
+      "Segundo segmento del tórax; lleva el segundo par de patas y, en los insectos alados, las alas anteriores. En Diptera está muy agrandado porque aloja casi toda la musculatura del vuelo.",
     ],
     [
       "Metatórax",
       C.TOR,
-      "Tercer segmento del tórax. Está reducido y solo soporta los halterios y las patas metatorácicas (posteriores).",
+      "Tercer segmento del tórax; lleva el tercer par de patas y las alas posteriores. Su tamaño varía según el orden: es robusto en escarabajos y libélulas, pero muy reducido en Diptera, donde solo sostiene los halterios.",
     ],
     [
       "Noto (mesonoto)",
@@ -482,14 +482,14 @@
     [
       "Alas anteriores y posteriores",
       C.ALA,
-      "En Diptera solo las alas anteriores son funcionales (membranosas). Las alas posteriores se reducen a halterios.",
+      "Los dos pares de alas típicos de los insectos alados, unidos al mesotórax y al metatórax. Pueden ser membranosas o estar modificadas, como los élitros en escarabajos o los hemiélitros en chinches. En Diptera solo el par anterior sirve para volar; el posterior se reduce a halterios.",
       ["alas anteriores", "alas posteriores", "ala anterior", "ala posterior"],
       ["alas anteriores", "alas posteriores", "par de alas"],
     ],
     [
       "Halterios (balancines)",
       C.ALA,
-      "Alas posteriores reducidas a pequeñas perillas estriadas, que dan equilibrio inercial durante el vuelo.",
+      "Pequeñas estructuras en forma de maza que vibran durante el vuelo y funcionan como giroscopios para mantener el equilibrio. En Diptera corresponden a las alas posteriores modificadas (en los machos de Strepsiptera, a las anteriores).",
       ["halterio", "halterios", "balancines", "balancín"],
       ["halterio", "balancin"],
     ],
@@ -568,7 +568,7 @@
     [
       "Pretarso",
       C.PAT,
-      "Parte final de la pata. Está formado por las uñas tarsales, los pulvilos, el arolio y el empodio.",
+      "Extremo final de la pata, que permite sujetarse a las superficies. Suele llevar un par de uñas y, según el grupo de insecto, almohadillas adhesivas: un arolio central (por ejemplo, abejas y saltamontes) o un par de pulvilos con un empodio entre ellos (por ejemplo, moscas).",
       ["pretarsal"],
     ],
     [
@@ -595,7 +595,7 @@
     [
       "Uñas tarsales",
       C.PAT,
-      "Estructuras ungueales apicales del pretarso.",
+      "Par de ganchos curvos y duros en la punta de la pata (pretarso) que permiten al insecto aferrarse a superficies rugosas, hojas o pelos.",
       ["uñas", "uña"],
       ["uñas", "uña"],
     ],
@@ -655,7 +655,7 @@
     [
       "Terguito",
       C.ABD,
-      "Placa dorsal de un segmento abdominal. Su color es diagnóstico: amarillo o anaranjado en Sarcophagidae; verde o bronceado metálico en Dolichopodidae y Calliphoridae.",
+      "Placa dorsal (superior) que cubre cada segmento del cuerpo, especialmente visible en el abdomen. Su forma, coloración y patrón de manchas suelen usarse para identificar familias y especies.",
       ["terguitos", "tergito"],
       ["terguito"],
     ],
@@ -664,13 +664,13 @@
     [
       "Pupa obtecta",
       C.INM,
-      "Pupa con los apéndices soldados estrechamente al cuerpo por una secreción cuticular. Es propia de Nematocera.",
+      "Pupa en la que las alas, patas y antenas quedan pegadas al cuerpo formando una sola pieza compacta, como una crisálida. Es típica de Lepidoptera (mariposas y polillas) y también aparece en Diptera Nematocera (como zancudos).",
       ["obtecta"],
     ],
     [
       "Pupa coarctata",
       C.INM,
-      "Cápsula cilíndrica endurecida, formada por la cutícula del último estadio larval, con una apertura circular anterior. Según el material del curso, es propia de Brachycera.",
+      "Pupa encerrada dentro de una cápsula dura en forma de barril, hecha con la piel endurecida del último estadio larval. El adulto sale empujando una tapa circular en un extremo. Es típica de Diptera Cyclorrhapha (como moscas domésticas, sírfidos y moscas de la fruta).",
       ["pupa coarctata", "coarctata"],
       ["coarctata"],
     ],
@@ -684,7 +684,7 @@
     [
       "Larva acéfala y ápoda",
       C.INM,
-      "Larva con la cabeza invaginada y reducida, sin patas, con un par de ganchos bucales esclerotizados que se mueven en plano vertical. Según el material del curso, es propia de Brachycera.",
+      "Larva sin patas y sin cápsula cefálica externa visible: la cabeza está retraída y reducida internamente a un par de ganchos bucales que raspan el alimento. Es típica de Diptera Cyclorrhapha; otros órdenes (como Hymenoptera y muchos gorgojos) tienen larvas ápodas, pero con cabeza visible.",
       ["acéfala", "ápoda"],
       ["acéfala", "ápoda"],
     ],
@@ -698,7 +698,7 @@
     [
       "Estadio larval",
       C.INM,
-      "Etapa del crecimiento de la larva entre dos mudas. La pupa coarctata se forma con la cutícula del último estadio.",
+      "Cada una de las etapas de crecimiento por las que pasa una larva entre una muda y la siguiente (por ejemplo, estadio I, II y III).",
       ["estadio"],
       ["estadio"],
     ],
@@ -721,7 +721,7 @@
     [
       "Frass",
       C.DAN,
-      "Heces de la larva, visibles como una línea oscura dentro de la mina.",
+      "Excrementos sólidos de insectos, a menudo mezclados con aserrín o restos de tejido vegetal. Permite detectar ataques en minas foliares (como una línea oscura), galerías en tallos o perforaciones en frutos.",
     ],
     [
       "Galerías carpófagas",
@@ -798,7 +798,7 @@
     [
       "Esclerotizado",
       C.GEN,
-      "Endurecido por esclerotización de la cutícula.",
+      "Endurecido y oscurecido por un proceso químico en el que las proteínas de la cutícula se entrelazan y forman una coraza rígida que protege al insecto.",
       ["esclerotizada", "esclerotizados", "esclerotizadas"],
       ["esclerotiz"],
     ],
@@ -917,11 +917,18 @@
       ["rizofleófag", "rizocívor"],
     ],
     [
-      "Xilófagos (caulívoros)",
+      "Xilófagos",
       C.ALI,
-      "Barrenadores y consumidores de madera y troncos leñosos. Su daño típico son las galerías subcorticales.",
-      ["xilófagos", "caulívoros", "xilófago"],
-      ["xilófag", "caulívor"],
+      "Insectos que se alimentan de madera (troncos, ramas leñosas o madera seca), excavando galerías bajo la corteza o en el interior del leño.",
+      ["xilófago", "xilófagos"],
+      ["xilófag"],
+    ],
+    [
+      "Caulívoros",
+      C.ALI,
+      "Insectos que barrenan o consumen tallos verdes o herbáceos (del latín caulis, tallo).",
+      ["caulívoro", "barrenadores de tallos"],
+      ["caulívor"],
     ],
     [
       "Rizófagos",
@@ -1306,8 +1313,8 @@
     [
       "Brachycera basal",
       C.TAX,
-      "Grupo de Brachycera (Orthorrhapha) con antenas de 3 segmentos o menos, terminadas en espina o estilo, larvas acéfalas o de cabeza reducida con ganchos bucales verticales, y adulto que emerge de una pupa coarctata. Se divide en el subgrupo con caracteres especiales (Stratiomyidae, Tabanidae, Syrphidae) y el de vértex hendido (Asilidae, Dolichopodidae).",
-      ["brachycera basales"],
+      "Conjunto de familias basales de Brachycera (antes llamadas Orthorrhapha, como Tabanidae, Asilidae, Stratiomyidae y Dolichopodidae). Sus antenas son cortas y suelen terminar en un estilo; las larvas conservan al menos parte de la cabeza y el adulto emerge por una abertura recta o en forma de T, no por un opérculo circular.",
+      ["brachycera basales", "Orthorrhapha"],
       ["brachycera basal"],
     ],
     [
@@ -2087,7 +2094,7 @@
     [
       "Macroveliidae",
       C.HTF,
-      "Familia de Gerromorpha. Se citó Macrovelia horni.",
+      "Pequeña familia de chinches semiacuáticas de cuerpo alargado que viven en orillas húmedas, musgos y márgenes de arroyos, donde depredan pequeños artrópodos.",
       [],
     ],
     [
@@ -2148,8 +2155,8 @@
     [
       "Geocoris",
       C.HTF,
-      "Género de Geocoridae depredadores.",
-      ["Geocoris spp."],
+      "Conocidas como «chinches ojonas» (Geocoridae) por su cabeza ancha con ojos muy prominentes. Son depredadores benéficos clave en MIP que consumen huevos de plagas, ácaros, trips y pulgones.",
+      ["Geocoris spp.", "chinches ojonas"],
       ["geocoris"],
     ],
     [
@@ -2229,7 +2236,7 @@
     [
       "Zelus",
       C.HTF,
-      "Género de Reduviidae depredadores benéficos.",
+      "Género de chinches asesinas (Reduviidae) de cuerpo esbelto, patas largas y pico curvo. Son depredadores benéficos en MIP que cazan orugas pequeñas, pulgones y otros insectos plaga.",
       ["Zelus spp."],
       ["zelus"],
     ],
@@ -2249,7 +2256,7 @@
     [
       "Macrovelia horni",
       C.HTF,
-      "Especie citada en Macroveliidae (Gerromorpha).",
+      "Especie de chinche semiacuática de la familia Macroveliidae, frecuente en vegetación húmeda junto a cuerpos de agua, donde actúa como depredador de pequeños insectos.",
       [],
     ],
 
@@ -2298,8 +2305,8 @@
     ],
     [
       "Pupa exarata",
-      C.HYM,
-      "Pupa con los apéndices libres. Es la pupa de Hymenoptera y de Coleoptera.",
+      C.INM,
+      "Pupa con patas, antenas y alas sueltas y visibles fuera del cuerpo, sin estar pegadas a él. Es característica de Coleoptera, Hymenoptera, Neuroptera y varios Diptera basales.",
       ["exarata"],
       ["exarata"],
     ],
@@ -2426,7 +2433,7 @@
     [
       "Glándula metapleural",
       C.HYM,
-      "Glándula presente en Formicidae.",
+      "Glándula exclusiva de la mayoría de las hormigas (Formicidae), ubicada a los lados del metatórax. Secreta sustancias antimicrobianas que protegen a la colonia y al nido contra hongos y bacterias.",
       [],
       ["metapleural"],
     ],
@@ -2537,7 +2544,7 @@
     [
       "Polinización por zumbido",
       C.HYM,
-      "Polinización de Bombus y Xylocopa (Apidae).",
+      "Técnica usada por abejas como los abejorros (Bombus) y las abejas carpinteras (Xylocopa), que hacen vibrar rápidamente sus músculos del vuelo sobre la flor para sacudir y liberar el polen atrapado en anteras tubulares (como en tomate o papa).",
       ["zumbido"],
       ["polinización por zumbido"],
     ],
@@ -2667,7 +2674,12 @@
       ["Atta", "Acromyrmex", "hormigas arrieras"],
       ["atta", "acromyrmex"],
     ],
-    ["Apis mellifera", C.HYF, "Abeja de Apidae.", []],
+    [
+      "Apis mellifera",
+      C.HYF,
+      "Abeja melífera o doméstica (Apidae). Insecto eusocial de cuerpo piloso con bandas ámbar y oscuras, clave como polinizador agrícola y productor de miel y cera.",
+      ["abeja melífera", "abeja mielera"],
+    ],
     [
       "Euglossini",
       C.HYF,
@@ -3046,7 +3058,12 @@
       "Tenebrionidae, plaga de granos almacenados.",
       [],
     ],
-    ["Cycloneda sanguinea", C.COF, "Coccinellidae depredador.", []],
+    [
+      "Cycloneda sanguinea",
+      C.COF,
+      "Mariquita depredadora (Coccinellidae) muy común en cultivos. Se reconoce por sus élitros liso-anaranjados o rojizos sin puntos y el pronoto negro con manchas blancas; tanto larvas como adultos son voraces controladores de pulgones (áfidos).",
+      [],
+    ],
     [
       "Élitros reticulados o costados",
       C.COL,
@@ -3163,7 +3180,7 @@
     [
       "Cópula en forma de corazón",
       C.OMN,
-      "Posición de cópula característica de Odonata.",
+      "Postura típica de apareamiento de las libélulas y caballitos del diablo (Odonata): el macho sujeta a la hembra detrás de la cabeza o el protórax con el extremo de su abdomen, y ella curva el suyo hacia adelante para recibir el esperma en los genitales secundarios del macho.",
       ["cópula en corazón"],
       ["cópula en forma de corazón"],
     ],
@@ -3357,7 +3374,7 @@
     [
       "Strepsiptera",
       C.OMF,
-      "Holometábolos parásitos de avispas y abejas, con halterios en el mesotórax.",
+      "Pequeño orden de insectos holometábolos que viven como parásitos internos de otros insectos (avispas, abejas, chinches, saltamontes, entre otros). Solo los machos son alados y tienen las alas anteriores reducidas a halterios; la mayoría de las hembras permanecen sin alas dentro del hospedero.",
       [],
     ],
     [
@@ -3413,7 +3430,7 @@
     [
       "Labiduridae",
       C.OMF,
-      "Dermaptera con segmentos antenales demasiado largos y cercos rectos.",
+      "Familia de tijeretas (Dermaptera) generalmente de tamaño mediano a grande, con antenas de numerosos segmentos alargados y cercos posteriores robustos y relativamente rectos en comparación con otras familias.",
       [],
     ],
     [
@@ -3422,7 +3439,12 @@
       "Ensifera de aspecto de hoja y antenas muy largas.",
       [],
     ],
-    ["Gryllidae", C.OMF, "Grillos comunes (Ensifera).", ["grillos comunes"]],
+    [
+      "Gryllidae",
+      C.OMF,
+      "Familia de grillos verdaderos (Orthoptera: Ensifera), con antenas largas y filiformes, patas traseras saltadoras y cercos visibles. Los machos producen cantos frotando sus alas anteriores (estridulación).",
+      ["grillos comunes"],
+    ],
     [
       "Gryllotalpidae",
       C.OMF,
