@@ -81,7 +81,7 @@ especiales o vértex hendido), Acalyptratae (halterios libres) y Calyptratae
 (calípteros opacos, que se separan por el meron y el subescutelo). Una lección
 presenta los cuatro bloques y cómo decidir entre ellos, y cada bloque tiene su propia
 lección con las familias, sus caracteres diagnósticos y sus hábitos. Una lección de
-Identificación pide ordenar los filtros, del primero al último, que llevan a cada una de
+Identificación pide ordenar los caracteres, del primero al último, que llevan a cada una de
 las 23 familias de esos bloques. Una lección de **Hábitos y daño**, basada en el material
 de clase, repasa el hábito alimentario y el daño de cada familia. Tres módulos finales
 recorren la **importancia económica** de las familias en el agro, con sus **hábitos
@@ -93,24 +93,24 @@ Una cuarta sección, **Heteroptera**, se basa en la presentación Hemiptera y en
 del 17 de noviembre de 2026. Tiene una lección de **Identificación**: tres tarjetas con los
 caracteres del suborden, sus cuatro grupos y el método de identificación, una tarjeta que
 compara Coreidae con Alydidae, y 25 ejercicios
-de ordenar los filtros (infraorden, fórmula antena–probóscide, superfamilia y familia)
+de ordenar los caracteres (infraorden, fórmula antena–probóscide, superfamilia y familia)
 que llevan a cada familia o infraorden. Una segunda lección, **Hábitos y daño**, repasa el
 hábito alimentario, el cultivo y el daño de cada familia, con tarjetas, ejercicios de emparejar y
 preguntas.
 
 Una quinta sección, **Hymenoptera**, se basa en las clases 39, 41 y 44. Tiene una lección de
 **Identificación**: cuatro tarjetas (caracteres del orden, grupos, método y microavispas) y 33 ejercicios de
-ordenar los filtros (suborden, infraorden, grupo y familia) que llevan a cada familia, incluidas las
+ordenar los caracteres (suborden, infraorden, grupo y familia) que llevan a cada familia, incluidas las
 microavispas parasitoides (Chalcidoidea y otras familias). Una
 segunda lección, **Hábitos y daño**, repasa el hábito alimentario y el daño de cada familia.
 
 Una sexta sección, **Coleoptera**, tiene una lección de **Identificación**: tres tarjetas
 (caracteres del orden, subórdenes y método), una tarjeta que compara Lycidae con
-Lampyridae, Cantharidae y Chrysomelidae, y 18 ejercicios de ordenar los filtros
+Lampyridae, Cantharidae y Chrysomelidae, y 18 ejercicios de ordenar los caracteres
 (suborden, bloque tarsomeral y familia) que llevan a cada familia.
 
 Una séptima sección, **Órdenes menores**, tiene una lección de **Identificación**: tres
-tarjetas (panorama, rasgos de los bloques y método) y 33 ejercicios de ordenar los filtros
+tarjetas (panorama, rasgos de los bloques y método) y 33 ejercicios de ordenar los caracteres
 que llevan a cada orden menor o, en Odonata, Dermaptera y Orthoptera, a cada familia.
 
 El libro de Borror se usó para precisar los caracteres diagnósticos, y cada

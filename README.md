@@ -24,20 +24,20 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   Una tercera sección, _Familias - Diptera_, responde a la pregunta de cómo agrupar
   las familias con caracteres diagnósticos: una lección con los cuatro bloques
   (Nematocera, Brachycera basal, Acalyptratae y Calyptratae), una lección por bloque,
-  una lección de Identificación (ordenar los filtros que llevan a cada una de las 23 familias),
+  una lección de Identificación (ordenar los caracteres que llevan a cada una de las 23 familias),
   una lección de Hábitos y daño basada en el material de clase
   y tres módulos sobre la importancia económica y los hábitos alimentarios de las
   familias en el agro (plagas fitófagas, benéficos y familias pecuarias o sanitarias).
   Una cuarta sección, _Heteroptera_, tiene una lección de Identificación, basada en
   `Presentación_Hemiptera.pdf` y en la clase del 17 de noviembre de 2026: ordenar los
-  filtros (infraorden, fórmula antena–probóscide, superfamilia y familia) que llevan a
+  caracteres (infraorden, fórmula antena–probóscide, superfamilia y familia) que llevan a
   cada familia o infraorden. Otra lección, _Hábitos y daño_, repasa el hábito alimentario,
   el cultivo y el daño de cada familia, con tarjetas, emparejar y preguntas.
   Una quinta sección, _Hymenoptera_, tiene otra lección de Identificación, basada en las
-  clases 39, 41 y 44: ordenar los filtros (suborden, infraorden, grupo y familia) que llevan
+  clases 39, 41 y 44: ordenar los caracteres (suborden, infraorden, grupo y familia) que llevan
   a cada familia vista, incluidas las microavispas parasitoides. Otra lección, _Hábitos y daño_, repasa el hábito
   alimentario y el daño de cada familia.
-  Una sexta sección, _Coleoptera_, tiene una lección de Identificación: ordenar los filtros
+  Una sexta sección, _Coleoptera_, tiene una lección de Identificación: ordenar los caracteres
   (suborden, bloque tarsomeral y familia) que llevan a cada una de las 18 familias vistas.
   Una séptima sección, _Órdenes menores_, tiene una lección de Identificación con los
   hexápodos de los órdenes menores (no insectos, ápteros, paleópteros, hemimetábolos y

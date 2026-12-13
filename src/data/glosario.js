@@ -1750,7 +1750,7 @@
     [
       "Fórmula antena–probóscide",
       C.HET,
-      "Notación que cuenta los segmentos de la antena y de la probóscide: 5–4 (antena de 5 y probóscide de 4), 4–4 y 4–3. Se usa como filtro para separar familias de Heteroptera.",
+      "Notación que cuenta los segmentos de la antena y de la probóscide: 5–4 (antena de 5 y probóscide de 4), 4–4 y 4–3. Se usa como carácter para separar familias de Heteroptera.",
       ["fórmula 5–4", "fórmula 4–4", "fórmula 4–3"],
       ["fórmula 5–4", "fórmula 4–4", "fórmula 4–3"],
     ],

@@ -215,7 +215,7 @@ _3 tarjetas de repaso y 8 preguntas._
 | 8 | Emparejar | Empareja cada familia con su bloque diagnóstico (3 de 3). |  |  |  |  |  |
 | 9 | Opción múltiple | Un díptero tiene antenas cortas y el vértex profundamente hendido entre los ojos compuestos. ¿A qué bloque pe… |  |  |  |  |  |
 | 10 | Opción múltiple | ¿Cuál de estas familias NO pertenece a Nematocera? |  |  |  |  |  |
-| 11 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. |  |  |  |  |  |
+| 11 | Ordenar | Ordena los caracteres que llevan a una mosca de la carne (Sarcophagidae), del primero al último. |  |  |  |  |  |
 
 ### Grupo 1 · Nematocera
 
@@ -295,29 +295,29 @@ _1 tarjeta de repaso y 23 preguntas._
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
 | 1 | Tarjeta | Cómo se identifica una familia |  |  |  | — |  |
-| 2 | Ordenar | Ordena los filtros que llevan a Cecidomyiidae, del primero al último. | `Cecidomyiidae.JPG` |  |  |  | ✅ |
-| 3 | Ordenar | Ordena los filtros que llevan a Ceratopogonidae (jejenes), del primero al último. | `Ceratopogonidae.JPG` |  |  |  | ✅ |
-| 4 | Ordenar | Ordena los filtros que llevan a Bibionidae (moscas negras I), del primero al último. | `Bibionidae.JPG` |  |  |  | ✅ |
-| 5 | Ordenar | Ordena los filtros que llevan a Sciaridae (moscas negras II), del primero al último. | `Sciaridae.JPG` |  |  |  | ✅ |
-| 6 | Ordenar | Ordena los filtros que llevan a Tipulidae (zancudos gigantescos), del primero al último. | `Tipulidae.JPG` |  |  |  | ✅ |
-| 7 | Ordenar | Ordena los filtros que llevan a Culicidae (zancudos), del primero al último. | `Culicidae.JPG` |  |  |  | ✅ |
-| 8 | Ordenar | Ordena los filtros que llevan a Psychodidae (moscas del baño), del primero al último. | `Psychodidae.jpg` |  |  |  | ✅ |
-| 9 | Ordenar | Ordena los filtros que llevan a Stratiomyidae (moscas soldado), del primero al último. | `Stratiomyidae.JPG` |  |  |  | ✅ |
-| 10 | Ordenar | Ordena los filtros que llevan a Tabanidae (tábanos), del primero al último. | `Tabanidae.JPG` |  |  |  | ✅ |
-| 11 | Ordenar | Ordena los filtros que llevan a Syrphidae, del primero al último. | `Syrphidae2.jpg` |  |  |  | ✅ |
-| 12 | Ordenar | Ordena los filtros que llevan a Asilidae (moscas ladronas), del primero al último. | `Asilidae2.jpg` |  |  |  | ✅ |
-| 13 | Ordenar | Ordena los filtros que llevan a Dolichopodidae, del primero al último. | `Dolichopodidae2.jpg` |  |  |  | ✅ |
-| 14 | Ordenar | Ordena los filtros que llevan a Tephritidae (verdaderas moscas de la fruta), del primero al último. | `Tephritidae.jpg` |  |  |  | ✅ |
-| 15 | Ordenar | Ordena los filtros que llevan a Lonchaeidae, del primero al último. | `Lonchaeidae.jpg` |  |  |  | ✅ |
-| 16 | Ordenar | Ordena los filtros que llevan a Richardiidae, del primero al último. | `Richardiidae.jpg` |  |  |  | ✅ |
-| 17 | Ordenar | Ordena los filtros que llevan a Phoridae (moscas jorobadas), del primero al último. | `Phoridae.jpg` |  |  |  | ✅ |
-| 18 | Ordenar | Ordena los filtros que llevan a Agromyzidae (moscas minadoras de hojas), del primero al último. | `Agromyzidae.JPG` |  |  |  | ✅ |
-| 19 | Ordenar | Ordena los filtros que llevan a Drosophilidae, del primero al último. | `Drosophilidae.JPG` |  |  |  | ✅ |
-| 20 | Ordenar | Ordena los filtros que llevan a Muscidae (moscas caseras), del primero al último. | `Muscidae.jpg` |  |  |  | ✅ |
-| 21 | Ordenar | Ordena los filtros que llevan a Anthomyiidae, del primero al último. | `Anthomyiidae.JPG` |  |  |  | ✅ |
-| 22 | Ordenar | Ordena los filtros que llevan a Tachinidae, del primero al último. | `Tachinidae.jpg` |  |  |  | ✅ |
-| 23 | Ordenar | Ordena los filtros que llevan a una mosca de la carne (Sarcophagidae), del primero al último. | `Sarcophagidae.JPG` |  |  |  | ✅ |
-| 24 | Ordenar | Ordena los filtros que llevan a Calliphoridae, del primero al último. | `Calliphoridae.jpg` |  |  |  | ✅ |
+| 2 | Ordenar | Ordena los caracteres que llevan a Cecidomyiidae, del primero al último. | `Cecidomyiidae.JPG` |  |  |  | ✅ |
+| 3 | Ordenar | Ordena los caracteres que llevan a Ceratopogonidae (jejenes), del primero al último. | `Ceratopogonidae.JPG` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Bibionidae (moscas negras I), del primero al último. | `Bibionidae.JPG` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los caracteres que llevan a Sciaridae (moscas negras II), del primero al último. | `Sciaridae.JPG` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los caracteres que llevan a Tipulidae (zancudos gigantescos), del primero al último. | `Tipulidae.JPG` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los caracteres que llevan a Culicidae (zancudos), del primero al último. | `Culicidae.JPG` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Psychodidae (moscas del baño), del primero al último. | `Psychodidae.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Stratiomyidae (moscas soldado), del primero al último. | `Stratiomyidae.JPG` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los caracteres que llevan a Tabanidae (tábanos), del primero al último. | `Tabanidae.JPG` |  |  |  | ✅ |
+| 11 | Ordenar | Ordena los caracteres que llevan a Syrphidae, del primero al último. | `Syrphidae2.jpg` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Asilidae (moscas ladronas), del primero al último. | `Asilidae2.jpg` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los caracteres que llevan a Dolichopodidae, del primero al último. | `Dolichopodidae2.jpg` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Tephritidae (verdaderas moscas de la fruta), del primero al último. | `Tephritidae.jpg` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los caracteres que llevan a Lonchaeidae, del primero al último. | `Lonchaeidae.jpg` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Richardiidae, del primero al último. | `Richardiidae.jpg` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los caracteres que llevan a Phoridae (moscas jorobadas), del primero al último. | `Phoridae.jpg` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los caracteres que llevan a Agromyzidae (moscas minadoras de hojas), del primero al último. | `Agromyzidae.JPG` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los caracteres que llevan a Drosophilidae, del primero al último. | `Drosophilidae.JPG` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los caracteres que llevan a Muscidae (moscas caseras), del primero al último. | `Muscidae.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los caracteres que llevan a Anthomyiidae, del primero al último. | `Anthomyiidae.JPG` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los caracteres que llevan a Tachinidae, del primero al último. | `Tachinidae.jpg` |  |  |  | ✅ |
+| 23 | Ordenar | Ordena los caracteres que llevan a una mosca de la carne (Sarcophagidae), del primero al último. | `Sarcophagidae.JPG` |  |  |  | ✅ |
+| 24 | Ordenar | Ordena los caracteres que llevan a Calliphoridae, del primero al último. | `Calliphoridae.jpg` |  |  |  | ✅ |
 
 ### Reconocimiento por foto
 
@@ -439,35 +439,35 @@ _4 tarjetas de repaso y 25 preguntas._
 | 1 | Tarjeta | Heteroptera: caracteres que unen al suborden |  |  |  | — |  |
 | 2 | Tarjeta | Los cuatro grupos de Heteroptera |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica una familia de Heteroptera |  |  |  | — |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Thyreocoridae, del primero al último. | `Thyreocoridae.png` |  |  |  | ✅ |
-| 5 | Ordenar | Ordena los filtros que llevan a Cydnidae, del primero al último. | `Cydnidae.jpg` |  |  |  | ✅ |
-| 6 | Ordenar | Ordena los filtros que llevan a Scutelleridae, del primero al último. | `Scutelleridae.jpg` |  |  |  | ✅ |
-| 7 | Ordenar | Ordena los filtros que llevan a Pentatomidae, del primero al último. | `Pentatomidae.jpg` |  |  |  | ✅ |
-| 8 | Ordenar | Ordena los filtros que llevan a Blissidae, del primero al último. | `Blissidae.jpg` |  |  |  | ✅ |
-| 9 | Ordenar | Ordena los filtros que llevan a Geocoridae, del primero al último. | `Geocoridae.png` |  |  |  | ✅ |
-| 10 | Ordenar | Ordena los filtros que llevan a Lygaeidae, del primero al último. | `Lygaeidae.png` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Thyreocoridae, del primero al último. | `Thyreocoridae.png` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los caracteres que llevan a Cydnidae, del primero al último. | `Cydnidae.jpg` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los caracteres que llevan a Scutelleridae, del primero al último. | `Scutelleridae.jpg` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los caracteres que llevan a Pentatomidae, del primero al último. | `Pentatomidae.jpg` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Blissidae, del primero al último. | `Blissidae.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Geocoridae, del primero al último. | `Geocoridae.png` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los caracteres que llevan a Lygaeidae, del primero al último. | `Lygaeidae.png` |  |  |  | ✅ |
 | 11 | Tarjeta | Coreidae frente a Alydidae |  |  |  | — |  |
-| 12 | Ordenar | Ordena los filtros que llevan a Coreidae, del primero al último. | `Coreidae.png` |  |  |  | ✅ |
-| 12 | Ordenar | Ordena los filtros que llevan a Coreidae, del primero al último. | `Coreidae2.png` |  |  |  | ✅ |
-| 13 | Ordenar | Ordena los filtros que llevan a Alydidae, del primero al último. | `Alydidae.png` |  |  |  | ✅ |
-| 14 | Ordenar | Ordena los filtros que llevan a Pyrrhocoridae, del primero al último. | `Pyrrhocoridae.png` |  |  |  | ✅ |
-| 14 | Ordenar | Ordena los filtros que llevan a Pyrrhocoridae, del primero al último. | `Pyrrhocoridae1.png` |  |  |  | ✅ |
-| 15 | Ordenar | Ordena los filtros que llevan a Largidae, del primero al último. | `Largidae.png` |  |  |  | ✅ |
-| 16 | Ordenar | Ordena los filtros que llevan a Miridae, del primero al último. | `Miridae.png` |  |  |  | ✅ |
-| 17 | Ordenar | Ordena los filtros que llevan a Anthocoridae, del primero al último. | `Anthocoridae.png` |  |  |  | ✅ |
-| 18 | Ordenar | Ordena los filtros que llevan a Nabidae, del primero al último. | `Nabidae.png` |  |  |  | ✅ |
-| 19 | Ordenar | Ordena los filtros que llevan a Tingidae (chinches de encaje), del primero al último. | `Tingidae.png` |  |  |  | ✅ |
-| 20 | Ordenar | Ordena los filtros que llevan a Reduviidae, del primero al último. | `Reduviidae.png` |  |  |  | ✅ |
-| 20 | Ordenar | Ordena los filtros que llevan a Reduviidae, del primero al último. | `Reduviidae2.jpg` |  |  |  | ✅ |
-| 21 | Ordenar | Ordena los filtros que llevan a Cimicidae (chinche de la cama), del primero al último. | `Cimicidae.png` |  |  |  | ✅ |
-| 22 | Ordenar | Ordena los filtros que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último. | `Leptopodomorpha.png` |  |  |  | ✅ |
-| 23 | Ordenar | Ordena los filtros que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último. | `Dipsocoromorpha.png` |  |  |  | ✅ |
-| 24 | Ordenar | Ordena los filtros que llevan a Notonectidae, del primero al último. | `Notonectidae.png` |  |  |  | ✅ |
-| 25 | Ordenar | Ordena los filtros que llevan a Corixidae, del primero al último. | `Corixidae.jpg` |  |  |  | ✅ |
-| 26 | Ordenar | Ordena los filtros que llevan a Nepidae, del primero al último. | `Nepidae.png` |  |  |  | ✅ |
-| 27 | Ordenar | Ordena los filtros que llevan a Belostomatidae (cucarachas de agua), del primero al último. | `Belostomatidae.png` |  |  |  | ✅ |
-| 28 | Ordenar | Ordena los filtros que llevan a Gelastocoridae, del primero al último. | `Gelastocoridae.jpg` |  |  |  | ✅ |
-| 29 | Ordenar | Ordena los filtros que llevan a Gerridae (patinadores), del primero al último. | `Gerridae.png` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Coreidae, del primero al último. | `Coreidae.png` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Coreidae, del primero al último. | `Coreidae2.png` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los caracteres que llevan a Alydidae, del primero al último. | `Alydidae.png` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Pyrrhocoridae, del primero al último. | `Pyrrhocoridae.png` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Pyrrhocoridae, del primero al último. | `Pyrrhocoridae1.png` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los caracteres que llevan a Largidae, del primero al último. | `Largidae.png` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Miridae, del primero al último. | `Miridae.png` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los caracteres que llevan a Anthocoridae, del primero al último. | `Anthocoridae.png` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los caracteres que llevan a Nabidae, del primero al último. | `Nabidae.png` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los caracteres que llevan a Tingidae (chinches de encaje), del primero al último. | `Tingidae.png` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los caracteres que llevan a Reduviidae, del primero al último. | `Reduviidae.png` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los caracteres que llevan a Reduviidae, del primero al último. | `Reduviidae2.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los caracteres que llevan a Cimicidae (chinche de la cama), del primero al último. | `Cimicidae.png` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los caracteres que llevan a Leptopodomorpha (Saldidae y Leptopodidae), del primero al último. | `Leptopodomorpha.png` |  |  |  | ✅ |
+| 23 | Ordenar | Ordena los caracteres que llevan a Dipsocoromorpha (Ceratocombidae, Dipsocoridae y Schizopteridae), del primero al último. | `Dipsocoromorpha.png` |  |  |  | ✅ |
+| 24 | Ordenar | Ordena los caracteres que llevan a Notonectidae, del primero al último. | `Notonectidae.png` |  |  |  | ✅ |
+| 25 | Ordenar | Ordena los caracteres que llevan a Corixidae, del primero al último. | `Corixidae.jpg` |  |  |  | ✅ |
+| 26 | Ordenar | Ordena los caracteres que llevan a Nepidae, del primero al último. | `Nepidae.png` |  |  |  | ✅ |
+| 27 | Ordenar | Ordena los caracteres que llevan a Belostomatidae (cucarachas de agua), del primero al último. | `Belostomatidae.png` |  |  |  | ✅ |
+| 28 | Ordenar | Ordena los caracteres que llevan a Gelastocoridae, del primero al último. | `Gelastocoridae.jpg` |  |  |  | ✅ |
+| 29 | Ordenar | Ordena los caracteres que llevan a Gerridae (patinadores), del primero al último. | `Gerridae.png` |  |  |  | ✅ |
 
 ### Reconocimiento por foto
 
@@ -543,53 +543,53 @@ _4 tarjetas de repaso y 33 preguntas._
 | 1 | Tarjeta | Hymenoptera: caracteres del orden |  |  |  | — |  |
 | 2 | Tarjeta | Los grupos de Hymenoptera |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica una familia de Hymenoptera |  |  |  | — |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Argidae, del primero al último. | `Argidae.jpg` |  |  |  | ✅ |
-| 4 | Ordenar | Ordena los filtros que llevan a Argidae, del primero al último. | `Argidae1.png` |  |  |  | ✅ |
-| 5 | Ordenar | Ordena los filtros que llevan a Pergidae, del primero al último. | `Pergidae.jpg` |  |  |  | ✅ |
-| 6 | Ordenar | Ordena los filtros que llevan a Tenthredinidae, del primero al último. | `Tenthredinidae.jpg` |  |  |  | ✅ |
-| 6 | Ordenar | Ordena los filtros que llevan a Tenthredinidae, del primero al último. | `Tenthredinidae1.jpg` |  |  |  | ✅ |
-| 7 | Ordenar | Ordena los filtros que llevan a Siricidae, del primero al último. | `Siricidae.png` |  |  |  | ✅ |
-| 8 | Ordenar | Ordena los filtros que llevan a Vespidae (avispas pergamino), del primero al último. | `Vespidae.jpg` |  |  |  | ✅ |
-| 8 | Ordenar | Ordena los filtros que llevan a Vespidae (avispas pergamino), del primero al último. | `Vespidae1.jpg` |  |  |  | ✅ |
-| 9 | Ordenar | Ordena los filtros que llevan a Pompilidae, del primero al último. | `Pompilidae.jpg` |  |  |  | ✅ |
-| 9 | Ordenar | Ordena los filtros que llevan a Pompilidae, del primero al último. | `Pompilidae1.jpg` |  |  |  | ✅ |
-| 10 | Ordenar | Ordena los filtros que llevan a Scoliidae, del primero al último. | `Scoliidae.jpg` |  |  |  | ✅ |
-| 10 | Ordenar | Ordena los filtros que llevan a Scoliidae, del primero al último. | `Scoliidae1.jpg` |  |  |  | ✅ |
-| 11 | Ordenar | Ordena los filtros que llevan a Formicidae (hormigas), del primero al último. | `Formicidae.jpg` |  |  |  | ✅ |
-| 12 | Ordenar | Ordena los filtros que llevan a Sphecidae, del primero al último. | `Sphecidae.jpg` |  |  |  | ✅ |
-| 12 | Ordenar | Ordena los filtros que llevan a Sphecidae, del primero al último. | `Sphecidae1.jpg` |  |  |  | ✅ |
-| 13 | Ordenar | Ordena los filtros que llevan a Crabronidae, del primero al último. | `Crabronidae.png` |  |  |  | ✅ |
-| 14 | Ordenar | Ordena los filtros que llevan a Apidae, del primero al último. | `Apidae.jpg` |  |  |  | ✅ |
-| 14 | Ordenar | Ordena los filtros que llevan a Apidae, del primero al último. | `Apidae1.jpg` |  |  |  | ✅ |
-| 15 | Ordenar | Ordena los filtros que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último. | `Megachilidae.jpg` |  |  |  | ✅ |
-| 15 | Ordenar | Ordena los filtros que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último. | `Megachilidae1.jpg` |  |  |  | ✅ |
-| 16 | Ordenar | Ordena los filtros que llevan a Halictidae, del primero al último. | `Halictidae.jpg` |  |  |  | ✅ |
-| 16 | Ordenar | Ordena los filtros que llevan a Halictidae, del primero al último. | `Halictidae1.jpg` |  |  |  | ✅ |
-| 17 | Ordenar | Ordena los filtros que llevan a Colletidae, del primero al último. | `Colletidae.jpg` |  |  |  | ✅ |
-| 17 | Ordenar | Ordena los filtros que llevan a Colletidae, del primero al último. | `Colletidae1.jpg` |  |  |  | ✅ |
-| 18 | Ordenar | Ordena los filtros que llevan a Andrenidae, del primero al último. | `Andrenidae.png` |  |  |  | ✅ |
-| 18 | Ordenar | Ordena los filtros que llevan a Andrenidae, del primero al último. | `Andrenidae1.png` |  |  |  | ✅ |
-| 19 | Ordenar | Ordena los filtros que llevan a Ichneumonidae, del primero al último. | `Ichneumonidae.jpg` |  |  |  | ✅ |
-| 19 | Ordenar | Ordena los filtros que llevan a Ichneumonidae, del primero al último. | `Ichneumonidae1.jpg` |  |  |  | ✅ |
-| 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae.jpg` |  |  |  | ✅ |
-| 20 | Ordenar | Ordena los filtros que llevan a Braconidae, del primero al último. | `Braconidae1.jpg` |  |  |  | ✅ |
-| 21 | Ordenar | Ordena los filtros que llevan a Agaonidae, del primero al último. | `Agaonidae.jpg` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Argidae, del primero al último. | `Argidae.jpg` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Argidae, del primero al último. | `Argidae1.png` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los caracteres que llevan a Pergidae, del primero al último. | `Pergidae.jpg` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los caracteres que llevan a Tenthredinidae, del primero al último. | `Tenthredinidae.jpg` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los caracteres que llevan a Tenthredinidae, del primero al último. | `Tenthredinidae1.jpg` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los caracteres que llevan a Siricidae, del primero al último. | `Siricidae.png` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Vespidae (avispas pergamino), del primero al último. | `Vespidae.jpg` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Vespidae (avispas pergamino), del primero al último. | `Vespidae1.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Pompilidae, del primero al último. | `Pompilidae.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Pompilidae, del primero al último. | `Pompilidae1.jpg` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los caracteres que llevan a Scoliidae, del primero al último. | `Scoliidae.jpg` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los caracteres que llevan a Scoliidae, del primero al último. | `Scoliidae1.jpg` |  |  |  | ✅ |
+| 11 | Ordenar | Ordena los caracteres que llevan a Formicidae (hormigas), del primero al último. | `Formicidae.jpg` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Sphecidae, del primero al último. | `Sphecidae.jpg` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Sphecidae, del primero al último. | `Sphecidae1.jpg` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los caracteres que llevan a Crabronidae, del primero al último. | `Crabronidae.png` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Apidae, del primero al último. | `Apidae.jpg` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Apidae, del primero al último. | `Apidae1.jpg` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los caracteres que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último. | `Megachilidae.jpg` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los caracteres que llevan a Megachilidae (abejas cortadoras de hojas), del primero al último. | `Megachilidae1.jpg` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Halictidae, del primero al último. | `Halictidae.jpg` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Halictidae, del primero al último. | `Halictidae1.jpg` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los caracteres que llevan a Colletidae, del primero al último. | `Colletidae.jpg` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los caracteres que llevan a Colletidae, del primero al último. | `Colletidae1.jpg` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los caracteres que llevan a Andrenidae, del primero al último. | `Andrenidae.png` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los caracteres que llevan a Andrenidae, del primero al último. | `Andrenidae1.png` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los caracteres que llevan a Ichneumonidae, del primero al último. | `Ichneumonidae.jpg` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los caracteres que llevan a Ichneumonidae, del primero al último. | `Ichneumonidae1.jpg` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los caracteres que llevan a Braconidae, del primero al último. | `Braconidae.jpg` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los caracteres que llevan a Braconidae, del primero al último. | `Braconidae1.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los caracteres que llevan a Agaonidae, del primero al último. | `Agaonidae.jpg` |  |  |  | ✅ |
 | 22 | Tarjeta | Microavispas parasitoides: Chalcidoidea y otras familias |  |  |  | — |  |
-| 23 | Ordenar | Ordena los filtros que llevan a Torymidae, del primero al último. |  |  |  |  |  |
-| 24 | Ordenar | Ordena los filtros que llevan a Chalcididae, del primero al último. |  |  |  |  |  |
-| 25 | Ordenar | Ordena los filtros que llevan a Eurytomidae, del primero al último. |  |  |  |  |  |
-| 26 | Ordenar | Ordena los filtros que llevan a Mymaridae, del primero al último. |  |  |  |  |  |
-| 27 | Ordenar | Ordena los filtros que llevan a Eulophidae, del primero al último. |  |  |  |  |  |
-| 28 | Ordenar | Ordena los filtros que llevan a Pteromalidae, del primero al último. |  |  |  |  |  |
-| 29 | Ordenar | Ordena los filtros que llevan a Eucharitidae, del primero al último. |  |  |  |  |  |
-| 30 | Ordenar | Ordena los filtros que llevan a Aphelinidae y Encyrtidae, del primero al último. |  |  |  |  |  |
-| 31 | Ordenar | Ordena los filtros que llevan a Trichogrammatidae, del primero al último. |  |  |  |  |  |
-| 32 | Ordenar | Ordena los filtros que llevan a Evaniidae (avispas bandera), del primero al último. |  |  |  |  |  |
-| 33 | Ordenar | Ordena los filtros que llevan a Cynipidae y Figitidae, del primero al último. |  |  |  |  |  |
-| 34 | Ordenar | Ordena los filtros que llevan a Platygastridae, del primero al último. |  |  |  |  |  |
-| 35 | Ordenar | Ordena los filtros que llevan a Scelionidae, del primero al último. |  |  |  |  |  |
-| 36 | Ordenar | Ordena los filtros que llevan a Megaspilidae (Ceraphronoidea), del primero al último. |  |  |  |  |  |
-| 37 | Ordenar | Ordena los filtros que llevan a Mymarommatidae, del primero al último. |  |  |  |  |  |
+| 23 | Ordenar | Ordena los caracteres que llevan a Torymidae, del primero al último. |  |  |  |  |  |
+| 24 | Ordenar | Ordena los caracteres que llevan a Chalcididae, del primero al último. |  |  |  |  |  |
+| 25 | Ordenar | Ordena los caracteres que llevan a Eurytomidae, del primero al último. |  |  |  |  |  |
+| 26 | Ordenar | Ordena los caracteres que llevan a Mymaridae, del primero al último. |  |  |  |  |  |
+| 27 | Ordenar | Ordena los caracteres que llevan a Eulophidae, del primero al último. |  |  |  |  |  |
+| 28 | Ordenar | Ordena los caracteres que llevan a Pteromalidae, del primero al último. |  |  |  |  |  |
+| 29 | Ordenar | Ordena los caracteres que llevan a Eucharitidae, del primero al último. |  |  |  |  |  |
+| 30 | Ordenar | Ordena los caracteres que llevan a Aphelinidae y Encyrtidae, del primero al último. |  |  |  |  |  |
+| 31 | Ordenar | Ordena los caracteres que llevan a Trichogrammatidae, del primero al último. |  |  |  |  |  |
+| 32 | Ordenar | Ordena los caracteres que llevan a Evaniidae (avispas bandera), del primero al último. |  |  |  |  |  |
+| 33 | Ordenar | Ordena los caracteres que llevan a Cynipidae y Figitidae, del primero al último. |  |  |  |  |  |
+| 34 | Ordenar | Ordena los caracteres que llevan a Platygastridae, del primero al último. |  |  |  |  |  |
+| 35 | Ordenar | Ordena los caracteres que llevan a Scelionidae, del primero al último. |  |  |  |  |  |
+| 36 | Ordenar | Ordena los caracteres que llevan a Megaspilidae (Ceraphronoidea), del primero al último. |  |  |  |  |  |
+| 37 | Ordenar | Ordena los caracteres que llevan a Mymarommatidae, del primero al último. |  |  |  |  |  |
 
 ### Reconocimiento por foto
 
@@ -679,28 +679,28 @@ _4 tarjetas de repaso y 18 preguntas._
 | 1 | Tarjeta | Coleoptera: caracteres del orden |  |  |  | — |  |
 | 2 | Tarjeta | Los dos subórdenes de Coleoptera |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica una familia de Coleoptera |  |  |  | — |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Carabidae, del primero al último. | `Carabidae.png` |  |  |  | ✅ |
-| 4 | Ordenar | Ordena los filtros que llevan a Carabidae, del primero al último. | `Carabidae1.jpg` |  |  |  | ✅ |
-| 5 | Ordenar | Ordena los filtros que llevan a Cicindelidae, del primero al último. | `Cicindelidae.jpg` |  |  |  | ✅ |
-| 5 | Ordenar | Ordena los filtros que llevan a Cicindelidae, del primero al último. | `Cicindelidae1.jpg` |  |  |  | ✅ |
-| 6 | Ordenar | Ordena los filtros que llevan a Dytiscidae, del primero al último. | `Dytiscidae.png` |  |  |  | ✅ |
-| 7 | Ordenar | Ordena los filtros que llevan a Gyrinidae, del primero al último. | `Gyrinidae.png` |  |  |  | ✅ |
-| 8 | Ordenar | Ordena los filtros que llevan a Hydrophilidae, del primero al último. | `Hydrophilidae.jpg` |  |  |  | ✅ |
-| 8 | Ordenar | Ordena los filtros que llevan a Hydrophilidae, del primero al último. | `Hydrophilidae1.jpg` |  |  |  | ✅ |
-| 9 | Ordenar | Ordena los filtros que llevan a Passalidae, del primero al último. | `Passalidae.png` |  |  |  | ✅ |
-| 10 | Ordenar | Ordena los filtros que llevan a Melolonthidae, del primero al último. | `Melolonthidae.png` |  |  |  | ✅ |
-| 11 | Ordenar | Ordena los filtros que llevan a Scarabaeidae, del primero al último. | `Scarabaeidae.jpg` |  |  |  | ✅ |
-| 12 | Ordenar | Ordena los filtros que llevan a Tenebrionidae, del primero al último. | `Tenebrionidae.jpg` |  |  |  | ✅ |
-| 13 | Ordenar | Ordena los filtros que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último. | `Curculionidae.JPG` |  |  |  | ✅ |
-| 14 | Ordenar | Ordena los filtros que llevan a Chrysomelidae, del primero al último. | `Chrysomelidae.png` |  |  |  | ✅ |
-| 15 | Ordenar | Ordena los filtros que llevan a Cerambycidae, del primero al último. | `Cerambycidae.jpg` |  |  |  | ✅ |
-| 16 | Ordenar | Ordena los filtros que llevan a Coccinellidae (mariquitas), del primero al último. | `Coccinellidae.JPG` |  |  |  | ✅ |
-| 17 | Ordenar | Ordena los filtros que llevan a Staphylinidae, del primero al último. | `Staphylinidae.JPG` |  |  |  | ✅ |
-| 18 | Ordenar | Ordena los filtros que llevan a Cantharidae, del primero al último. | `Cantharidae.JPG` |  |  |  | ✅ |
-| 19 | Ordenar | Ordena los filtros que llevan a Lampyridae, del primero al último. | `Lampyridae.jpg` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Carabidae, del primero al último. | `Carabidae.png` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Carabidae, del primero al último. | `Carabidae1.jpg` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los caracteres que llevan a Cicindelidae, del primero al último. | `Cicindelidae.jpg` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los caracteres que llevan a Cicindelidae, del primero al último. | `Cicindelidae1.jpg` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los caracteres que llevan a Dytiscidae, del primero al último. | `Dytiscidae.png` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los caracteres que llevan a Gyrinidae, del primero al último. | `Gyrinidae.png` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Hydrophilidae, del primero al último. | `Hydrophilidae.jpg` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Hydrophilidae, del primero al último. | `Hydrophilidae1.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Passalidae, del primero al último. | `Passalidae.png` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los caracteres que llevan a Melolonthidae, del primero al último. | `Melolonthidae.png` |  |  |  | ✅ |
+| 11 | Ordenar | Ordena los caracteres que llevan a Scarabaeidae, del primero al último. | `Scarabaeidae.jpg` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Tenebrionidae, del primero al último. | `Tenebrionidae.jpg` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los caracteres que llevan a Curculionidae (verdaderos gorgojos o picudos), del primero al último. | `Curculionidae.JPG` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Chrysomelidae, del primero al último. | `Chrysomelidae.png` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los caracteres que llevan a Cerambycidae, del primero al último. | `Cerambycidae.jpg` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Coccinellidae (mariquitas), del primero al último. | `Coccinellidae.JPG` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los caracteres que llevan a Staphylinidae, del primero al último. | `Staphylinidae.JPG` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los caracteres que llevan a Cantharidae, del primero al último. | `Cantharidae.JPG` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los caracteres que llevan a Lampyridae, del primero al último. | `Lampyridae.jpg` |  |  |  | ✅ |
 | 20 | Tarjeta | Lycidae: élitros reticulados y cómo no confundirla |  |  |  | — |  |
-| 21 | Ordenar | Ordena los filtros que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
-| 22 | Ordenar | Ordena los filtros que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los caracteres que llevan a Lycidae, del primero al último. | `Lycidae.jpg` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los caracteres que llevan a Elateridae, del primero al último. | `Elateridae.jpg` |  |  |  | ✅ |
 
 ## Órdenes menores
 
@@ -713,36 +713,36 @@ _3 tarjetas de repaso y 33 preguntas._
 | 1 | Tarjeta | Órdenes menores: el panorama |  |  |  | — |  |
 | 2 | Tarjeta | Rasgos que separan los bloques |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica un orden menor o su familia |  |  |  | — |  |
-| 4 | Ordenar | Ordena los filtros que llevan a Collembola, del primero al último. |  |  |  |  |  |
-| 5 | Ordenar | Ordena los filtros que llevan a Protura, del primero al último. |  |  |  |  |  |
-| 6 | Ordenar | Ordena los filtros que llevan a Diplura, del primero al último. |  |  |  |  |  |
-| 7 | Ordenar | Ordena los filtros que llevan a Archaeognatha, del primero al último. |  |  |  |  |  |
-| 8 | Ordenar | Ordena los filtros que llevan a Thysanura (pescaditos de plata), del primero al último. |  |  |  |  |  |
-| 9 | Ordenar | Ordena los filtros que llevan a Ephemeroptera, del primero al último. |  |  |  |  |  |
-| 10 | Ordenar | Ordena los filtros que llevan a Aeshnidae, del primero al último. |  |  |  |  |  |
-| 11 | Ordenar | Ordena los filtros que llevan a Gomphidae, del primero al último. |  |  |  |  |  |
-| 12 | Ordenar | Ordena los filtros que llevan a Libellulidae, del primero al último. |  |  |  |  |  |
-| 13 | Ordenar | Ordena los filtros que llevan a Coenagrionidae, del primero al último. |  |  |  |  |  |
-| 14 | Ordenar | Ordena los filtros que llevan a Calopterygidae, del primero al último. |  |  |  |  |  |
-| 15 | Ordenar | Ordena los filtros que llevan a Plecoptera, del primero al último. |  |  |  |  |  |
-| 16 | Ordenar | Ordena los filtros que llevan a Embioptera (Embiidina), del primero al último. |  |  |  |  |  |
-| 17 | Ordenar | Ordena los filtros que llevan a Zoraptera, del primero al último. |  |  |  |  |  |
-| 18 | Ordenar | Ordena los filtros que llevan a Forficulidae, del primero al último. |  |  |  |  |  |
-| 19 | Ordenar | Ordena los filtros que llevan a Labiidae, del primero al último. |  |  |  |  |  |
-| 20 | Ordenar | Ordena los filtros que llevan a Labiduridae, del primero al último. |  |  |  |  |  |
-| 21 | Ordenar | Ordena los filtros que llevan a Tettigoniidae, del primero al último. |  |  |  |  |  |
-| 22 | Ordenar | Ordena los filtros que llevan a Gryllidae (grillos comunes), del primero al último. |  |  |  |  |  |
-| 23 | Ordenar | Ordena los filtros que llevan a Gryllotalpidae (grillos topo), del primero al último. |  |  |  |  |  |
-| 24 | Ordenar | Ordena los filtros que llevan a Acrididae (saltamontes y langostas), del primero al último. |  |  |  |  |  |
-| 25 | Ordenar | Ordena los filtros que llevan a Tetrigidae, del primero al último. |  |  |  |  |  |
-| 26 | Ordenar | Ordena los filtros que llevan a Mantodea, del primero al último. |  |  |  |  |  |
-| 27 | Ordenar | Ordena los filtros que llevan a Phasmatodea (mariapalitos), del primero al último. |  |  |  |  |  |
-| 28 | Ordenar | Ordena los filtros que llevan a Blattodea (cucarachas y termitas), del primero al último. |  |  |  |  |  |
-| 29 | Ordenar | Ordena los filtros que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. |  |  |  |  |  |
-| 30 | Ordenar | Ordena los filtros que llevan a Phthiraptera (piojos parásitos), del primero al último. |  |  |  |  |  |
-| 31 | Ordenar | Ordena los filtros que llevan a Thysanoptera (trips), del primero al último. |  |  |  |  |  |
-| 32 | Ordenar | Ordena los filtros que llevan a Neuroptera, del primero al último. |  |  |  |  |  |
-| 33 | Ordenar | Ordena los filtros que llevan a Megaloptera (matacaballos), del primero al último. |  |  |  |  |  |
-| 34 | Ordenar | Ordena los filtros que llevan a Strepsiptera, del primero al último. |  |  |  |  |  |
-| 35 | Ordenar | Ordena los filtros que llevan a Mecoptera (moscas escorpión), del primero al último. |  |  |  |  |  |
-| 36 | Ordenar | Ordena los filtros que llevan a Siphonaptera (pulgas), del primero al último. |  |  |  |  |  |
+| 4 | Ordenar | Ordena los caracteres que llevan a Collembola, del primero al último. |  |  |  |  |  |
+| 5 | Ordenar | Ordena los caracteres que llevan a Protura, del primero al último. |  |  |  |  |  |
+| 6 | Ordenar | Ordena los caracteres que llevan a Diplura, del primero al último. |  |  |  |  |  |
+| 7 | Ordenar | Ordena los caracteres que llevan a Archaeognatha, del primero al último. |  |  |  |  |  |
+| 8 | Ordenar | Ordena los caracteres que llevan a Thysanura (pescaditos de plata), del primero al último. |  |  |  |  |  |
+| 9 | Ordenar | Ordena los caracteres que llevan a Ephemeroptera, del primero al último. |  |  |  |  |  |
+| 10 | Ordenar | Ordena los caracteres que llevan a Aeshnidae, del primero al último. |  |  |  |  |  |
+| 11 | Ordenar | Ordena los caracteres que llevan a Gomphidae, del primero al último. |  |  |  |  |  |
+| 12 | Ordenar | Ordena los caracteres que llevan a Libellulidae, del primero al último. |  |  |  |  |  |
+| 13 | Ordenar | Ordena los caracteres que llevan a Coenagrionidae, del primero al último. |  |  |  |  |  |
+| 14 | Ordenar | Ordena los caracteres que llevan a Calopterygidae, del primero al último. |  |  |  |  |  |
+| 15 | Ordenar | Ordena los caracteres que llevan a Plecoptera, del primero al último. |  |  |  |  |  |
+| 16 | Ordenar | Ordena los caracteres que llevan a Embioptera (Embiidina), del primero al último. |  |  |  |  |  |
+| 17 | Ordenar | Ordena los caracteres que llevan a Zoraptera, del primero al último. |  |  |  |  |  |
+| 18 | Ordenar | Ordena los caracteres que llevan a Forficulidae, del primero al último. |  |  |  |  |  |
+| 19 | Ordenar | Ordena los caracteres que llevan a Labiidae, del primero al último. |  |  |  |  |  |
+| 20 | Ordenar | Ordena los caracteres que llevan a Labiduridae, del primero al último. |  |  |  |  |  |
+| 21 | Ordenar | Ordena los caracteres que llevan a Tettigoniidae, del primero al último. |  |  |  |  |  |
+| 22 | Ordenar | Ordena los caracteres que llevan a Gryllidae (grillos comunes), del primero al último. |  |  |  |  |  |
+| 23 | Ordenar | Ordena los caracteres que llevan a Gryllotalpidae (grillos topo), del primero al último. |  |  |  |  |  |
+| 24 | Ordenar | Ordena los caracteres que llevan a Acrididae (saltamontes y langostas), del primero al último. |  |  |  |  |  |
+| 25 | Ordenar | Ordena los caracteres que llevan a Tetrigidae, del primero al último. |  |  |  |  |  |
+| 26 | Ordenar | Ordena los caracteres que llevan a Mantodea, del primero al último. |  |  |  |  |  |
+| 27 | Ordenar | Ordena los caracteres que llevan a Phasmatodea (mariapalitos), del primero al último. |  |  |  |  |  |
+| 28 | Ordenar | Ordena los caracteres que llevan a Blattodea (cucarachas y termitas), del primero al último. |  |  |  |  |  |
+| 29 | Ordenar | Ordena los caracteres que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. |  |  |  |  |  |
+| 30 | Ordenar | Ordena los caracteres que llevan a Phthiraptera (piojos parásitos), del primero al último. |  |  |  |  |  |
+| 31 | Ordenar | Ordena los caracteres que llevan a Thysanoptera (trips), del primero al último. |  |  |  |  |  |
+| 32 | Ordenar | Ordena los caracteres que llevan a Neuroptera, del primero al último. |  |  |  |  |  |
+| 33 | Ordenar | Ordena los caracteres que llevan a Megaloptera (matacaballos), del primero al último. |  |  |  |  |  |
+| 34 | Ordenar | Ordena los caracteres que llevan a Strepsiptera, del primero al último. |  |  |  |  |  |
+| 35 | Ordenar | Ordena los caracteres que llevan a Mecoptera (moscas escorpión), del primero al último. |  |  |  |  |  |
+| 36 | Ordenar | Ordena los caracteres que llevan a Siphonaptera (pulgas), del primero al último. |  |  |  |  |  |
