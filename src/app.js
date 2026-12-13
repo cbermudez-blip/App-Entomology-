@@ -140,6 +140,149 @@
       d: "M5 5l14 14M19 5L5 19"
     }));
   }
+  function ZoomImage({ src, alt, onClose }) {
+    const stageRef = useRef(null);
+    const imgRef = useRef(null);
+    const [view, setView] = useState({ s: 1, x: 0, y: 0 });
+    const viewRef = useRef(view);
+    const pointers = useRef(new Map);
+    const gesture = useRef({
+      tapTime: 0,
+      tapX: 0,
+      tapY: 0,
+      moved: false,
+      dist: 0,
+      scale: 1
+    });
+    const MAX_ZOOM = 6;
+    function setV(v) {
+      viewRef.current = v;
+      setView(v);
+    }
+    function clamp(v) {
+      const st = stageRef.current;
+      const im = imgRef.current;
+      if (!st || !im)
+        return v;
+      const mx = Math.max(0, (im.offsetWidth * v.s - st.clientWidth) / 2);
+      const my = Math.max(0, (im.offsetHeight * v.s - st.clientHeight) / 2);
+      return {
+        s: v.s,
+        x: Math.min(mx, Math.max(-mx, v.x)),
+        y: Math.min(my, Math.max(-my, v.y))
+      };
+    }
+    function rel(clientX, clientY) {
+      const r = stageRef.current.getBoundingClientRect();
+      return {
+        x: clientX - r.left - r.width / 2,
+        y: clientY - r.top - r.height / 2
+      };
+    }
+    function zoomAt(cx, cy, scale) {
+      const v = viewRef.current;
+      const ns = Math.min(MAX_ZOOM, Math.max(1, scale));
+      if (ns <= 1.01) {
+        setV({ s: 1, x: 0, y: 0 });
+        return;
+      }
+      const k = ns / v.s;
+      setV(clamp({ s: ns, x: cx - (cx - v.x) * k, y: cy - (cy - v.y) * k }));
+    }
+    useEffect(() => {
+      const st = stageRef.current;
+      if (!st)
+        return;
+      const onWheel = (e) => {
+        e.preventDefault();
+        const p = rel(e.clientX, e.clientY);
+        zoomAt(p.x, p.y, viewRef.current.s * Math.exp(-e.deltaY * 0.0015));
+      };
+      st.addEventListener("wheel", onWheel, { passive: false });
+      return () => st.removeEventListener("wheel", onWheel);
+    }, []);
+    function onPointerDown(e) {
+      pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const g = gesture.current;
+      if (pointers.current.size === 1)
+        g.moved = false;
+      if (pointers.current.size === 2) {
+        const [p, q] = Array.from(pointers.current.values());
+        g.dist = Math.hypot(p.x - q.x, p.y - q.y);
+        g.scale = viewRef.current.s;
+        g.moved = true;
+      }
+    }
+    function onPointerMove(e) {
+      const prev = pointers.current.get(e.pointerId);
+      if (!prev)
+        return;
+      const g = gesture.current;
+      pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pointers.current.size === 2) {
+        const [p, q] = Array.from(pointers.current.values());
+        const d = Math.hypot(p.x - q.x, p.y - q.y);
+        if (g.dist > 0) {
+          const c = rel((p.x + q.x) / 2, (p.y + q.y) / 2);
+          zoomAt(c.x, c.y, g.scale * (d / g.dist));
+        }
+      } else if (pointers.current.size === 1) {
+        const dx = e.clientX - prev.x;
+        const dy = e.clientY - prev.y;
+        if (Math.abs(dx) + Math.abs(dy) > 0)
+          g.moved = g.moved || Math.abs(dx) + Math.abs(dy) > 3;
+        const v = viewRef.current;
+        if (v.s > 1)
+          setV(clamp({ s: v.s, x: v.x + dx, y: v.y + dy }));
+      }
+    }
+    function onPointerUp(e) {
+      const wasTracked = pointers.current.delete(e.pointerId);
+      const g = gesture.current;
+      if (!wasTracked || pointers.current.size > 0)
+        return;
+      if (!g.moved && e.target === imgRef.current) {
+        const now = Date.now();
+        if (now - g.tapTime < 320 && Math.hypot(e.clientX - g.tapX, e.clientY - g.tapY) < 30) {
+          g.tapTime = 0;
+          if (viewRef.current.s > 1)
+            zoomAt(0, 0, 1);
+          else {
+            const p = rel(e.clientX, e.clientY);
+            zoomAt(p.x, p.y, 2.5);
+          }
+        } else {
+          g.tapTime = now;
+          g.tapX = e.clientX;
+          g.tapY = e.clientY;
+        }
+      }
+    }
+    function onPointerCancel(e) {
+      pointers.current.delete(e.pointerId);
+    }
+    return /* @__PURE__ */ React.createElement("div", {
+      className: "lightbox-stage" + (view.s > 1 ? " zoomed" : ""),
+      ref: stageRef,
+      onPointerDown,
+      onPointerMove,
+      onPointerUp,
+      onPointerCancel,
+      onClick: (e) => {
+        if (e.target === e.currentTarget && !gesture.current.moved)
+          onClose();
+      }
+    }, /* @__PURE__ */ React.createElement("img", {
+      ref: imgRef,
+      src,
+      alt: alt || "",
+      draggable: false,
+      referrerPolicy: "no-referrer",
+      style: {
+        transform: "translate(" + view.x + "px, " + view.y + "px) scale(" + view.s + ")"
+      }
+    }));
+  }
   function LessonImage({ image, revealed }) {
     const [failed, setFailed] = useState(false);
     const [zoom, setZoom] = useState(false);
@@ -182,22 +325,21 @@
       className: "lightbox",
       role: "dialog",
       "aria-modal": "true",
-      "aria-label": "Imagen ampliada",
-      onClick: () => setZoom(false)
+      "aria-label": "Imagen ampliada"
     }, /* @__PURE__ */ React.createElement("button", {
       className: "lightbox-close",
       onClick: () => setZoom(false),
       "aria-label": "Cerrar imagen",
       title: "Cerrar"
-    }, /* @__PURE__ */ React.createElement(CloseIcon, null)), /* @__PURE__ */ React.createElement("img", {
+    }, /* @__PURE__ */ React.createElement(CloseIcon, null)), /* @__PURE__ */ React.createElement(ZoomImage, {
       src: image.src,
-      alt: image.alt || "",
-      referrerPolicy: "no-referrer",
-      onClick: (e) => e.stopPropagation()
-    }), (image.caption || image.reveal) && /* @__PURE__ */ React.createElement("p", {
-      className: "lightbox-cap",
-      onClick: (e) => e.stopPropagation()
-    }, image.caption, revealed && image.reveal ? " " + image.reveal : "")), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
+      alt: image.alt,
+      onClose: () => setZoom(false)
+    }), /* @__PURE__ */ React.createElement("p", {
+      className: "lightbox-cap"
+    }, image.caption, revealed && image.reveal ? " " + image.reveal : "", /* @__PURE__ */ React.createElement("span", {
+      className: "lightbox-hint"
+    }, "Toca dos veces, usa la rueda o pellizca para acercar. Arrastra para moverte."))), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
     }, image.caption), revealed && image.reveal && /* @__PURE__ */ React.createElement("span", {
       className: "cap"

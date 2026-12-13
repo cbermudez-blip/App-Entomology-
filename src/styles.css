@@ -795,39 +795,59 @@ button {
   margin-bottom: 2px;
 }
 
-/* ---- Lightbox: imagen ampliada dentro de la app ---- */
+/* ---- Lightbox: imagen ampliada dentro de la app, con zoom ---- */
 .lightbox {
   position: fixed;
   inset: 0;
   z-index: 100;
   display: flex;
   flex-direction: column;
+  background: rgba(0, 0, 0, 0.94);
+}
+.lightbox-stage {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  padding: 56px 12px 16px;
-  background: rgba(0, 0, 0, 0.92);
-  overflow: auto;
+  overflow: hidden;
+  touch-action: none; /* el zoom y el arrastre los maneja la app */
+  cursor: zoom-in;
+  padding: 56px 8px 8px;
 }
-.lightbox img {
+.lightbox-stage.zoomed {
+  cursor: grab;
+}
+.lightbox-stage img {
   max-width: 100%;
-  max-height: calc(100vh - 120px);
+  max-height: 100%;
   object-fit: contain;
   background: #f2f2f2;
   border-radius: 8px;
-  touch-action: pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform;
 }
 .lightbox-cap {
   margin: 0;
-  max-width: 720px;
+  padding: 8px 16px 14px;
   color: var(--ink);
   font-size: 0.85rem;
   text-align: center;
 }
+.lightbox-hint {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
 .lightbox-close {
-  position: fixed;
+  position: absolute;
   top: 10px;
   right: 10px;
+  z-index: 2;
   display: inline-flex;
   align-items: center;
   justify-content: center;
