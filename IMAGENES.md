@@ -208,7 +208,7 @@ _3 tarjetas de repaso y 8 preguntas._
 | 1 | Tarjeta | La pregunta: ¿cómo agrupar las familias? |  |  |  | — |  |
 | 2 | Tarjeta | Los cuatro bloques y sus familias |  |  |  | — |  |
 | 3 | Tarjeta | Una nota sobre esta agrupación |  |  |  | — |  |
-| 4 | Opción múltiple | ¿Cuál es el primer filtro para agrupar las familias? |  |  |  |  |  |
+| 4 | Opción múltiple | ¿Cuál es el primer carácter diagnóstico para agrupar las familias? |  |  |  |  |  |
 | 5 | Opción múltiple | Dentro de Cyclorrhapha, ¿qué carácter separa a Acalyptratae de Calyptratae? |  |  |  |  |  |
 | 6 | Emparejar | Empareja cada familia con su bloque diagnóstico (1 de 3). |  |  |  |  |  |
 | 7 | Emparejar | Empareja cada familia con su bloque diagnóstico (2 de 3). |  |  |  |  |  |
@@ -223,7 +223,7 @@ _3 tarjetas de repaso y 7 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
+| 1 | Tarjeta | Caracteres diagnósticos del grupo |  |  |  | — |  |
 | 2 | Tarjeta | Familias de Nematocera (1 de 2) |  |  |  | — |  |
 | 3 | Tarjeta | Familias de Nematocera (2 de 2) |  |  |  | — |  |
 | 4 | Opción múltiple | ¿Qué tipo de pupa tienen los Nematocera? |  |  |  |  |  |
@@ -240,7 +240,7 @@ _3 tarjetas de repaso y 7 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
+| 1 | Tarjeta | Caracteres diagnósticos del grupo |  |  |  | — |  |
 | 2 | Tarjeta | Subgrupo A: caracteres especiales |  |  |  | — |  |
 | 3 | Tarjeta | Subgrupo B: vértex profundamente hendido |  |  |  | — |  |
 | 4 | Opción múltiple | Antenas de 3 segmentos o menos terminadas en espina o estilo, y larvas con ganchos bucales verticales. ¿Qué s… |  |  |  |  |  |
@@ -257,7 +257,7 @@ _3 tarjetas de repaso y 7 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Caracteres filtro del grupo |  |  |  | — |  |
+| 1 | Tarjeta | Caracteres diagnósticos del grupo |  |  |  | — |  |
 | 2 | Tarjeta | Subgrupo A: Tephritoidea, moscas carpófagas de oviscapto alargado |  |  |  | — |  |
 | 3 | Tarjeta | Subgrupo B: moscas pequeñas |  |  |  | — |  |
 | 4 | Opción múltiple | Un díptero con los halterios expuestos y visibles, sin calípteros que los cubran, es: |  |  |  |  |  |
@@ -274,7 +274,7 @@ _3 tarjetas de repaso y 10 preguntas._
 
 | Paso | Tipo | Tarjeta o pregunta | Archivo en `images/` | Pie de foto | Crédito y licencia | Texto tras responder | Conectada |
 |---:|---|---|---|---|---|---|:---:|
-| 1 | Tarjeta | Caracteres filtro y árbol de decisión |  |  |  | — |  |
+| 1 | Tarjeta | Caracteres diagnósticos y árbol de decisión |  |  |  | — |  |
 | 2 | Tarjeta | Meron desnudo |  |  |  | — |  |
 | 3 | Tarjeta | Meron con hilera de setas |  |  |  | — |  |
 | 4 | Opción múltiple | En un Calyptratae, ¿qué se examina primero para decidir a qué familia pertenece? |  |  |  |  |  |
@@ -713,26 +713,29 @@ _3 tarjetas de repaso y 33 preguntas._
 | 1 | Tarjeta | Órdenes menores: el panorama |  |  |  | — |  |
 | 2 | Tarjeta | Rasgos que separan los bloques |  |  |  | — |  |
 | 3 | Tarjeta | Cómo se identifica un orden menor o su familia |  |  |  | — |  |
-| 4 | Ordenar | Ordena los caracteres que llevan a Collembola, del primero al último. |  |  |  |  |  |
-| 5 | Ordenar | Ordena los caracteres que llevan a Protura, del primero al último. |  |  |  |  |  |
-| 6 | Ordenar | Ordena los caracteres que llevan a Diplura, del primero al último. |  |  |  |  |  |
-| 7 | Ordenar | Ordena los caracteres que llevan a Archaeognatha, del primero al último. |  |  |  |  |  |
-| 8 | Ordenar | Ordena los caracteres que llevan a Thysanura (pescaditos de plata), del primero al último. |  |  |  |  |  |
-| 9 | Ordenar | Ordena los caracteres que llevan a Ephemeroptera, del primero al último. |  |  |  |  |  |
-| 10 | Ordenar | Ordena los caracteres que llevan a Aeshnidae, del primero al último. |  |  |  |  |  |
-| 11 | Ordenar | Ordena los caracteres que llevan a Gomphidae, del primero al último. |  |  |  |  |  |
-| 12 | Ordenar | Ordena los caracteres que llevan a Libellulidae, del primero al último. |  |  |  |  |  |
-| 13 | Ordenar | Ordena los caracteres que llevan a Coenagrionidae, del primero al último. |  |  |  |  |  |
-| 14 | Ordenar | Ordena los caracteres que llevan a Calopterygidae, del primero al último. |  |  |  |  |  |
-| 15 | Ordenar | Ordena los caracteres que llevan a Plecoptera, del primero al último. |  |  |  |  |  |
-| 16 | Ordenar | Ordena los caracteres que llevan a Embioptera (Embiidina), del primero al último. |  |  |  |  |  |
-| 17 | Ordenar | Ordena los caracteres que llevan a Zoraptera, del primero al último. |  |  |  |  |  |
-| 18 | Ordenar | Ordena los caracteres que llevan a Forficulidae, del primero al último. |  |  |  |  |  |
-| 19 | Ordenar | Ordena los caracteres que llevan a Labiidae, del primero al último. |  |  |  |  |  |
-| 20 | Ordenar | Ordena los caracteres que llevan a Labiduridae, del primero al último. |  |  |  |  |  |
-| 21 | Ordenar | Ordena los caracteres que llevan a Tettigoniidae, del primero al último. |  |  |  |  |  |
-| 22 | Ordenar | Ordena los caracteres que llevan a Gryllidae (grillos comunes), del primero al último. |  |  |  |  |  |
-| 23 | Ordenar | Ordena los caracteres que llevan a Gryllotalpidae (grillos topo), del primero al último. |  |  |  |  |  |
+| 4 | Ordenar | Ordena los caracteres que llevan a Collembola, del primero al último. | `Collembola.jpg` |  |  |  | ✅ |
+| 4 | Ordenar | Ordena los caracteres que llevan a Collembola, del primero al último. | `Collembola1.jpg` |  |  |  | ✅ |
+| 5 | Ordenar | Ordena los caracteres que llevan a Protura, del primero al último. | `Protura.png` |  |  |  | ✅ |
+| 6 | Ordenar | Ordena los caracteres que llevan a Diplura, del primero al último. | `Diplura.jpg` |  |  |  | ✅ |
+| 7 | Ordenar | Ordena los caracteres que llevan a Archaeognatha, del primero al último. | `Archaeognatha.jpg` |  |  |  | ✅ |
+| 8 | Ordenar | Ordena los caracteres que llevan a Thysanura (pescaditos de plata), del primero al último. | `Thysanura.jpg` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Ephemeroptera, del primero al último. | `Ephemeroptera.png` |  |  |  | ✅ |
+| 9 | Ordenar | Ordena los caracteres que llevan a Ephemeroptera, del primero al último. | `Ephemeroptera1.jpg` |  |  |  | ✅ |
+| 10 | Ordenar | Ordena los caracteres que llevan a Aeshnidae, del primero al último. | `Aeshnidae.png` |  |  |  | ✅ |
+| 11 | Ordenar | Ordena los caracteres que llevan a Gomphidae, del primero al último. | `Gomphidae.png` |  |  |  | ✅ |
+| 12 | Ordenar | Ordena los caracteres que llevan a Libellulidae, del primero al último. | `Libellulidae.png` |  |  |  | ✅ |
+| 13 | Ordenar | Ordena los caracteres que llevan a Coenagrionidae, del primero al último. | `Coenagrionidae.png` |  |  |  | ✅ |
+| 14 | Ordenar | Ordena los caracteres que llevan a Calopterygidae, del primero al último. | `Calopterygidae.jpg` |  |  |  | ✅ |
+| 15 | Ordenar | Ordena los caracteres que llevan a Plecoptera, del primero al último. | `Plecoptera.png` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Embioptera (Embiidina), del primero al último. | `Embioptera.png` |  |  |  | ✅ |
+| 16 | Ordenar | Ordena los caracteres que llevan a Embioptera (Embiidina), del primero al último. | `Embioptera1.jpg` |  |  |  | ✅ |
+| 17 | Ordenar | Ordena los caracteres que llevan a Zoraptera, del primero al último. | `Zoraptera.jpg` |  |  |  | ✅ |
+| 18 | Ordenar | Ordena los caracteres que llevan a Forficulidae, del primero al último. | `Forficulidae.jpg` |  |  |  | ✅ |
+| 19 | Ordenar | Ordena los caracteres que llevan a Labiidae, del primero al último. | `Labiidae.jpg` |  |  |  | ✅ |
+| 20 | Ordenar | Ordena los caracteres que llevan a Labiduridae, del primero al último. | `Labiduridae.jpg` |  |  |  | ✅ |
+| 21 | Ordenar | Ordena los caracteres que llevan a Tettigoniidae, del primero al último. | `Tettigoniidae.png` |  |  |  | ✅ |
+| 22 | Ordenar | Ordena los caracteres que llevan a Gryllidae (grillos comunes), del primero al último. | `Gryllidae.png` |  |  |  | ✅ |
+| 23 | Ordenar | Ordena los caracteres que llevan a Gryllotalpidae (grillos topo), del primero al último. | `Gryllotalpidae.png` |  |  |  | ✅ |
 | 24 | Ordenar | Ordena los caracteres que llevan a Acrididae (saltamontes y langostas), del primero al último. |  |  |  |  |  |
 | 25 | Ordenar | Ordena los caracteres que llevan a Tetrigidae, del primero al último. |  |  |  |  |  |
 | 26 | Ordenar | Ordena los caracteres que llevan a Mantodea, del primero al último. |  |  |  |  |  |
