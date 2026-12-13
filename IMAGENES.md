@@ -745,7 +745,8 @@ _3 tarjetas de repaso y 33 preguntas._
 | 29 | Ordenar | Ordena los caracteres que llevan a Psocoptera (piojos de las plantas o de los libros), del primero al último. | `Psocoptera1.png` |  |  |  | ✅ |
 | 30 | Ordenar | Ordena los caracteres que llevan a Phthiraptera (piojos parásitos), del primero al último. | `Phthiraptera.jpg` |  |  |  | ✅ |
 | 30 | Ordenar | Ordena los caracteres que llevan a Phthiraptera (piojos parásitos), del primero al último. | `Phthiraptera1.jpg` |  |  |  | ✅ |
-| 31 | Ordenar | Ordena los caracteres que llevan a Thysanoptera (trips), del primero al último. |  |  |  |  |  |
+| 31 | Ordenar | Ordena los caracteres que llevan a Thysanoptera (trips), del primero al último. | `Thysanoptera.png` |  |  |  | ✅ |
+| 31 | Ordenar | Ordena los caracteres que llevan a Thysanoptera (trips), del primero al último. | `Thysanoptera1.png` |  |  |  | ✅ |
 | 32 | Ordenar | Ordena los caracteres que llevan a Neuroptera, del primero al último. | `Neuroptera.png` |  |  |  | ✅ |
 | 32 | Ordenar | Ordena los caracteres que llevan a Neuroptera, del primero al último. | `Neuroptera1.png` |  |  |  | ✅ |
 | 33 | Ordenar | Ordena los caracteres que llevan a Megaloptera (matacaballos), del primero al último. | `Megaloptera.png` |  |  |  | ✅ |

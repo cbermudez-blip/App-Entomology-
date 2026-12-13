@@ -7609,6 +7609,16 @@ const COURSE = {
                 "En Phthiraptera, Anoplura reúne los piojos de humanos, e Ischnocera y Amblycera los piojos avícolas, como los de las gallinas.",
             },
             {
+              images: [
+                {
+                  src: "./images/Thysanoptera.png",
+                  alt: "Fotografía 1 de 2 de la familia Thysanoptera.",
+                },
+                {
+                  src: "./images/Thysanoptera1.png",
+                  alt: "Fotografía 2 de 2 de la familia Thysanoptera.",
+                },
+              ],
               type: "order",
               prompt:
                 "Ordena los caracteres que llevan a Thysanoptera (trips), del primero al último.",
