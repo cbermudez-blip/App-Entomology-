@@ -480,12 +480,20 @@
     onGlossary,
   }) {
     const lesson = ALL_LESSONS[lessonIndex];
+    // Pasos de la lección en el orden en que se verán. En las lecciones con
+    // `shuffle: true` (reconocimiento por foto) las fotos salen en orden
+    // aleatorio en cada intento; las tarjetas de repaso se quedan al inicio.
+    // Se sortea una sola vez por intento, para que "Atrás" muestre lo mismo.
+    const [steps] = useState(() => {
+      if (!lesson.shuffle) return lesson.exercises;
+      const intro = lesson.exercises.filter((e) => e.type === "info");
+      const rest = lesson.exercises.filter((e) => e.type !== "info");
+      return intro.concat(randomOrder(rest.length).map((i) => rest[i]));
+    });
     // `total` cuenta todos los pasos (para la barra de progreso);
     // `gradedTotal` solo los ejercicios calificables (excluye tarjetas de repaso).
-    const total = lesson.exercises.length;
-    const gradedTotal = lesson.exercises.filter(
-      (e) => e.type !== "info",
-    ).length;
+    const total = steps.length;
+    const gradedTotal = steps.filter((e) => e.type !== "info").length;
 
     // `step` es el paso que se ve; `furthest` es el más avanzado alcanzado.
     // Al volver atrás (step < furthest) los ejercicios ya respondidos se
@@ -501,7 +509,7 @@
     // Se sortea al empezar cada intento (Lesson se monta de nuevo en cada intento)
     // y se mantiene fijo mientras dura, para que "Atrás" muestre el mismo orden.
     const [optionOrders] = useState(() =>
-      lesson.exercises.map((e) =>
+      steps.map((e) =>
         e.type === "multiple-choice" ? randomOrder(e.options.length) : null,
       ),
     );
@@ -510,7 +518,7 @@
     const registerGrader = useCallback((fn) => (graderRef.current = fn), []);
     const onReady = useCallback((v) => setReady(v), []);
 
-    const exercise = lesson.exercises[step];
+    const exercise = steps[step];
     const isInfo = exercise.type === "info";
     const atFrontier = step === furthest;
     // Ejercicio ya respondido: pasos anteriores, o el actual si ya se verificó.

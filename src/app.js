@@ -360,8 +360,15 @@
     onGlossary
   }) {
     const lesson = ALL_LESSONS[lessonIndex];
-    const total = lesson.exercises.length;
-    const gradedTotal = lesson.exercises.filter((e) => e.type !== "info").length;
+    const [steps] = useState(() => {
+      if (!lesson.shuffle)
+        return lesson.exercises;
+      const intro = lesson.exercises.filter((e) => e.type === "info");
+      const rest = lesson.exercises.filter((e) => e.type !== "info");
+      return intro.concat(randomOrder(rest.length).map((i) => rest[i]));
+    });
+    const total = steps.length;
+    const gradedTotal = steps.filter((e) => e.type !== "info").length;
     const [step, setStep] = useState(0);
     const [furthest, setFurthest] = useState(0);
     const [results, setResults] = useState({});
@@ -369,11 +376,11 @@
     const [ready, setReady] = useState(false);
     const [lastCorrect, setLastCorrect] = useState(null);
     const [correctCount, setCorrectCount] = useState(0);
-    const [optionOrders] = useState(() => lesson.exercises.map((e) => e.type === "multiple-choice" ? randomOrder(e.options.length) : null));
+    const [optionOrders] = useState(() => steps.map((e) => e.type === "multiple-choice" ? randomOrder(e.options.length) : null));
     const graderRef = useRef(() => false);
     const registerGrader = useCallback((fn) => graderRef.current = fn, []);
     const onReady = useCallback((v) => setReady(v), []);
-    const exercise = lesson.exercises[step];
+    const exercise = steps[step];
     const isInfo = exercise.type === "info";
     const atFrontier = step === furthest;
     const answered = !isInfo && (!atFrontier || locked);

@@ -44,7 +44,8 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   holometábolos menores), con familias en Odonata, Dermaptera y Orthoptera.
 - **Reconocimiento por foto:** en Diptera, Heteroptera e Hymenoptera, una lección justo
   después de Identificación muestra la foto del insecto y pide escribir su nombre; al
-  responder, resume sus caracteres diagnósticos.
+  responder, resume sus caracteres diagnósticos. Las fotos salen en orden aleatorio en
+  cada intento.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin

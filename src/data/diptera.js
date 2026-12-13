@@ -2846,6 +2846,7 @@ const COURSE = {
           id: "fam-foto",
           title: "Reconocimiento por foto",
           icon: "📷",
+          shuffle: true,
           exercises: [
             {
               type: "info",
@@ -4483,6 +4484,7 @@ const COURSE = {
           id: "het-foto",
           title: "Reconocimiento por foto",
           icon: "📷",
+          shuffle: true,
           exercises: [
             {
               type: "info",
@@ -5601,6 +5603,7 @@ const COURSE = {
           id: "hym-foto",
           title: "Reconocimiento por foto",
           icon: "📷",
+          shuffle: true,
           exercises: [
             {
               type: "info",
