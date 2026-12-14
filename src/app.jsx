@@ -694,6 +694,7 @@
     onQuit,
     onGlossary,
     startAt,
+    onBackToGallery,
   }) {
     const lesson = ALL_LESSONS[lessonIndex];
     // Pasos de la lección en el orden en que se verán. En las lecciones con
@@ -812,6 +813,11 @@
 
     return (
       <div className="lesson">
+        {onBackToGallery && (
+          <button className="back-gallery" onClick={onBackToGallery}>
+            ← Volver a la galería
+          </button>
+        )}
         <div className="progress-wrap">
           <button
             className="close-btn"
@@ -900,7 +906,7 @@
   }
 
   // ----------------------------------------------------------------- Result
-  function Result({ summary, onHome }) {
+  function Result({ summary, onHome, onGallery }) {
     const pct = summary.total
       ? Math.round((summary.correct / summary.total) * 100)
       : 100;
@@ -940,7 +946,15 @@
             <div className="lbl">Precisión</div>
           </div>
         </div>
-        <button className="btn" onClick={onHome}>
+        {onGallery && (
+          <button className="btn" onClick={onGallery}>
+            Volver a la galería
+          </button>
+        )}
+        <button
+          className={onGallery ? "btn secondary" : "btn"}
+          onClick={onHome}
+        >
           Volver al mapa
         </button>
       </div>
@@ -1118,6 +1132,11 @@
     const [glossaryOpen, setGlossaryOpen] = useState(false);
     const [galleryOpen, setGalleryOpen] = useState(false);
     const [startAt, setStartAt] = useState(null); // paso inicial (desde la galería)
+    const [fromGallery, setFromGallery] = useState(false); // la lección se abrió desde la galería
+    // La galería se queda montada (oculta) al abrir una lección, para conservar
+    // su búsqueda, su filtro y los resultados ya mostrados.
+    const [galleryEver, setGalleryEver] = useState(false);
+    const galleryScroll = useRef(null);
     // Posición del scroll antes de abrir el glosario, para volver al mismo punto.
     const savedScroll = useRef(0);
 
@@ -1126,12 +1145,22 @@
       window.scrollTo(0, 0);
     }, [screen, lessonIndex]);
 
+    // Al volver a la galería desde una lección, recupera la posición donde estaba.
+    useEffect(() => {
+      if (galleryOpen && galleryScroll.current != null) {
+        window.scrollTo(0, galleryScroll.current);
+        galleryScroll.current = null;
+      }
+    }, [galleryOpen]);
+
     function openGlossary() {
       savedScroll.current = window.scrollY;
       setGlossaryOpen(true);
     }
     function openGallery() {
       savedScroll.current = window.scrollY;
+      galleryScroll.current = 0; // la galería se abre desde arriba
+      setGalleryEver(true);
       setGalleryOpen(true);
     }
     function closeGallery() {
@@ -1141,8 +1170,14 @@
     }
     // Desde la galería: abre la lección en la tarjeta donde aparece la imagen.
     function openCard(i, step) {
+      galleryScroll.current = window.scrollY;
       setGalleryOpen(false);
-      startLesson(i, step);
+      startLesson(i, step, true);
+    }
+    // De la lección (o de su resultado) de vuelta a la galería, en el mismo punto.
+    function backToGallery() {
+      setScreen("home");
+      setGalleryOpen(true);
     }
     function closeGlossary() {
       setGlossaryOpen(false);
@@ -1150,8 +1185,9 @@
       setTimeout(() => window.scrollTo(0, y), 0);
     }
 
-    function startLesson(i, step = null) {
+    function startLesson(i, step = null, viaGallery = false) {
       setStartAt(step);
+      setFromGallery(viaGallery);
       setLessonIndex(i);
       setHearts(MAX_HEARTS);
       setScreen("lesson");
@@ -1195,14 +1231,21 @@
               onFinish={finishLesson}
               onQuit={() => setScreen("home")}
               onGlossary={openGlossary}
+              onBackToGallery={fromGallery ? backToGallery : null}
             />
           )}
           {screen === "result" && (
-            <Result summary={summary} onHome={() => setScreen("home")} />
+            <Result
+              summary={summary}
+              onHome={() => setScreen("home")}
+              onGallery={fromGallery ? backToGallery : null}
+            />
           )}
         </div>
-        {galleryOpen && (
-          <Gallery onClose={closeGallery} onOpenCard={openCard} />
+        {galleryEver && (
+          <div style={{ display: galleryOpen ? "block" : "none" }}>
+            <Gallery onClose={closeGallery} onOpenCard={openCard} />
+          </div>
         )}
         {glossaryOpen && (
           <Glossary

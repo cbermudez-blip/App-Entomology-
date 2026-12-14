@@ -514,7 +514,8 @@
     onFinish,
     onQuit,
     onGlossary,
-    startAt
+    startAt,
+    onBackToGallery
   }) {
     const lesson = ALL_LESSONS[lessonIndex];
     const [steps] = useState(() => {
@@ -600,7 +601,10 @@
     const fbOk = atFrontier ? lastCorrect : results[step];
     return /* @__PURE__ */ React.createElement("div", {
       className: "lesson"
-    }, /* @__PURE__ */ React.createElement("div", {
+    }, onBackToGallery && /* @__PURE__ */ React.createElement("button", {
+      className: "back-gallery",
+      onClick: onBackToGallery
+    }, "← Volver a la galería"), /* @__PURE__ */ React.createElement("div", {
       className: "progress-wrap"
     }, /* @__PURE__ */ React.createElement("button", {
       className: "close-btn",
@@ -651,7 +655,7 @@
       onClick: next
     }, atFrontier && step + 1 >= total ? "Finalizar" : "Continuar"))));
   }
-  function Result({ summary, onHome }) {
+  function Result({ summary, onHome, onGallery }) {
     const pct = summary.total ? Math.round(summary.correct / summary.total * 100) : 100;
     const great = summary.passed && pct >= 60 && !summary.partial;
     return /* @__PURE__ */ React.createElement("div", {
@@ -680,8 +684,11 @@
       className: "big"
     }, pct, "%"), /* @__PURE__ */ React.createElement("div", {
       className: "lbl"
-    }, "Precisión"))), /* @__PURE__ */ React.createElement("button", {
+    }, "Precisión"))), onGallery && /* @__PURE__ */ React.createElement("button", {
       className: "btn",
+      onClick: onGallery
+    }, "Volver a la galería"), /* @__PURE__ */ React.createElement("button", {
+      className: onGallery ? "btn secondary" : "btn",
       onClick: onHome
     }, "Volver al mapa"));
   }
@@ -803,16 +810,27 @@
     const [glossaryOpen, setGlossaryOpen] = useState(false);
     const [galleryOpen, setGalleryOpen] = useState(false);
     const [startAt, setStartAt] = useState(null);
+    const [fromGallery, setFromGallery] = useState(false);
+    const [galleryEver, setGalleryEver] = useState(false);
+    const galleryScroll = useRef(null);
     const savedScroll = useRef(0);
     useEffect(() => {
       window.scrollTo(0, 0);
     }, [screen, lessonIndex]);
+    useEffect(() => {
+      if (galleryOpen && galleryScroll.current != null) {
+        window.scrollTo(0, galleryScroll.current);
+        galleryScroll.current = null;
+      }
+    }, [galleryOpen]);
     function openGlossary() {
       savedScroll.current = window.scrollY;
       setGlossaryOpen(true);
     }
     function openGallery() {
       savedScroll.current = window.scrollY;
+      galleryScroll.current = 0;
+      setGalleryEver(true);
       setGalleryOpen(true);
     }
     function closeGallery() {
@@ -821,16 +839,22 @@
       setTimeout(() => window.scrollTo(0, y), 0);
     }
     function openCard(i, step) {
+      galleryScroll.current = window.scrollY;
       setGalleryOpen(false);
-      startLesson(i, step);
+      startLesson(i, step, true);
+    }
+    function backToGallery() {
+      setScreen("home");
+      setGalleryOpen(true);
     }
     function closeGlossary() {
       setGlossaryOpen(false);
       const y = savedScroll.current;
       setTimeout(() => window.scrollTo(0, y), 0);
     }
-    function startLesson(i, step = null) {
+    function startLesson(i, step = null, viaGallery = false) {
       setStartAt(step);
+      setFromGallery(viaGallery);
       setLessonIndex(i);
       setHearts(MAX_HEARTS);
       setScreen("lesson");
@@ -863,14 +887,18 @@
       setHearts,
       onFinish: finishLesson,
       onQuit: () => setScreen("home"),
-      onGlossary: openGlossary
+      onGlossary: openGlossary,
+      onBackToGallery: fromGallery ? backToGallery : null
     }), screen === "result" && /* @__PURE__ */ React.createElement(Result, {
       summary,
-      onHome: () => setScreen("home")
-    })), galleryOpen && /* @__PURE__ */ React.createElement(Gallery, {
+      onHome: () => setScreen("home"),
+      onGallery: fromGallery ? backToGallery : null
+    })), galleryEver && /* @__PURE__ */ React.createElement("div", {
+      style: { display: galleryOpen ? "block" : "none" }
+    }, /* @__PURE__ */ React.createElement(Gallery, {
       onClose: closeGallery,
       onOpenCard: openCard
-    }), glossaryOpen && /* @__PURE__ */ React.createElement(Glossary, {
+    })), glossaryOpen && /* @__PURE__ */ React.createElement(Glossary, {
       onClose: closeGlossary,
       backLabel: screen === "lesson" ? "← Volver a la lección" : "← Volver",
       onOpenLesson: screen === "lesson" ? null : (i) => {

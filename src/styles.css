@@ -934,3 +934,19 @@ button {
   display: block;
   margin: 18px auto 0;
 }
+
+/* ---- Botón para volver a la galería desde una lección ---- */
+.back-gallery {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 7px 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  color: var(--ink);
+}
+.back-gallery:active {
+  background: var(--surface-hover);
+}
