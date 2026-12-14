@@ -47,6 +47,10 @@ Serna) articulada con el libro de Borror (_cap. 34, Order Diptera — Flies_).
   después de Identificación muestra la foto del insecto y pide escribir su nombre; al
   responder, resume sus caracteres diagnósticos. Las fotos salen en orden aleatorio en
   cada intento.
+- **Galería de imágenes** (tarjeta en el mapa): todas las fotos y diagramas de la app, con
+  buscador, filtro por sección y etiquetas con las lecciones donde aparece cada una. Al
+  tocar una etiqueta se abre la lección en esa tarjeta. Una visita desde la galería no
+  cuenta como lección completada.
 - **Tarjetas de repaso** al inicio de cada módulo (tipo `info`, no puntúan).
 - **Glosario con buscador** (botón en el mapa y botón 📖 dentro de cada lección,
   sin perder el avance). Busca por término, alias o palabras de la definición, sin

@@ -121,17 +121,27 @@
   }
 
   // ----------------------------------------------------------------- Home
-  function Home({ progress, onStart, onGlossary }) {
+  function Home({ progress, onStart, onGlossary, onGallery }) {
     return (
       <div className="home">
-        <button className="glossary-card" onClick={onGlossary}>
-          <span className="gc-icon">📖</span>
-          <span className="gc-text">
-            <strong>Glosario</strong>
-            <small>Busca cualquier concepto de la app</small>
-          </span>
-          <span className="gc-arrow">›</span>
-        </button>
+        <div className="home-tools">
+          <button className="glossary-card" onClick={onGlossary}>
+            <span className="gc-icon">📖</span>
+            <span className="gc-text">
+              <strong>Glosario</strong>
+              <small>Busca cualquier concepto de la app</small>
+            </span>
+            <span className="gc-arrow">›</span>
+          </button>
+          <button className="glossary-card" onClick={onGallery}>
+            <span className="gc-icon">🖼️</span>
+            <span className="gc-text">
+              <strong>Galería de imágenes</strong>
+              <small>Mira todas las fotos y ve a su tarjeta</small>
+            </span>
+            <span className="gc-arrow">›</span>
+          </button>
+        </div>
         {UNITS.map((unit, k) => (
           <div className="unit-block" key={unit.id}>
             <div className="unit-header">
@@ -364,15 +374,11 @@
   //  - caption: texto siempre visible.
   //  - reveal:  texto que solo aparece una vez respondido (para no dar la pista
   //             en ejercicios de identificación).
-  function LessonImage({ image, revealed }) {
-    const [failed, setFailed] = useState(false);
-    const [zoom, setZoom] = useState(false);
-
-    // Lightbox: cierra con Escape y bloquea el scroll de la página de fondo.
+  // Vista ampliada de una imagen, con zoom. Se cierra con ✕, Escape o tocando el fondo.
+  function Lightbox({ src, alt, caption, onClose }) {
     useEffect(() => {
-      if (!zoom) return;
       const onKey = (e) => {
-        if (e.key === "Escape") setZoom(false);
+        if (e.key === "Escape") onClose();
       };
       const prev = document.body.style.overflow;
       document.body.style.overflow = "hidden";
@@ -381,8 +387,37 @@
         window.removeEventListener("keydown", onKey);
         document.body.style.overflow = prev;
       };
-    }, [zoom]);
+    }, []);
+    return (
+      <div
+        className="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Imagen ampliada"
+      >
+        <button
+          className="lightbox-close"
+          onClick={onClose}
+          aria-label="Cerrar imagen"
+          title="Cerrar"
+        >
+          <CloseIcon />
+        </button>
+        <ZoomImage src={src} alt={alt} onClose={onClose} />
+        <p className="lightbox-cap">
+          {caption}
+          <span className="lightbox-hint">
+            Toca dos veces, usa la rueda o pellizca para acercar. Arrastra para
+            moverte.
+          </span>
+        </p>
+      </div>
+    );
+  }
 
+  function LessonImage({ image, revealed }) {
+    const [failed, setFailed] = useState(false);
+    const [zoom, setZoom] = useState(false);
     if (!image) return null;
     return (
       <figure className="lesson-figure">
@@ -411,34 +446,14 @@
           </a>
         )}
         {zoom && (
-          <div
-            className="lightbox"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Imagen ampliada"
-          >
-            <button
-              className="lightbox-close"
-              onClick={() => setZoom(false)}
-              aria-label="Cerrar imagen"
-              title="Cerrar"
-            >
-              <CloseIcon />
-            </button>
-            <ZoomImage
-              src={image.src}
-              alt={image.alt}
-              onClose={() => setZoom(false)}
-            />
-            <p className="lightbox-cap">
-              {image.caption}
-              {revealed && image.reveal ? " " + image.reveal : ""}
-              <span className="lightbox-hint">
-                Toca dos veces, usa la rueda o pellizca para acercar. Arrastra
-                para moverte.
-              </span>
-            </p>
-          </div>
+          <Lightbox
+            src={image.src}
+            alt={image.alt}
+            caption={[image.caption, revealed ? image.reveal : ""]
+              .filter(Boolean)
+              .join(" ")}
+            onClose={() => setZoom(false)}
+          />
         )}
         <figcaption>
           {image.caption && <span className="cap">{image.caption}</span>}
@@ -470,6 +485,206 @@
     );
   }
 
+  // ----------------------------------------------------------------- Galería
+  // Índice de todas las imágenes de la app: cada imagen con las lecciones y
+  // tarjetas donde aparece (para ir directo a ellas).
+  function labelFromSrc(src) {
+    let name = decodeURIComponent(src.split("/").pop()).replace(/\.[^.]+$/, "");
+    name = name.replace(/[_-]+/g, " ");
+    let extra = "";
+    const m = /^(.*[A-Za-z])(\d)$/.exec(name);
+    if (m && !/^image/i.test(name)) {
+      name = m[1];
+      extra = " · imagen " + (Number(m[2]) + 1);
+    }
+    name = name.charAt(0).toUpperCase() + name.slice(1);
+    return name + extra;
+  }
+  function stepLabel(e) {
+    if (e.type === "info") return e.title;
+    const p = e.prompt || "";
+    if (e.type === "order") {
+      const x = /llevan a (.*?), del primero/.exec(p);
+      return x ? "Caracteres hasta " + x[1] : p;
+    }
+    if (e.type === "fill-blank" && /Escribe su nombre/.test(p))
+      return "Reconocer la foto";
+    return p.length > 70 ? p.slice(0, 69) + "…" : p;
+  }
+  const GALLERY = (() => {
+    const map = new Map();
+    let g = 0;
+    UNITS.forEach((u) =>
+      u.lessons.forEach((l) => {
+        l.exercises.forEach((e, idx) => {
+          (e.images || (e.image ? [e.image] : [])).forEach((img) => {
+            if (!map.has(img.src))
+              map.set(img.src, {
+                src: img.src,
+                label: img.caption ? img.caption : labelFromSrc(img.src),
+                uses: [],
+              });
+            map.get(img.src).uses.push({
+              lessonIndex: g,
+              step: idx,
+              lesson: l.title,
+              unit: u.title,
+              stepTitle: stepLabel(e),
+            });
+          });
+        });
+        g++;
+      }),
+    );
+    return Array.from(map.values()).map((im) => ({
+      ...im,
+      _t: norm(
+        im.label +
+          " " +
+          im.src +
+          " " +
+          im.uses
+            .map((x) => x.unit + " " + x.lesson + " " + x.stepTitle)
+            .join(" "),
+      ),
+    }));
+  })();
+
+  function Gallery({ onClose, onOpenCard }) {
+    const PAGE = 24;
+    const [query, setQuery] = useState("");
+    const [unit, setUnit] = useState("Todas");
+    const [shown, setShown] = useState(PAGE);
+    const [zoom, setZoom] = useState(null);
+
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, []);
+    useEffect(() => {
+      setShown(PAGE);
+    }, [query, unit]);
+
+    const tokens = norm(query.trim()).split(/\s+/).filter(Boolean);
+    const results = GALLERY.filter(
+      (im) =>
+        (unit === "Todas" || im.uses.some((x) => x.unit === unit)) &&
+        tokens.every((tk) => im._t.includes(tk)),
+    );
+
+    return (
+      <div className="glossary gallery">
+        <div className="gl-head">
+          <button className="gl-back" onClick={onClose}>
+            ← Volver
+          </button>
+          <h2>🖼️ Galería</h2>
+        </div>
+
+        <div className="gl-search">
+          <input
+            type="search"
+            className="gl-input"
+            placeholder="Buscar una imagen, lección o familia…"
+            aria-label="Buscar una imagen"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Escape") setQuery("");
+            }}
+          />
+          {query && (
+            <button
+              className="gl-clear"
+              onClick={() => setQuery("")}
+              aria-label="Borrar búsqueda"
+            >
+              ✕
+            </button>
+          )}
+        </div>
+
+        <div className="gl-chips">
+          {["Todas"].concat(UNITS.map((u) => u.title)).map((c) => (
+            <button
+              key={c}
+              className={"chip" + (unit === c ? " active" : "")}
+              onClick={() => setUnit(c)}
+            >
+              {c}
+            </button>
+          ))}
+        </div>
+
+        <p className="gl-count">
+          {results.length} {results.length === 1 ? "imagen" : "imágenes"}
+          {tokens.length > 0 ? " para «" + query.trim() + "»" : ""}
+        </p>
+
+        {results.length === 0 && (
+          <div className="gl-empty">
+            No hay imágenes con «{query.trim()}». Prueba con otra palabra o
+            quita el filtro de sección.
+          </div>
+        )}
+
+        <div className="ga-grid">
+          {results.slice(0, shown).map((im) => (
+            <article className="ga-card" key={im.src}>
+              <button
+                className="ga-thumb"
+                onClick={() => setZoom(im)}
+                title="Toca para ampliar"
+                aria-label={"Ampliar " + im.label}
+              >
+                <img
+                  src={im.src}
+                  alt={im.label}
+                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy="no-referrer"
+                />
+              </button>
+              <h3 className="ga-label">{im.label}</h3>
+              <div className="ga-uses">
+                {im.uses.map((x) => (
+                  <button
+                    key={x.lessonIndex + "-" + x.step}
+                    className="ga-use"
+                    onClick={() => onOpenCard(x.lessonIndex, x.step)}
+                    title="Ir a la tarjeta donde aparece esta imagen"
+                  >
+                    <span className="ga-use-main">
+                      {x.unit} · {x.lesson}
+                    </span>
+                    <span className="ga-use-sub">{x.stepTitle} ›</span>
+                  </button>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+
+        {results.length > shown && (
+          <button
+            className="btn secondary ga-more"
+            onClick={() => setShown((n) => n + PAGE)}
+          >
+            Mostrar más ({results.length - shown} restantes)
+          </button>
+        )}
+
+        {zoom && (
+          <Lightbox
+            src={zoom.src}
+            alt={zoom.label}
+            caption={zoom.label}
+            onClose={() => setZoom(null)}
+          />
+        )}
+      </div>
+    );
+  }
+
   // ----------------------------------------------------------------- Lesson
   function Lesson({
     lessonIndex,
@@ -478,6 +693,7 @@
     onFinish,
     onQuit,
     onGlossary,
+    startAt,
   }) {
     const lesson = ALL_LESSONS[lessonIndex];
     // Pasos de la lección en el orden en que se verán. En las lecciones con
@@ -490,16 +706,25 @@
       const rest = lesson.exercises.filter((e) => e.type !== "info");
       return intro.concat(randomOrder(rest.length).map((i) => rest[i]));
     });
+    // Si se llega desde la galería, la lección empieza en la tarjeta elegida
+    // (`startAt` es su posición en el orden original de la lección).
+    const startStep =
+      startAt != null
+        ? Math.max(0, steps.indexOf(lesson.exercises[startAt]))
+        : 0;
+    const partial = startStep > 0;
     // `total` cuenta todos los pasos (para la barra de progreso);
-    // `gradedTotal` solo los ejercicios calificables (excluye tarjetas de repaso).
+    // `gradedTotal` solo los ejercicios calificables desde el paso inicial.
     const total = steps.length;
-    const gradedTotal = steps.filter((e) => e.type !== "info").length;
+    const gradedTotal = steps
+      .slice(startStep)
+      .filter((e) => e.type !== "info").length;
 
     // `step` es el paso que se ve; `furthest` es el más avanzado alcanzado.
     // Al volver atrás (step < furthest) los ejercicios ya respondidos se
     // muestran en modo repaso: con la solución y sin volver a puntuar.
-    const [step, setStep] = useState(0);
-    const [furthest, setFurthest] = useState(0);
+    const [step, setStep] = useState(startStep);
+    const [furthest, setFurthest] = useState(startStep);
     const [results, setResults] = useState({}); // paso -> true/false
     const [locked, setLocked] = useState(false);
     const [ready, setReady] = useState(false);
@@ -548,8 +773,9 @@
         onFinish({
           correct: correctCount,
           total: gradedTotal,
-          xp: correctCount * 10,
+          xp: partial ? 0 : correctCount * 10,
           passed: hearts > 0,
+          partial,
         });
         return;
       }
@@ -567,8 +793,9 @@
           onFinish({
             correct: correctCount,
             total: gradedTotal,
-            xp: correctCount * 10,
+            xp: partial ? 0 : correctCount * 10,
             passed: false,
+            partial,
           });
         }, 1200);
         return () => clearTimeout(t);
@@ -644,7 +871,9 @@
                     : "No del todo…"
                   : fbOk
                     ? "Lo respondiste bien ✅"
-                    : "Aquí fallaste. Se muestra la respuesta correcta."}
+                    : results[step] === undefined
+                      ? "Paso anterior a la tarjeta elegida. Se muestra la respuesta."
+                      : "Aquí fallaste. Se muestra la respuesta correcta."}
               </h4>
               <p>{exercise.explanation}</p>
             </div>
@@ -672,16 +901,28 @@
 
   // ----------------------------------------------------------------- Result
   function Result({ summary, onHome }) {
-    const pct = Math.round((summary.correct / summary.total) * 100);
-    const great = summary.passed && pct >= 60;
+    const pct = summary.total
+      ? Math.round((summary.correct / summary.total) * 100)
+      : 100;
+    const great = summary.passed && pct >= 60 && !summary.partial;
     return (
       <div className="result">
-        <div className="emoji">{great ? "🏆" : "🐛"}</div>
-        <h2>{great ? "¡Lección completada!" : "¡Sigue practicando!"}</h2>
+        <div className="emoji">
+          {summary.partial ? "🖼️" : great ? "🏆" : "🐛"}
+        </div>
+        <h2>
+          {summary.partial
+            ? "¡Fin de la lección!"
+            : great
+              ? "¡Lección completada!"
+              : "¡Sigue practicando!"}
+        </h2>
         <p style={{ color: "var(--muted)" }}>
-          {great
-            ? "Dominaste este tema de Diptera."
-            : "Te quedaste sin corazones o faltó precisión. Reinténtalo."}
+          {summary.partial
+            ? "Empezaste desde la galería, así que esta vez no cuenta como lección completada ni suma XP."
+            : great
+              ? "Dominaste este tema de Diptera."
+              : "Te quedaste sin corazones o faltó precisión. Reinténtalo."}
         </p>
         <div className="score-cards">
           <div className="score-card">
@@ -875,6 +1116,8 @@
     const [hearts, setHearts] = useState(MAX_HEARTS);
     const [summary, setSummary] = useState(null);
     const [glossaryOpen, setGlossaryOpen] = useState(false);
+    const [galleryOpen, setGalleryOpen] = useState(false);
+    const [startAt, setStartAt] = useState(null); // paso inicial (desde la galería)
     // Posición del scroll antes de abrir el glosario, para volver al mismo punto.
     const savedScroll = useRef(0);
 
@@ -887,13 +1130,28 @@
       savedScroll.current = window.scrollY;
       setGlossaryOpen(true);
     }
+    function openGallery() {
+      savedScroll.current = window.scrollY;
+      setGalleryOpen(true);
+    }
+    function closeGallery() {
+      setGalleryOpen(false);
+      const y = savedScroll.current;
+      setTimeout(() => window.scrollTo(0, y), 0);
+    }
+    // Desde la galería: abre la lección en la tarjeta donde aparece la imagen.
+    function openCard(i, step) {
+      setGalleryOpen(false);
+      startLesson(i, step);
+    }
     function closeGlossary() {
       setGlossaryOpen(false);
       const y = savedScroll.current;
       setTimeout(() => window.scrollTo(0, y), 0);
     }
 
-    function startLesson(i) {
+    function startLesson(i, step = null) {
+      setStartAt(step);
       setLessonIndex(i);
       setHearts(MAX_HEARTS);
       setScreen("lesson");
@@ -901,7 +1159,11 @@
 
     function finishLesson(result) {
       setSummary(result);
-      if (result.passed && result.correct / result.total >= 0.6) {
+      if (
+        result.passed &&
+        !result.partial &&
+        result.correct / result.total >= 0.6
+      ) {
         completeLesson(ALL_LESSONS[lessonIndex].id, result.xp);
       }
       setScreen("result");
@@ -912,17 +1174,22 @@
         <TopBar xp={state.xp} streak={state.streak} hearts={hearts} />
         {/* La pantalla actual se oculta (no se desmonta) mientras el glosario
             está abierto, para no perder el avance de una lección en curso. */}
-        <div style={{ display: glossaryOpen ? "none" : "block" }}>
+        <div
+          style={{ display: glossaryOpen || galleryOpen ? "none" : "block" }}
+        >
           {screen === "home" && (
             <Home
               progress={state}
               onStart={startLesson}
               onGlossary={openGlossary}
+              onGallery={openGallery}
             />
           )}
           {screen === "lesson" && (
             <Lesson
+              key={lessonIndex + "-" + startAt}
               lessonIndex={lessonIndex}
+              startAt={startAt}
               hearts={hearts}
               setHearts={setHearts}
               onFinish={finishLesson}
@@ -934,6 +1201,9 @@
             <Result summary={summary} onHome={() => setScreen("home")} />
           )}
         </div>
+        {galleryOpen && (
+          <Gallery onClose={closeGallery} onOpenCard={openCard} />
+        )}
         {glossaryOpen && (
           <Glossary
             onClose={closeGlossary}

@@ -81,9 +81,11 @@
       className: "stat hearts"
     }, "❤️".repeat(hearts) || "\uD83D\uDC94"));
   }
-  function Home({ progress, onStart, onGlossary }) {
+  function Home({ progress, onStart, onGlossary, onGallery }) {
     return /* @__PURE__ */ React.createElement("div", {
       className: "home"
+    }, /* @__PURE__ */ React.createElement("div", {
+      className: "home-tools"
     }, /* @__PURE__ */ React.createElement("button", {
       className: "glossary-card",
       onClick: onGlossary
@@ -93,7 +95,16 @@
       className: "gc-text"
     }, /* @__PURE__ */ React.createElement("strong", null, "Glosario"), /* @__PURE__ */ React.createElement("small", null, "Busca cualquier concepto de la app")), /* @__PURE__ */ React.createElement("span", {
       className: "gc-arrow"
-    }, "›")), UNITS.map((unit, k) => /* @__PURE__ */ React.createElement("div", {
+    }, "›")), /* @__PURE__ */ React.createElement("button", {
+      className: "glossary-card",
+      onClick: onGallery
+    }, /* @__PURE__ */ React.createElement("span", {
+      className: "gc-icon"
+    }, "\uD83D\uDDBC️"), /* @__PURE__ */ React.createElement("span", {
+      className: "gc-text"
+    }, /* @__PURE__ */ React.createElement("strong", null, "Galería de imágenes"), /* @__PURE__ */ React.createElement("small", null, "Mira todas las fotos y ve a su tarjeta")), /* @__PURE__ */ React.createElement("span", {
+      className: "gc-arrow"
+    }, "›"))), UNITS.map((unit, k) => /* @__PURE__ */ React.createElement("div", {
       className: "unit-block",
       key: unit.id
     }, /* @__PURE__ */ React.createElement("div", {
@@ -283,15 +294,11 @@
       }
     }));
   }
-  function LessonImage({ image, revealed }) {
-    const [failed, setFailed] = useState(false);
-    const [zoom, setZoom] = useState(false);
+  function Lightbox({ src, alt, caption, onClose }) {
     useEffect(() => {
-      if (!zoom)
-        return;
       const onKey = (e) => {
         if (e.key === "Escape")
-          setZoom(false);
+          onClose();
       };
       const prev = document.body.style.overflow;
       document.body.style.overflow = "hidden";
@@ -300,7 +307,30 @@
         window.removeEventListener("keydown", onKey);
         document.body.style.overflow = prev;
       };
-    }, [zoom]);
+    }, []);
+    return /* @__PURE__ */ React.createElement("div", {
+      className: "lightbox",
+      role: "dialog",
+      "aria-modal": "true",
+      "aria-label": "Imagen ampliada"
+    }, /* @__PURE__ */ React.createElement("button", {
+      className: "lightbox-close",
+      onClick: onClose,
+      "aria-label": "Cerrar imagen",
+      title: "Cerrar"
+    }, /* @__PURE__ */ React.createElement(CloseIcon, null)), /* @__PURE__ */ React.createElement(ZoomImage, {
+      src,
+      alt,
+      onClose
+    }), /* @__PURE__ */ React.createElement("p", {
+      className: "lightbox-cap"
+    }, caption, /* @__PURE__ */ React.createElement("span", {
+      className: "lightbox-hint"
+    }, "Toca dos veces, usa la rueda o pellizca para acercar. Arrastra para moverte.")));
+  }
+  function LessonImage({ image, revealed }) {
+    const [failed, setFailed] = useState(false);
+    const [zoom, setZoom] = useState(false);
     if (!image)
       return null;
     return /* @__PURE__ */ React.createElement("figure", {
@@ -321,25 +351,12 @@
       loading: "lazy",
       referrerPolicy: "no-referrer",
       onError: () => setFailed(true)
-    })), zoom && /* @__PURE__ */ React.createElement("div", {
-      className: "lightbox",
-      role: "dialog",
-      "aria-modal": "true",
-      "aria-label": "Imagen ampliada"
-    }, /* @__PURE__ */ React.createElement("button", {
-      className: "lightbox-close",
-      onClick: () => setZoom(false),
-      "aria-label": "Cerrar imagen",
-      title: "Cerrar"
-    }, /* @__PURE__ */ React.createElement(CloseIcon, null)), /* @__PURE__ */ React.createElement(ZoomImage, {
+    })), zoom && /* @__PURE__ */ React.createElement(Lightbox, {
       src: image.src,
       alt: image.alt,
+      caption: [image.caption, revealed ? image.reveal : ""].filter(Boolean).join(" "),
       onClose: () => setZoom(false)
-    }), /* @__PURE__ */ React.createElement("p", {
-      className: "lightbox-cap"
-    }, image.caption, revealed && image.reveal ? " " + image.reveal : "", /* @__PURE__ */ React.createElement("span", {
-      className: "lightbox-hint"
-    }, "Toca dos veces, usa la rueda o pellizca para acercar. Arrastra para moverte."))), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
+    }), /* @__PURE__ */ React.createElement("figcaption", null, image.caption && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
     }, image.caption), revealed && image.reveal && /* @__PURE__ */ React.createElement("span", {
       className: "cap"
@@ -351,13 +368,153 @@
       rel: "noopener noreferrer"
     }, "fuente")))));
   }
+  function labelFromSrc(src) {
+    let name = decodeURIComponent(src.split("/").pop()).replace(/\.[^.]+$/, "");
+    name = name.replace(/[_-]+/g, " ");
+    let extra = "";
+    const m = /^(.*[A-Za-z])(\d)$/.exec(name);
+    if (m && !/^image/i.test(name)) {
+      name = m[1];
+      extra = " · imagen " + (Number(m[2]) + 1);
+    }
+    name = name.charAt(0).toUpperCase() + name.slice(1);
+    return name + extra;
+  }
+  function stepLabel(e) {
+    if (e.type === "info")
+      return e.title;
+    const p = e.prompt || "";
+    if (e.type === "order") {
+      const x = /llevan a (.*?), del primero/.exec(p);
+      return x ? "Caracteres hasta " + x[1] : p;
+    }
+    if (e.type === "fill-blank" && /Escribe su nombre/.test(p))
+      return "Reconocer la foto";
+    return p.length > 70 ? p.slice(0, 69) + "…" : p;
+  }
+  const GALLERY = (() => {
+    const map = new Map;
+    let g = 0;
+    UNITS.forEach((u) => u.lessons.forEach((l) => {
+      l.exercises.forEach((e, idx) => {
+        (e.images || (e.image ? [e.image] : [])).forEach((img) => {
+          if (!map.has(img.src))
+            map.set(img.src, {
+              src: img.src,
+              label: img.caption ? img.caption : labelFromSrc(img.src),
+              uses: []
+            });
+          map.get(img.src).uses.push({
+            lessonIndex: g,
+            step: idx,
+            lesson: l.title,
+            unit: u.title,
+            stepTitle: stepLabel(e)
+          });
+        });
+      });
+      g++;
+    }));
+    return Array.from(map.values()).map((im) => ({
+      ...im,
+      _t: norm(im.label + " " + im.src + " " + im.uses.map((x) => x.unit + " " + x.lesson + " " + x.stepTitle).join(" "))
+    }));
+  })();
+  function Gallery({ onClose, onOpenCard }) {
+    const PAGE = 24;
+    const [query, setQuery] = useState("");
+    const [unit, setUnit] = useState("Todas");
+    const [shown, setShown] = useState(PAGE);
+    const [zoom, setZoom] = useState(null);
+    useEffect(() => {
+      window.scrollTo(0, 0);
+    }, []);
+    useEffect(() => {
+      setShown(PAGE);
+    }, [query, unit]);
+    const tokens = norm(query.trim()).split(/\s+/).filter(Boolean);
+    const results = GALLERY.filter((im) => (unit === "Todas" || im.uses.some((x) => x.unit === unit)) && tokens.every((tk) => im._t.includes(tk)));
+    return /* @__PURE__ */ React.createElement("div", {
+      className: "glossary gallery"
+    }, /* @__PURE__ */ React.createElement("div", {
+      className: "gl-head"
+    }, /* @__PURE__ */ React.createElement("button", {
+      className: "gl-back",
+      onClick: onClose
+    }, "← Volver"), /* @__PURE__ */ React.createElement("h2", null, "\uD83D\uDDBC️ Galería")), /* @__PURE__ */ React.createElement("div", {
+      className: "gl-search"
+    }, /* @__PURE__ */ React.createElement("input", {
+      type: "search",
+      className: "gl-input",
+      placeholder: "Buscar una imagen, lección o familia…",
+      "aria-label": "Buscar una imagen",
+      value: query,
+      onChange: (e) => setQuery(e.target.value),
+      onKeyDown: (e) => {
+        if (e.key === "Escape")
+          setQuery("");
+      }
+    }), query && /* @__PURE__ */ React.createElement("button", {
+      className: "gl-clear",
+      onClick: () => setQuery(""),
+      "aria-label": "Borrar búsqueda"
+    }, "✕")), /* @__PURE__ */ React.createElement("div", {
+      className: "gl-chips"
+    }, ["Todas"].concat(UNITS.map((u) => u.title)).map((c) => /* @__PURE__ */ React.createElement("button", {
+      key: c,
+      className: "chip" + (unit === c ? " active" : ""),
+      onClick: () => setUnit(c)
+    }, c))), /* @__PURE__ */ React.createElement("p", {
+      className: "gl-count"
+    }, results.length, " ", results.length === 1 ? "imagen" : "imágenes", tokens.length > 0 ? " para «" + query.trim() + "»" : ""), results.length === 0 && /* @__PURE__ */ React.createElement("div", {
+      className: "gl-empty"
+    }, "No hay imágenes con «", query.trim(), "». Prueba con otra palabra o quita el filtro de sección."), /* @__PURE__ */ React.createElement("div", {
+      className: "ga-grid"
+    }, results.slice(0, shown).map((im) => /* @__PURE__ */ React.createElement("article", {
+      className: "ga-card",
+      key: im.src
+    }, /* @__PURE__ */ React.createElement("button", {
+      className: "ga-thumb",
+      onClick: () => setZoom(im),
+      title: "Toca para ampliar",
+      "aria-label": "Ampliar " + im.label
+    }, /* @__PURE__ */ React.createElement("img", {
+      src: im.src,
+      alt: im.label,
+      loading: "lazy",
+      decoding: "async",
+      referrerPolicy: "no-referrer"
+    })), /* @__PURE__ */ React.createElement("h3", {
+      className: "ga-label"
+    }, im.label), /* @__PURE__ */ React.createElement("div", {
+      className: "ga-uses"
+    }, im.uses.map((x) => /* @__PURE__ */ React.createElement("button", {
+      key: x.lessonIndex + "-" + x.step,
+      className: "ga-use",
+      onClick: () => onOpenCard(x.lessonIndex, x.step),
+      title: "Ir a la tarjeta donde aparece esta imagen"
+    }, /* @__PURE__ */ React.createElement("span", {
+      className: "ga-use-main"
+    }, x.unit, " · ", x.lesson), /* @__PURE__ */ React.createElement("span", {
+      className: "ga-use-sub"
+    }, x.stepTitle, " ›"))))))), results.length > shown && /* @__PURE__ */ React.createElement("button", {
+      className: "btn secondary ga-more",
+      onClick: () => setShown((n) => n + PAGE)
+    }, "Mostrar más (", results.length - shown, " restantes)"), zoom && /* @__PURE__ */ React.createElement(Lightbox, {
+      src: zoom.src,
+      alt: zoom.label,
+      caption: zoom.label,
+      onClose: () => setZoom(null)
+    }));
+  }
   function Lesson({
     lessonIndex,
     hearts,
     setHearts,
     onFinish,
     onQuit,
-    onGlossary
+    onGlossary,
+    startAt
   }) {
     const lesson = ALL_LESSONS[lessonIndex];
     const [steps] = useState(() => {
@@ -367,10 +524,12 @@
       const rest = lesson.exercises.filter((e) => e.type !== "info");
       return intro.concat(randomOrder(rest.length).map((i) => rest[i]));
     });
+    const startStep = startAt != null ? Math.max(0, steps.indexOf(lesson.exercises[startAt])) : 0;
+    const partial = startStep > 0;
     const total = steps.length;
-    const gradedTotal = steps.filter((e) => e.type !== "info").length;
-    const [step, setStep] = useState(0);
-    const [furthest, setFurthest] = useState(0);
+    const gradedTotal = steps.slice(startStep).filter((e) => e.type !== "info").length;
+    const [step, setStep] = useState(startStep);
+    const [furthest, setFurthest] = useState(startStep);
     const [results, setResults] = useState({});
     const [locked, setLocked] = useState(false);
     const [ready, setReady] = useState(false);
@@ -408,8 +567,9 @@
         onFinish({
           correct: correctCount,
           total: gradedTotal,
-          xp: correctCount * 10,
-          passed: hearts > 0
+          xp: partial ? 0 : correctCount * 10,
+          passed: hearts > 0,
+          partial
         });
         return;
       }
@@ -425,8 +585,9 @@
           onFinish({
             correct: correctCount,
             total: gradedTotal,
-            xp: correctCount * 10,
-            passed: false
+            xp: partial ? 0 : correctCount * 10,
+            passed: false,
+            partial
           });
         }, 1200);
         return () => clearTimeout(t);
@@ -476,7 +637,7 @@
       className: "footer"
     }, answered && /* @__PURE__ */ React.createElement("div", {
       className: "feedback " + (fbOk ? "ok" : "no")
-    }, /* @__PURE__ */ React.createElement("h4", null, atFrontier ? fbOk ? "¡Correcto! \uD83C\uDF89" : "No del todo…" : fbOk ? "Lo respondiste bien ✅" : "Aquí fallaste. Se muestra la respuesta correcta."), /* @__PURE__ */ React.createElement("p", null, exercise.explanation)), /* @__PURE__ */ React.createElement("div", {
+    }, /* @__PURE__ */ React.createElement("h4", null, atFrontier ? fbOk ? "¡Correcto! \uD83C\uDF89" : "No del todo…" : fbOk ? "Lo respondiste bien ✅" : results[step] === undefined ? "Paso anterior a la tarjeta elegida. Se muestra la respuesta." : "Aquí fallaste. Se muestra la respuesta correcta."), /* @__PURE__ */ React.createElement("p", null, exercise.explanation)), /* @__PURE__ */ React.createElement("div", {
       className: "actions"
     }, step > 0 && /* @__PURE__ */ React.createElement("button", {
       className: "btn secondary",
@@ -491,15 +652,15 @@
     }, atFrontier && step + 1 >= total ? "Finalizar" : "Continuar"))));
   }
   function Result({ summary, onHome }) {
-    const pct = Math.round(summary.correct / summary.total * 100);
-    const great = summary.passed && pct >= 60;
+    const pct = summary.total ? Math.round(summary.correct / summary.total * 100) : 100;
+    const great = summary.passed && pct >= 60 && !summary.partial;
     return /* @__PURE__ */ React.createElement("div", {
       className: "result"
     }, /* @__PURE__ */ React.createElement("div", {
       className: "emoji"
-    }, great ? "\uD83C\uDFC6" : "\uD83D\uDC1B"), /* @__PURE__ */ React.createElement("h2", null, great ? "¡Lección completada!" : "¡Sigue practicando!"), /* @__PURE__ */ React.createElement("p", {
+    }, summary.partial ? "\uD83D\uDDBC️" : great ? "\uD83C\uDFC6" : "\uD83D\uDC1B"), /* @__PURE__ */ React.createElement("h2", null, summary.partial ? "¡Fin de la lección!" : great ? "¡Lección completada!" : "¡Sigue practicando!"), /* @__PURE__ */ React.createElement("p", {
       style: { color: "var(--muted)" }
-    }, great ? "Dominaste este tema de Diptera." : "Te quedaste sin corazones o faltó precisión. Reinténtalo."), /* @__PURE__ */ React.createElement("div", {
+    }, summary.partial ? "Empezaste desde la galería, así que esta vez no cuenta como lección completada ni suma XP." : great ? "Dominaste este tema de Diptera." : "Te quedaste sin corazones o faltó precisión. Reinténtalo."), /* @__PURE__ */ React.createElement("div", {
       className: "score-cards"
     }, /* @__PURE__ */ React.createElement("div", {
       className: "score-card"
@@ -640,6 +801,8 @@
     const [hearts, setHearts] = useState(MAX_HEARTS);
     const [summary, setSummary] = useState(null);
     const [glossaryOpen, setGlossaryOpen] = useState(false);
+    const [galleryOpen, setGalleryOpen] = useState(false);
+    const [startAt, setStartAt] = useState(null);
     const savedScroll = useRef(0);
     useEffect(() => {
       window.scrollTo(0, 0);
@@ -648,19 +811,33 @@
       savedScroll.current = window.scrollY;
       setGlossaryOpen(true);
     }
+    function openGallery() {
+      savedScroll.current = window.scrollY;
+      setGalleryOpen(true);
+    }
+    function closeGallery() {
+      setGalleryOpen(false);
+      const y = savedScroll.current;
+      setTimeout(() => window.scrollTo(0, y), 0);
+    }
+    function openCard(i, step) {
+      setGalleryOpen(false);
+      startLesson(i, step);
+    }
     function closeGlossary() {
       setGlossaryOpen(false);
       const y = savedScroll.current;
       setTimeout(() => window.scrollTo(0, y), 0);
     }
-    function startLesson(i) {
+    function startLesson(i, step = null) {
+      setStartAt(step);
       setLessonIndex(i);
       setHearts(MAX_HEARTS);
       setScreen("lesson");
     }
     function finishLesson(result) {
       setSummary(result);
-      if (result.passed && result.correct / result.total >= 0.6) {
+      if (result.passed && !result.partial && result.correct / result.total >= 0.6) {
         completeLesson(ALL_LESSONS[lessonIndex].id, result.xp);
       }
       setScreen("result");
@@ -672,13 +849,16 @@
       streak: state.streak,
       hearts
     }), /* @__PURE__ */ React.createElement("div", {
-      style: { display: glossaryOpen ? "none" : "block" }
+      style: { display: glossaryOpen || galleryOpen ? "none" : "block" }
     }, screen === "home" && /* @__PURE__ */ React.createElement(Home, {
       progress: state,
       onStart: startLesson,
-      onGlossary: openGlossary
+      onGlossary: openGlossary,
+      onGallery: openGallery
     }), screen === "lesson" && /* @__PURE__ */ React.createElement(Lesson, {
+      key: lessonIndex + "-" + startAt,
       lessonIndex,
+      startAt,
       hearts,
       setHearts,
       onFinish: finishLesson,
@@ -687,7 +867,10 @@
     }), screen === "result" && /* @__PURE__ */ React.createElement(Result, {
       summary,
       onHome: () => setScreen("home")
-    })), glossaryOpen && /* @__PURE__ */ React.createElement(Glossary, {
+    })), galleryOpen && /* @__PURE__ */ React.createElement(Gallery, {
+      onClose: closeGallery,
+      onOpenCard: openCard
+    }), glossaryOpen && /* @__PURE__ */ React.createElement(Glossary, {
       onClose: closeGlossary,
       backLabel: screen === "lesson" ? "← Volver a la lección" : "← Volver",
       onOpenLesson: screen === "lesson" ? null : (i) => {

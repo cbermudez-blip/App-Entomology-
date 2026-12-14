@@ -569,12 +569,17 @@ button {
 }
 
 /* ---- Botón de acceso al glosario (mapa) ---- */
+.home-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 26px;
+}
 .glossary-card {
   display: flex;
   align-items: center;
   gap: 14px;
   width: 100%;
-  margin-bottom: 26px;
   padding: 14px 16px;
   text-align: left;
   background: var(--surface);
@@ -857,4 +862,75 @@ button {
   border-radius: 50%;
   background: var(--surface);
   color: var(--ink);
+}
+
+/* ---- Galería de imágenes ---- */
+.ga-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 12px;
+}
+.ga-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+}
+.ga-thumb {
+  display: block;
+  width: 100%;
+  height: 130px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f2f2f2;
+  overflow: hidden;
+}
+.ga-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.ga-label {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.ga-uses {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ga-use {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  width: 100%;
+  padding: 6px 9px;
+  text-align: left;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+}
+.ga-use:active {
+  background: var(--surface-hover);
+}
+.ga-use-main {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--green-text);
+}
+.ga-use-sub {
+  font-size: 0.72rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.ga-more {
+  display: block;
+  margin: 18px auto 0;
 }
